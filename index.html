@@ -13,7 +13,7 @@
   gtag('config', 'G-62ZXKM6FDT');
 </script>
 <title>信稀塾 ｜ 大阪府八尾市の大学受験 学習習慣サポート塾</title>
-<meta name="description" content="大阪府八尾市の学習塾 信稀塾。八尾高校・山本高校生を中心に、「習慣」と「メンタル」を土台から支え、自分で勉強を回せる「自走力」を育てます。公式LINEで無料相談、2週間の無料体験も受付中。">
+<meta name="description" content="大阪府八尾市の学習塾 信稀塾。八尾高校・山本高校生を中心に、学習計画づくりから毎週の実行支援、振り返りまで現役大学生が伴走します。公式LINEで無料相談、2週間の無料体験も受付中。">
 <meta name="theme-color" content="#24405d">
 <link rel="canonical" href="https://marukizu.github.io/sinkijuku/">
 <meta property="og:title" content="信稀塾 ｜ 部活も、勉強も。あきらめない高校生活を。">
@@ -30,19 +30,16 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;700;800&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#24405d; --blue:#33587e; --sky:#5b86b8; --pale:#eef2f7; --pale2:#dfe7f1;
+    --navy:#24405d; --blue:#33587e; --pale:#eef2f7; --pale2:#dfe7f1;
     --ink:#1d1f20; --muted:#565c63; --line:#d3dae4; --line-green:#06C755;
-    --accent:#e0533d; --orange:#f5872e; --yellow:#ffe27a; --cream:#fff8e6;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;scroll-padding-top:120px}
-  body{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.9;font-size:17px;-webkit-font-smoothing:antialiased}
-  h1,h2,h3,h4,.topbar,.tag,.statement,.about-item .n,.promise .n,.price-row strong,.tl .y,.num{font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif}
+  html{scroll-behavior:smooth;scroll-padding-top:72px}
+  body{font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;color:var(--ink);background:#fff;line-height:1.9;font-size:17px;-webkit-font-smoothing:antialiased}
   img{display:block;max-width:100%;height:auto}
-  svg{display:block;max-width:100%;height:auto}
   a{color:var(--blue);text-decoration:none}
   ul{list-style:none}
   b,strong{font-weight:700}
@@ -51,368 +48,203 @@
   section{padding:64px 0}
   .bg-pale{background:var(--pale)}
   .bg-navy{background:var(--navy);color:#fff}
-  .bg-cream{background:var(--cream)}
-  .red{color:var(--accent)}
 
   /* ---- headings ---- */
-  .eyebrow{display:inline-block;font-size:.86rem;font-weight:700;letter-spacing:.12em;color:var(--blue);margin-bottom:4px}
-  .bg-navy .eyebrow{color:#b9cde3}
   h2.sec{font-size:clamp(1.55rem,4.2vw,2.1rem);font-weight:800;line-height:1.45;color:var(--navy);margin-bottom:14px}
-  h2.sec::after{content:"";display:block;width:56px;height:4px;background:var(--orange);margin-top:14px;border-radius:2px}
-  .center{text-align:center}
-  .center h2.sec::after{margin-left:auto;margin-right:auto}
+  h2.sec::after{content:"";display:block;width:56px;height:4px;background:var(--blue);margin-top:14px}
   .bg-navy h2.sec{color:#fff}
+  .bg-navy h2.sec::after{background:#fff}
   .lead{max-width:44em;color:var(--muted);margin-bottom:36px}
-  .center .lead{margin-left:auto;margin-right:auto}
   .bg-navy .lead{color:#dbe4ee}
-  .mark{background:linear-gradient(transparent 60%,var(--yellow) 60%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .mark{background:linear-gradient(transparent 60%,#cfe0f2 60%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
   h3.sub-h{font-size:1.4rem;font-weight:800;color:var(--navy);margin:56px 0 12px;line-height:1.5}
 
   /* ---- buttons ---- */
-  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 30px;font-weight:700;font-size:1.05rem;border-radius:999px;border:2px solid transparent;line-height:1.4;text-align:center}
-  .btn-line{background:var(--line-green);color:#fff;border-color:var(--line-green);box-shadow:0 4px 0 #04963f}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 30px;font-weight:700;font-size:1.05rem;border-radius:4px;border:2px solid transparent;line-height:1.4;text-align:center}
+  .btn-line{background:var(--line-green);color:#fff;border-color:var(--line-green)}
   .btn-line:hover{background:#05a948;border-color:#05a948;color:#fff}
-  .btn-sm{min-height:42px;padding:6px 18px;font-size:.92rem;box-shadow:none}
-  .btn-ghost{background:#fff;color:var(--navy);border-color:var(--navy)}
-  .btn-ghost:hover{background:var(--pale)}
+  .btn-sm{min-height:44px;padding:8px 18px;font-size:.95rem}
 
-  .topbar{background:var(--accent);color:#fff;text-align:center;font-weight:700;font-size:clamp(.92rem,3.6vw,1.05rem);padding:8px 12px;line-height:1.5;letter-spacing:.03em}
+  .topbar{background:var(--navy);color:#fff;text-align:center;font-weight:700;font-size:clamp(.92rem,3.6vw,1.05rem);padding:9px 12px;line-height:1.5;letter-spacing:.03em}
   br.sp3{display:none}
-  .topbar b{background:#fff;color:var(--accent);padding:0 .3em;margin:0 .15em;display:inline-block;line-height:1.35;border-radius:3px}
+  .topbar b{background:#fff;color:var(--navy);padding:0 .3em;margin:0 .15em;display:inline-block;line-height:1.35}
 
-  /* ---- header + tabs ---- */
-  header.site{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 0 var(--line)}
-  header.site .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
-  header.site .logo img{height:34px;width:auto}
-  .tabs{background:#fff;border-top:1px solid var(--line)}
-  .tabs ul{display:flex;gap:6px;max-width:1080px;margin:0 auto;padding:8px 16px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .tabs ul::-webkit-scrollbar{display:none}
-  .tabs li{flex:none}
-  .tabs a{display:flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;font-size:.92rem;font-weight:700;color:var(--navy);background:var(--pale);border:1.5px solid transparent;white-space:nowrap;line-height:1.4}
-  .tabs a svg{width:18px;height:18px;flex:none}
-  .tabs a[aria-selected="true"]{background:var(--navy);color:#fff}
-  .tabs a:hover{border-color:var(--navy)}
-
-  /* tab panels: all visible without JS */
-  .js .panel{display:none}
-  .js .panel.on{display:block;animation:fade .35s ease}
-  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-  .next-tab{padding:8px 0 56px;text-align:center}
-  .next-tab a{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;border:2px solid var(--navy);color:var(--navy);font-weight:700;background:#fff}
-  .next-tab a:hover{background:var(--pale)}
-  .no-js-hide{display:none}
-  .js .no-js-hide{display:block}
+  /* ---- header ---- */
+  header.site{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+  header.site img{height:36px;width:auto}
+  header.site nav{display:flex;align-items:center;gap:22px;font-size:.95rem;font-weight:500}
+  header.site nav a.nl{color:var(--ink)}
+  header.site nav a.nl:hover{color:var(--blue)}
 
   /* ---- hero ---- */
-  .hero{background:linear-gradient(180deg,var(--pale) 0%,#fff 100%);padding:40px 0 52px;position:relative;overflow:hidden}
-  .hero::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--yellow);opacity:.35;right:-140px;top:-160px}
-  .hero::after{content:"";position:absolute;width:200px;height:200px;border-radius:50%;border:24px solid var(--pale2);left:-90px;bottom:-60px}
-  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;position:relative;z-index:1}
-  .tag{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;font-size:.95rem;font-weight:700;padding:5px 16px;margin-bottom:16px;border-radius:999px}
-  .tag i{font-style:normal;background:var(--accent);border-radius:999px;padding:0 10px;font-size:.82rem}
-  .hero h1{font-size:clamp(1.7rem,5.6vw,2.35rem);font-weight:800;line-height:1.4;margin-bottom:14px;letter-spacing:.01em}
+  .hero{background:var(--pale);padding:48px 0 56px}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+  .tag{display:inline-block;background:var(--navy);color:#fff;font-size:.95rem;font-weight:700;padding:4px 12px;margin-bottom:16px}
+  .hero h1{font-size:clamp(1.6rem,5.4vw,2.6rem);font-weight:800;line-height:1.4;margin-bottom:14px;letter-spacing:.01em}
   .hero .sub{font-size:clamp(1.02rem,2.6vw,1.2rem);font-weight:700;color:var(--blue);margin-bottom:6px}
-  .hero .area{font-size:.95rem;color:var(--muted);margin-bottom:22px}
+  .hero .area{font-size:.95rem;color:var(--muted);margin-bottom:24px}
   .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
-  .hero .note{font-size:.92rem;color:var(--muted)}
-  .hero-photo{position:relative}
-  .hero-photo img{width:100%;height:clamp(260px,38vw,420px);object-fit:cover;border-radius:28px 28px 120px 28px}
-  .hero-badges{position:absolute;left:-14px;bottom:-18px;display:flex;gap:10px}
-  .hb{width:96px;height:96px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(36,64,93,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.25;font-weight:700;font-size:.78rem;color:var(--navy)}
-  .hb b{font-size:1.25rem;color:var(--accent);font-family:"Shippori Mincho B1",serif}
-  .hb.y{background:var(--yellow)}
+  .hero .note{font-size:.95rem;color:var(--muted);margin-bottom:22px}
+  .hero-photo img{width:100%;height:clamp(260px,38vw,400px);object-fit:cover;border:1px solid var(--line)}
+
 
   /* ---- worries ---- */
-  .worries{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:10px 0 30px}
-  .worry{background:#fff;border-radius:20px;padding:22px 18px 20px;text-align:center;position:relative;box-shadow:0 4px 14px rgba(36,64,93,.08)}
-  .worry .ic{width:92px;height:92px;margin:0 auto 12px;border-radius:50%;background:var(--pale);display:flex;align-items:center;justify-content:center}
-  .worry .ic svg{width:60px;height:60px}
-  .worry p{font-weight:700;font-size:.98rem;line-height:1.7}
-  .worry::after{content:"";position:absolute;left:50%;bottom:-10px;margin-left:-10px;border:10px solid transparent;border-top-color:#fff;border-bottom:0}
-  .statement{background:var(--navy);color:#fff;padding:22px 26px;font-size:clamp(1.05rem,2.8vw,1.3rem);font-weight:700;line-height:1.7;border-radius:16px}
-  .statement em{font-style:normal;color:#fff;border-bottom:3px solid var(--yellow)}
+  .checks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}
+  .check{background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);padding:20px 18px 20px 54px;position:relative;font-weight:500}
+  .check::before{content:"";position:absolute;left:18px;top:24px;width:22px;height:22px;border:2px solid var(--blue);background:#fff}
+  .check::after{content:"";position:absolute;left:25px;top:27px;width:8px;height:13px;border:solid var(--blue);border-width:0 3px 3px 0;transform:rotate(40deg)}
+  .statement{background:var(--navy);color:#fff;padding:22px 26px;font-size:clamp(1.05rem,2.8vw,1.3rem);font-weight:700;line-height:1.7}
+  .statement em{font-style:normal;color:#fff;border-bottom:3px solid #8fb0d4}
 
-  /* ---- pyramid ---- */
-  .pyr{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
-  .pyr-fig{position:relative;max-width:480px;margin:0 auto;width:100%}
-  .pyr-list li{display:grid;grid-template-columns:54px 1fr;gap:14px;align-items:center;padding:12px 0;border-bottom:1px dashed var(--line)}
-  .pyr-list .dot{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-family:"Shippori Mincho B1",serif;font-size:1.05rem}
-  .pyr-list h3{font-size:1.1rem;color:var(--navy);line-height:1.4}
-  .pyr-list p{font-size:.93rem;color:var(--muted);line-height:1.6}
-  .pyr-list li.base h3::after{content:"土台";font-size:.75rem;background:var(--orange);color:#fff;border-radius:999px;padding:1px 9px;margin-left:8px;vertical-align:middle;font-family:"Zen Maru Gothic",sans-serif}
-  .pyr-msg{margin-top:18px;font-weight:700;color:var(--navy);font-size:1.08rem}
+  /* ---- generic card grid ---- */
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);padding:24px 22px}
+  .card h3{font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:8px;line-height:1.5}
+  .card p{font-size:.95rem;color:var(--muted)}
+  .card .cap{font-size:.86rem;color:var(--blue);font-weight:700;margin-bottom:6px;display:block}
+  .card.hl{box-shadow:inset 0 0 0 2px var(--navy)}
 
-  /* ---- radar ---- */
-  .radar{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
-  .radar-fig{max-width:440px;width:100%;margin:0 auto;background:#fff;border-radius:24px;padding:18px 10px 12px;box-shadow:0 4px 14px rgba(36,64,93,.08)}
-  .legend{display:flex;justify-content:center;gap:18px;font-size:.88rem;font-weight:700;margin-top:6px;flex-wrap:wrap}
-  .legend span{display:inline-flex;align-items:center;gap:6px}
-  .legend i{width:14px;height:14px;border-radius:4px;display:inline-block}
-  .radar-fig small{display:block;text-align:center;font-size:.78rem;color:var(--muted);margin-top:4px}
-  .cmp{display:grid;gap:12px}
-  .cmp div{background:#fff;border-radius:14px;padding:14px 18px;display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;border:1.5px solid var(--line)}
-  .cmp div.hl{border-color:var(--orange);background:#fff7ef}
-  .cmp b{font-family:"Shippori Mincho B1",serif;font-size:1.2rem;color:var(--navy)}
-  .cmp div.hl b{color:var(--orange)}
-  .cmp p{font-size:.93rem;color:var(--muted);line-height:1.6}
-  .poly{transform-origin:150px 150px;transform:scale(.2);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
-  .radar-fig.in .poly{transform:scale(1)}
-
-  /* ---- 3 strengths summary ---- */
-  .str3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .s-card{background:#fff;border-radius:22px;padding:26px 22px;text-align:center;box-shadow:0 4px 14px rgba(36,64,93,.08);display:flex;flex-direction:column;align-items:center}
-  .s-card .circle{width:110px;height:110px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;margin-bottom:14px;line-height:1.2}
-  .s-card .circle svg{width:46px;height:46px;margin-bottom:2px}
-  .s-card .circle span{font-weight:800;font-size:1.1rem;font-family:"Shippori Mincho B1",serif}
-  .s-card h3{font-size:1.1rem;color:var(--navy);line-height:1.55;margin-bottom:8px}
-  .s-card p{font-size:.93rem;color:var(--muted);margin-bottom:14px}
-  .s-card a{margin-top:auto;font-weight:700;font-size:.92rem}
-  .c1{background:var(--navy)}.c2{background:var(--orange)}.c3{background:var(--sky)}
-
-  /* ---- strength detail ---- */
-  .sd{padding:56px 0;border-bottom:1px solid var(--line)}
-  .sd:last-of-type{border-bottom:0}
-  .sd-head{display:flex;align-items:center;gap:16px;margin-bottom:14px}
-  .sd-head .no{width:70px;height:70px;border-radius:50%;flex:none;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
-  .sd-head .no small{font-size:.68rem;letter-spacing:.1em;font-weight:700}
-  .sd-head .no b{font-size:1.6rem;font-family:"Shippori Mincho B1",serif}
-  .sd-head .kw{display:inline-block;font-weight:700;color:#fff;border-radius:999px;padding:0 12px;font-size:.88rem;margin-bottom:4px}
-  .sd-head h2{font-size:clamp(1.3rem,4vw,1.75rem);line-height:1.45;color:var(--navy);font-weight:800}
-  .sd .lead{margin-bottom:26px}
-
-  /* level-up */
-  .lv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:end}
-  .lv-step{background:#fff;border-radius:18px;padding:18px 18px 20px;border:2px solid var(--pale2);position:relative}
-  .lv-step:nth-child(1){margin-top:60px}
-  .lv-step:nth-child(2){margin-top:30px}
-  .lv-step:nth-child(3){border-color:var(--navy);background:var(--pale)}
-  .lv-step .lb{display:inline-block;background:var(--navy);color:#fff;font-size:.8rem;font-weight:700;border-radius:999px;padding:1px 12px;letter-spacing:.06em}
-  .lv-step h3{font-size:1.15rem;color:var(--navy);margin:8px 0 6px;line-height:1.4}
-  .lv-step p{font-size:.93rem;color:var(--muted);line-height:1.65}
-  .lv-step .star{position:absolute;right:14px;top:12px;color:var(--orange);letter-spacing:1px;font-size:1rem}
-  .meter{margin-top:12px}
-  .meter .t{display:flex;justify-content:space-between;font-size:.76rem;font-weight:700;color:var(--muted)}
-  .meter .tr{height:12px;border-radius:999px;background:var(--orange);overflow:hidden;display:flex}
-  .meter .tr i{display:block;height:100%;background:var(--navy)}
-  .lv-arrow{margin:18px 0 0;display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);font-size:.95rem}
-  .lv-arrow::before{content:"";flex:1;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--pale2),var(--navy))}
-  .effect{margin-top:22px;background:var(--cream);border-radius:16px;padding:18px 22px;display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:center}
-  .effect .ic{width:56px;height:56px;border-radius:50%;background:var(--yellow);display:flex;align-items:center;justify-content:center}
-  .effect .ic svg{width:32px;height:32px}
-  .effect b{color:var(--navy)}
-  .effect p{font-size:.95rem}
-
-  /* network */
-  .net{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
-  .net-fig{max-width:440px;margin:0 auto;width:100%}
-  .pts{display:grid;gap:14px}
-  .pt{display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start}
-  .pt .ic{width:48px;height:48px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center}
-  .pt .ic svg{width:26px;height:26px}
-  .pt h3{font-size:1.05rem;color:var(--navy);line-height:1.5}
-  .pt p{font-size:.93rem;color:var(--muted);line-height:1.65}
-  .chat{margin-top:26px;background:var(--pale);border-radius:20px;padding:20px 18px;max-width:640px}
-  .chat .cap{font-size:.8rem;font-weight:700;color:var(--muted);margin-bottom:10px}
-  .msg-row{display:flex;gap:10px;align-items:flex-end;margin-bottom:12px}
-  .msg-row.r{flex-direction:row-reverse}
-  .avatar{width:44px;height:44px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;color:#fff;line-height:1.1;text-align:center}
-  .bubble{background:#fff;border-radius:18px 18px 18px 4px;padding:10px 14px;font-size:.93rem;line-height:1.6;max-width:80%}
-  .msg-row.r .bubble{background:var(--navy);color:#fff;border-radius:18px 18px 4px 18px}
-
-  /* AI cycle */
-  .cyc{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
-  .cyc-fig{max-width:420px;margin:0 auto;width:100%}
-  .tips{display:grid;gap:12px}
-  .tip{background:#fff;border-radius:16px;border-left:6px solid var(--sky);padding:14px 18px;box-shadow:0 2px 10px rgba(36,64,93,.06)}
-  .tip h3{font-size:1.05rem;color:var(--navy);line-height:1.5}
-  .tip p{font-size:.93rem;color:var(--muted);line-height:1.65}
-  .example{margin-top:22px;background:#fff;border:1.5px dashed var(--blue);border-radius:14px;padding:16px 18px;font-size:.93rem;color:var(--muted)}
-  .example b{color:var(--navy)}
-  .ex-flow{display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr;gap:6px;align-items:center;margin-top:8px}
-  .ex-flow div{background:var(--pale);border-radius:10px;padding:10px 12px;font-size:.88rem;line-height:1.55;color:var(--ink);height:100%}
-  .ex-flow div small{display:block;font-weight:700;color:var(--blue);font-size:.76rem}
-  .ex-flow span{text-align:center;color:var(--navy);font-weight:800}
-
-  /* ---- message (closing) ---- */
-  .closing{position:relative;overflow:hidden}
-  .closing .wrap{position:relative;z-index:1}
-  .closing::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.06);right:-80px;top:-80px}
-  .closing::after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;border:20px solid rgba(255,255,255,.07);left:-60px;bottom:-60px}
-  .closing h2{font-size:clamp(1.4rem,4.4vw,2rem);line-height:1.6;font-weight:800;margin-bottom:18px}
-  .closing h2 .mk{color:var(--yellow)}
-  .closing p{color:#dbe4ee;max-width:40em;margin:0 auto}
-  .schools{display:flex;justify-content:center;gap:12px;margin:22px 0 4px;flex-wrap:wrap}
-  .schools span{border:1.5px solid rgba(255,255,255,.6);border-radius:999px;padding:4px 18px;font-weight:700;font-size:.95rem}
-
-  /* ---- monthly flow (chevrons) ---- */
-  .chev{display:grid;grid-template-columns:repeat(3,1fr) 1.1fr;gap:6px;margin:8px 0 24px}
-  .chev div{background:var(--navy);color:#fff;padding:18px 22px 18px 30px;clip-path:polygon(0 0,90% 0,100% 50%,90% 100%,0 100%,8% 50%);line-height:1.55}
-  .chev div:first-child{clip-path:polygon(0 0,90% 0,100% 50%,90% 100%,0 100%);padding-left:18px}
-  .chev div.goal{background:var(--accent);display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:1.15rem;font-family:"Shippori Mincho B1",serif}
-  .chev h3{font-size:1.25rem;font-weight:800}
-  .chev p{font-size:.85rem;color:#dbe4ee}
-  .chev .pw{display:inline-block;margin-top:6px;background:var(--yellow);color:var(--navy);border-radius:999px;padding:0 10px;font-size:.78rem;font-weight:700}
-  .flow-month{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-  .fm{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;position:relative;overflow:hidden}
-  .fm::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--navy)}
-  .fm h3{font-size:1.1rem;color:var(--navy);margin-bottom:6px}
-  .fm p{font-size:.95rem;color:var(--muted)}
-  .fm small{display:inline-block;margin-left:8px;font-size:.8rem;font-weight:700;color:#fff;background:var(--blue);padding:1px 8px;vertical-align:middle;border-radius:999px}
-
-  /* ---- about ---- */
   .about-item{display:grid;grid-template-columns:64px 1fr;gap:6px 18px;padding:26px 0;border-top:1px solid var(--line)}
   .about-item:last-of-type{border-bottom:1px solid var(--line)}
-  .about-item .n{width:58px;height:58px;border-radius:50%;background:var(--navy);color:#fff;font-size:1.4rem;font-weight:800;display:flex;align-items:center;justify-content:center}
-  .about-item h3{font-size:1.2rem;font-weight:700;color:var(--navy);margin-bottom:6px;line-height:1.5}
-  .about-item p{color:var(--muted);font-size:.97rem}
+  .about-item .n{font-size:2.2rem;font-weight:800;color:var(--blue);line-height:1.1}
+  .about-item h3{font-size:1.25rem;font-weight:700;color:var(--navy);margin-bottom:6px;line-height:1.5}
+  .about-item p{color:var(--muted)}
+  .values{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:32px;border:1px solid var(--navy)}
+  .values div{padding:18px 20px;background:#fff}
+  .values div+div{border-left:1px solid var(--line)}
+  .values h3{font-size:1.02rem;color:var(--navy);margin-bottom:4px}
+  .values p{font-size:.95rem;color:var(--muted)}
 
-  /* ---- data ---- */
-  /* ---- hero: online x room ---- */
-  .mode{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;background:#fff;border:2px solid var(--navy);border-radius:16px;padding:10px 14px;margin-bottom:18px;color:var(--navy);box-shadow:0 4px 0 var(--pale2);max-width:520px}
-  .mode .m{display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:#fff;font-weight:700;border-radius:999px;padding:4px 14px 4px 10px;font-size:1.02rem}
-  .mode .m svg{width:20px;height:20px}
-  .mode .x{font-weight:800;color:var(--orange);font-size:1.2rem}
-  .mode .t{font-weight:700;font-size:1rem}
-  .mode .t small{display:block;font-size:.8rem;color:var(--orange);line-height:1.3}
-  .mode:hover{background:var(--pale)}
+  /* ---- steps ---- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+  .step{background:#fff;border:1px solid var(--navy);padding:18px 16px;position:relative}
+  .step .lb{font-size:.86rem;font-weight:700;color:var(--blue);letter-spacing:.08em}
+  .step h3{font-size:1.15rem;font-weight:700;color:var(--navy);margin:2px 0 6px}
+  .step p{font-size:.95rem;color:var(--muted);line-height:1.7}
+  .step:not(:last-child)::after{content:"";position:absolute;right:-21px;top:50%;margin-top:-8px;border-left:12px solid var(--navy);border-top:8px solid transparent;border-bottom:8px solid transparent}
+  .step.last{background:var(--navy)}
+  .step.last .lb{color:#b9cde3}
+  .step.last h3{color:#fff}
+  .step.last p{color:#dbe4ee}
+  .example{margin-top:22px;background:#fff;border:1px dashed var(--blue);padding:16px 18px;font-size:.95rem;color:var(--muted)}
+  .example b{color:var(--navy)}
 
-  /* ---- QA ---- */
-  .qa{display:grid;gap:22px}
-  .qa-item{background:#fff;border-radius:22px;padding:24px 24px 22px;box-shadow:0 4px 14px rgba(36,64,93,.08)}
-  .qa-q{display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:center;margin-bottom:16px}
-  .qa-q .q,.qa-a .a{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:1.3rem;color:#fff}
-  .qa-q .q{background:var(--navy)}
-  .qa-q h3{font-size:1.12rem;color:var(--navy);line-height:1.55;background:var(--pale);border-radius:4px 16px 16px 16px;padding:10px 14px}
-  .qa-a{display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:start}
-  .qa-a .a{background:var(--orange)}
-  .qa-a .lead-a{font-weight:700;font-size:1.05rem;line-height:1.7;margin-bottom:10px}
-  .qa-a .lead-a .mark{font-weight:800}
-  .qa-a p{font-size:.95rem;color:var(--muted)}
-  .qa-a p+p{margin-top:8px}
-  .qa-a b{color:var(--navy)}
-  .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
-  .pair div{border-radius:16px;padding:14px 16px;background:var(--pale)}
-  .pair .k{display:inline-block;font-size:.78rem;font-weight:700;color:#fff;background:var(--navy);border-radius:999px;padding:0 10px;margin-bottom:4px}
-  .pair div:nth-child(2) .k{background:var(--orange)}
-  .pair h4{font-size:1.02rem;color:var(--navy);line-height:1.5;margin-bottom:2px}
-  .pair p{font-size:.9rem;color:var(--muted);line-height:1.65}
-  .mini-flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0}
-  .mini-flow span{background:var(--pale);border-radius:999px;padding:3px 12px;font-size:.85rem;font-weight:700;color:var(--navy)}
-  .mini-flow span.hl{background:var(--orange);color:#fff}
-  .mini-flow i{font-style:normal;color:var(--orange);font-weight:800}
-  .split{margin-top:6px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .split div{border:1.5px solid var(--line);border-radius:14px;padding:10px 14px;font-size:.88rem;line-height:1.6;color:var(--muted)}
-  .split b{display:block;color:var(--navy);font-size:.95rem}
-  .reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0 4px}
-  .reason{border-radius:16px;padding:16px;text-align:center;background:var(--pale)}
-  .reason .ic{width:62px;height:62px;border-radius:50%;background:#fff;margin:0 auto 8px;display:flex;align-items:center;justify-content:center}
-  .reason .ic svg{width:36px;height:36px}
-  .reason .no{font-size:.78rem;font-weight:700;color:var(--orange);letter-spacing:.06em}
-  .reason h4{font-size:1rem;color:var(--navy);line-height:1.5;margin-bottom:4px}
-  .reason p{font-size:.86rem;color:var(--muted);line-height:1.6;text-align:left}
-  .reason.room{background:var(--cream)}
+  /* ---- monthly flow ---- */
+  .flow-month{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .fm{background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy);padding:20px 22px}
+  .fm h3{font-size:1.1rem;color:var(--navy);margin-bottom:6px}
+  .fm p{font-size:.95rem;color:var(--muted)}
+  .fm small{display:inline-block;margin-left:8px;font-size:.86rem;font-weight:700;color:#fff;background:var(--blue);padding:1px 8px;vertical-align:middle}
 
   /* ---- parents ---- */
-  .promise{display:grid;grid-template-columns:90px 1fr;border-radius:18px;background:#fff;margin-bottom:16px;box-shadow:0 2px 10px rgba(36,64,93,.07);overflow:hidden}
-  .promise .n{font-size:2.2rem;font-weight:800;color:#fff;background:var(--navy);display:flex;align-items:center;justify-content:center;padding:10px}
+  .promise{display:grid;grid-template-columns:90px 1fr;border:1px solid var(--line);border-left:6px solid var(--navy);background:#fff;margin-bottom:16px}
+  .promise .n{font-size:2.4rem;font-weight:800;color:var(--blue);display:flex;align-items:center;justify-content:center;border-right:1px solid var(--line);padding:10px}
   .promise .b{padding:18px 22px}
   .promise h3{font-size:1.2rem;color:var(--navy);line-height:1.5}
-  .promise .s{font-size:.95rem;color:var(--orange);font-weight:700;margin-bottom:6px}
+  .promise .s{font-size:.95rem;color:var(--blue);font-weight:700;margin-bottom:6px}
   .promise p{font-size:.95rem;color:var(--muted)}
   .reportlist{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-  .reportlist span{background:var(--pale);border-radius:999px;padding:2px 12px;font-size:.88rem;color:var(--ink)}
+  .reportlist span{background:var(--pale);border:1px solid var(--line);padding:2px 10px;font-size:.95rem;color:var(--ink)}
+
+  /* ---- senpai ---- */
+  .badge{display:inline-block;background:#fff;color:var(--navy);font-size:.86rem;font-weight:700;padding:2px 10px;margin-left:10px;vertical-align:middle;border:1px solid var(--navy)}
+  .whitecard{background:#fff;color:var(--ink);padding:22px 24px;border-top:4px solid #8fb0d4}
+  .whitecard h3{color:var(--navy);margin-bottom:6px}
+  .whitecard p{font-size:.95rem;color:var(--muted)}
+  .qlist{display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px;margin-top:16px}
+  .qlist li{padding:10px 0 10px 22px;position:relative;border-bottom:1px solid var(--line);font-size:.97rem;color:var(--ink)}
+  .qlist li::before{content:"";position:absolute;left:0;top:19px;width:9px;height:9px;background:var(--blue)}
+
+  /* ---- data ---- */
+  .bar{margin-bottom:26px;max-width:820px}
+  .bar .t{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-weight:500;margin-bottom:6px}
+  .bar .t b{font-size:1.5rem;color:var(--blue);flex:none}
+  .bar .t small{color:var(--muted);font-weight:400;font-size:.95rem}
+  .bar .track{height:16px;background:var(--pale2)}
+  .bar .fill{height:100%;background:var(--blue)}
+  .bar .by{font-size:.95rem;color:var(--muted);margin-top:4px}
+  .src{font-size:.95rem;color:var(--muted)}
 
   /* ---- profile ---- */
-  .profile{display:grid;grid-template-columns:280px 1fr;gap:36px;align-items:center}
-  .profile img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 20%;border-radius:50%;border:6px solid #fff;box-shadow:0 6px 20px rgba(36,64,93,.15)}
-  .profile .role{font-size:.95rem;font-weight:700;color:var(--orange)}
+  .profile{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:start}
+  .profile img{width:100%;height:360px;object-fit:cover;object-position:center 20%;border:1px solid var(--line)}
+  .profile .role{font-size:.95rem;font-weight:700;color:var(--blue)}
   .profile h3.name{font-size:2rem;font-weight:800;line-height:1.3}
   .profile .kana{font-size:.95rem;color:var(--muted);margin-bottom:10px}
-  .msg{margin-top:26px;background:#fff;border-radius:18px;padding:26px}
+  .msg{margin-top:26px;background:#fff;border:1px solid var(--line);padding:26px 26px}
   .msg h3{font-size:1.2rem;color:var(--navy);margin-bottom:12px}
   .msg p+p{margin-top:12px}
-  .msg b{color:var(--accent)}
+  .msg b{color:var(--navy)}
   .story{display:grid;grid-template-columns:1fr 280px;gap:36px;align-items:start;margin:36px 0 24px}
-  .story figure img{width:100%;height:auto;border-radius:18px}
-  .story figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+  .story figure img{width:100%;height:auto;border:1px solid var(--line)}
+  .story figcaption{font-size:.88rem;color:var(--muted);margin-top:8px}
   .timeline{margin:0 0 0 8px;border-left:3px solid var(--blue)}
   .tl{display:grid;grid-template-columns:110px 1fr;gap:0 18px;padding:0 0 22px 24px;position:relative}
   .tl::before{content:"";position:absolute;left:-11px;top:6px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
-  .tl.now::before{background:var(--orange);border-color:var(--orange)}
+  .tl.now::before{background:var(--navy);border-color:var(--navy)}
   .tl .y{font-weight:800;color:var(--navy);font-size:1.05rem}
   .tl h4{font-size:1.02rem;font-weight:700;line-height:1.55}
   .tl p{font-size:.95rem;color:var(--muted)}
 
   /* ---- price ---- */
-  .price-box{border-radius:20px;background:#fff;max-width:760px;overflow:hidden;box-shadow:0 4px 14px rgba(36,64,93,.08)}
-  .price-head{background:var(--navy);color:#fff;font-weight:700;padding:14px 20px;line-height:1.5}
-  .price-head small{font-weight:400;font-size:.9rem;display:block;color:#dbe4ee}
+  .price-box{border:2px solid var(--navy);background:#fff;max-width:760px}
+  .price-head{background:var(--navy);color:#fff;font-weight:700;padding:12px 18px;line-height:1.5}
+  .price-head small{font-weight:400;font-size:.95rem;display:block;color:#dbe4ee}
   .price-row{display:grid;grid-template-columns:150px 1fr;border-top:1px solid var(--line)}
   .price-row .l{background:var(--pale);padding:18px;font-weight:700;display:flex;align-items:center}
   .price-row .v{padding:14px 20px;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px}
   .price-row s{color:#7a8088;font-size:1.05rem}
-  .price-row .ar{color:var(--accent);font-weight:700}
-  .price-row strong{font-size:2.1rem;font-weight:800;color:var(--accent);line-height:1.3}
+  .price-row .ar{color:var(--blue);font-weight:700}
+  .price-row strong{font-size:2.1rem;font-weight:800;color:var(--navy);line-height:1.3}
   .price-row small{color:var(--muted)}
-  .incl{margin-top:22px;background:#fff;border-radius:18px;padding:22px 24px;max-width:760px}
+  .incl{margin-top:26px;background:#fff;border:1px solid var(--line);padding:22px 24px;max-width:760px}
   .incl h3{font-size:1.05rem;color:var(--navy);margin-bottom:10px}
   .incl ul{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 24px}
-  .incl li{padding-left:24px;position:relative;font-size:.96rem}
-  .incl li::before{content:"✓";position:absolute;left:0;color:var(--line-green);font-weight:700}
-  .incl .opt{font-size:.9rem;color:var(--muted);margin-top:12px}
-  .after{margin-top:18px;max-width:760px;border-radius:16px;border:1.5px solid var(--navy);background:#fff;padding:18px 22px}
+  .incl li{padding-left:20px;position:relative;font-size:.96rem}
+  .incl li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;background:var(--blue)}
+  .incl .opt{font-size:.95rem;color:var(--muted);margin-top:12px}
+  .after{margin-top:22px;max-width:760px;border:1px solid var(--navy);border-left:6px solid var(--navy);background:#fff;padding:18px 22px}
   .after h3{color:var(--navy);margin-bottom:6px;font-size:1.05rem}
   .after p{font-size:.95rem;color:var(--muted)}
-  .small{font-size:.9rem;color:var(--muted);margin-top:14px}
+  .small{font-size:.95rem;color:var(--muted);margin-top:14px}
 
   /* ---- classroom ---- */
   .route{display:grid;grid-template-columns:1fr 40px 1fr;align-items:stretch;margin-bottom:24px}
-  .route .a,.route .b{padding:18px 20px;border-radius:16px}
+  .route .a,.route .b{padding:18px 20px}
   .route .a{background:var(--navy);color:#fff}
   .route .b{background:#fff;border:2px solid var(--navy)}
-  .route .t{font-size:.92rem;font-weight:700}
+  .route .t{font-size:.95rem;font-weight:700}
   .route h3{font-size:1.2rem;line-height:1.5}
-  .route .arrow{display:flex;align-items:center;justify-content:center;color:var(--orange);font-weight:800;font-size:1.3rem}
-  .where{background:#fff;border-radius:16px;border:1px solid var(--line);padding:22px 24px;margin-bottom:28px}
-  .where .t{font-size:.92rem;font-weight:700;color:var(--blue)}
-  .where h3{font-size:1.3rem;color:var(--navy);margin-bottom:6px;line-height:1.5}
+  .route .arrow{display:flex;align-items:center;justify-content:center;color:var(--navy);font-weight:800;font-size:1.3rem}
+  .where{background:#fff;border:1px solid var(--line);padding:22px 24px;margin-bottom:28px}
+  .where .t{font-size:.95rem;font-weight:700;color:var(--blue)}
+  .where h3{font-size:1.35rem;color:var(--navy);margin-bottom:6px;line-height:1.5}
   .where p{font-size:.96rem}
   .where a{font-weight:700;text-decoration:underline}
-  .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .feat div{background:#fff;border-radius:16px;padding:20px 18px;border:1px solid var(--line)}
-  .feat h3{font-size:1.05rem;color:var(--navy);margin-bottom:4px;line-height:1.5}
-  .feat p{font-size:.92rem;color:var(--muted)}
 
   /* ---- flow / faq ---- */
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
-  .step{background:#fff;border-radius:16px;border:1.5px solid var(--navy);padding:18px 16px;position:relative;text-align:center}
-  .step .lb{font-size:.82rem;font-weight:700;color:var(--orange);letter-spacing:.08em}
-  .step h3{font-size:1.08rem;font-weight:700;color:var(--navy);margin:2px 0 0;line-height:1.5}
-  .step:not(:last-child)::after{content:"";position:absolute;right:-21px;top:50%;margin-top:-8px;border-left:12px solid var(--navy);border-top:8px solid transparent;border-bottom:8px solid transparent}
-  .step.last{background:var(--navy)}
-  .step.last .lb{color:var(--yellow)}
-  .step.last h3{color:#fff}
-  .gift{margin-top:18px;border-radius:14px;background:var(--cream);padding:14px 18px;font-weight:500}
-  .gift b{color:var(--accent)}
-  .consult{background:#fff;border-radius:18px;padding:24px;margin:36px 0}
-  .consult h3{font-size:1.2rem;color:var(--navy);margin-bottom:6px;line-height:1.5}
-  .qlist{display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px;margin-top:12px}
-  .qlist li{padding:10px 0 10px 22px;position:relative;border-bottom:1px solid var(--line);font-size:.96rem}
-  .qlist li::before{content:"";position:absolute;left:0;top:19px;width:10px;height:10px;border-radius:50%;background:var(--orange)}
-  details.faq{border-radius:14px;background:#fff;margin-bottom:10px}
-  details.faq summary{cursor:pointer;list-style:none;padding:18px 44px 18px 52px;font-weight:700;position:relative;line-height:1.6}
+  .gift{margin-top:18px;border:1px solid var(--navy);background:#fff;padding:14px 18px;font-weight:500}
+  .gift b{color:var(--navy)}
+  .consult{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);padding:24px 24px;margin:36px 0}
+  .consult h3{font-size:1.25rem;color:var(--navy);margin-bottom:6px;line-height:1.5}
+  details.faq{border-bottom:1px solid var(--line);background:#fff}
+  details.faq:first-of-type{border-top:1px solid var(--line)}
+  details.faq summary{cursor:pointer;list-style:none;padding:18px 44px 18px 48px;font-weight:700;position:relative;line-height:1.6}
   details.faq summary::-webkit-details-marker{display:none}
-  details.faq summary::before{content:"Q";position:absolute;left:14px;top:15px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-size:.95rem;display:flex;align-items:center;justify-content:center}
+  details.faq summary::before{content:"Q";position:absolute;left:14px;top:16px;font-weight:800;color:var(--blue);font-size:1.15rem}
   details.faq summary::after{content:"+";position:absolute;right:16px;top:14px;font-size:1.4rem;color:var(--blue)}
   details.faq[open] summary::after{content:"−"}
-  details.faq .ans{padding:0 20px 20px 52px;color:var(--muted);font-size:.96rem}
+  details.faq .ans{padding:0 20px 20px 48px;color:var(--muted);font-size:.97rem}
 
   /* ---- final ---- */
   .final{text-align:center}
-  .final .box{max-width:560px;margin:24px auto;text-align:left;border:1px solid rgba(255,255,255,.5);border-radius:16px;padding:20px 24px}
+  .final .box{max-width:560px;margin:24px auto;text-align:left;border:1px solid rgba(255,255,255,.5);padding:20px 24px}
   .final .box p{font-weight:700;margin-bottom:8px}
   .final .box li{padding-left:1.5em;position:relative;margin-bottom:4px;font-size:.97rem}
-  .final .box li::before{content:"✓";position:absolute;left:0;color:var(--yellow)}
+  .final .box li::before{content:"✓";position:absolute;left:0}
   .final .lead{margin:0 auto 10px;color:#dbe4ee}
   .final .btn-line{min-width:300px}
   .final .contact{margin-top:22px;font-size:.95rem;color:#dbe4ee;line-height:1.9}
@@ -421,143 +253,103 @@
   footer.site{background:#fff;border-top:1px solid var(--line);padding:36px 0 24px}
   footer.site .row{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:flex-start}
   footer.site img{height:34px;width:auto;margin-bottom:10px}
-  footer.site p{font-size:.92rem;color:var(--muted);line-height:1.7}
+  footer.site p{font-size:.95rem;color:var(--muted);line-height:1.7}
   footer.site p a{color:var(--muted);text-decoration:underline}
-  footer.site .links{display:flex;gap:18px;font-size:.92rem;flex-wrap:wrap}
+  footer.site .links{display:flex;gap:18px;font-size:.95rem;flex-wrap:wrap}
   footer.site .links a{color:var(--muted)}
-  footer.site .copy{border-top:1px solid var(--line);margin-top:22px;padding-top:14px;font-size:.82rem;color:#7b8189}
+  footer.site .copy{border-top:1px solid var(--line);margin-top:22px;padding-top:14px;font-size:.86rem;color:#7b8189}
 
   .stickybar{display:none}
+  header.site .sp-tabs{display:none}
   br.sp{display:none}
-  br.pc{display:inline}
 
   /* ---- responsive ---- */
   @media (max-width:900px){
-    .hero .wrap{grid-template-columns:1fr;gap:34px}
+    .hero .wrap{grid-template-columns:1fr;gap:28px}
     .hero-photo{order:-1}
-    .hero-photo img{height:200px;border-radius:22px 22px 80px 22px}
-    .hb{width:78px;height:78px;font-size:.68rem}
-    .hb b{font-size:1.02rem}
-    .hero-badges{left:auto;right:8px;bottom:-26px}
-    .worries{grid-template-columns:repeat(2,1fr)}
-    .pyr,.radar,.net,.cyc{grid-template-columns:1fr;gap:24px}
+    .hero-photo img{height:170px}
+    .grid4{grid-template-columns:repeat(2,1fr)}
     .steps{grid-template-columns:repeat(2,1fr);gap:34px 30px}
     .step:nth-child(2)::after{display:none}
-    .profile{grid-template-columns:1fr;justify-items:center;text-align:center}
-    .profile img{max-width:220px}
+    .profile{grid-template-columns:1fr}
+    .profile img{height:300px;max-width:420px}
     .story{grid-template-columns:1fr}
     .story figure{max-width:320px}
-    .chev{grid-template-columns:1fr 1fr}
-    .chev div,.chev div:first-child{clip-path:none;border-radius:14px;padding:16px 18px}
   }
   @media (max-width:760px){
-    body{font-size:16px}
-    section{padding:44px 0}
-    html{scroll-padding-top:116px}
+    section{padding:48px 0}
     br.sp3{display:inline}
     br.sp{display:inline}
-    br.pc{display:none}
-    header.site .bar{height:56px}
-    header.site .logo img{height:30px}
-    .tabs ul{padding:7px 12px}
-    .tabs a{padding:6px 12px;font-size:.86rem}
-    .worries{gap:12px}
-    .worry{padding:16px 12px}
-    .worry .ic{width:72px;height:72px}
-    .worry .ic svg{width:46px;height:46px}
-    .worry p{font-size:.88rem}
-    .str3,.feat,.pair,.split,.reasons,.flow-month,.qlist,.incl ul{grid-template-columns:1fr}
-    .s-card{display:grid;grid-template-columns:88px 1fr;text-align:left;gap:0 16px;align-items:start;padding:20px 18px}
-    .s-card .circle{width:88px;height:88px;grid-row:span 3;margin:0}
-    .s-card .circle svg{width:34px;height:34px}
-    .s-card .circle span{font-size:.95rem}
-    .s-card p{margin-bottom:6px}
-    .lv{grid-template-columns:1fr;gap:12px}
-    .lv-step:nth-child(1),.lv-step:nth-child(2){margin-top:0}
-    .lv-step:nth-child(1){margin-right:24%}
-    .lv-step:nth-child(2){margin-left:12%;margin-right:12%}
-    .lv-step:nth-child(3){margin-left:24%}
-    .lv-step{padding:14px 14px 16px}
-    .ex-flow{grid-template-columns:1fr}
-    .ex-flow span{transform:rotate(90deg);height:18px;line-height:18px}
-    .sd-head{align-items:flex-start;gap:12px}
-    .sd-head .no{width:56px;height:56px}
-    .sd-head .no b{font-size:1.3rem}
-    .sd-head h2{font-size:1.22rem}
-    .about-item{grid-template-columns:48px 1fr;gap:4px 14px}
-    .about-item .n{width:46px;height:46px;font-size:1.1rem}
-    .chev{grid-template-columns:1fr}
+    header.site nav a.nl{display:none}
+    html{scroll-padding-top:112px}
+    header.site .sp-tabs{display:flex;gap:6px;overflow-x:auto;padding:0 12px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+    .sp-tabs::-webkit-scrollbar{display:none}
+    .sp-tabs a{flex:none;display:flex;align-items:center;min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font-size:.9rem;font-weight:700;white-space:nowrap}
+    .sp-tabs a.on{background:var(--navy);border-color:var(--navy);color:#fff}
+    header.site .wrap{height:60px}
+    header.site img{height:32px}
+    .checks,.grid3,.grid2,.values,.flow-month,.qlist,.incl ul{grid-template-columns:1fr}
+    .values div+div{border-left:0;border-top:1px solid var(--line)}
+    .about-item{grid-template-columns:44px 1fr;gap:4px 12px}
+    .about-item .n{font-size:1.7rem}
+    .grid4{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr;gap:28px}
+    .step:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-20px;margin:0 0 0 -8px;border-left:8px solid transparent;border-right:8px solid transparent;border-top:12px solid var(--navy);border-bottom:0}
+    .step:nth-child(2)::after{display:block}
     .promise{grid-template-columns:60px 1fr}
-    .promise .n{font-size:1.6rem}
+    .promise .n{font-size:1.7rem}
     .route{grid-template-columns:1fr;gap:0}
     .route .arrow{transform:rotate(90deg);height:34px}
     .price-row{grid-template-columns:1fr}
     .price-row .l{padding:10px 16px}
     .price-row strong{font-size:1.86rem}
-    .steps{grid-template-columns:1fr;gap:28px}
-    .step:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-20px;margin:0 0 0 -8px;border-left:8px solid transparent;border-right:8px solid transparent;border-top:12px solid var(--navy);border-bottom:0}
-    .step:nth-child(2)::after{display:block}
     .tl{grid-template-columns:1fr;padding-left:20px}
     .tl .y{font-size:.95rem;color:var(--blue)}
     .hero-ctas{flex-direction:column}
-    .qa-item{padding:18px 16px}
-    .qa-q,.qa-a{grid-template-columns:38px 1fr;gap:10px}
-    .qa-q .q,.qa-a .a{width:38px;height:38px;font-size:1.1rem}
-    .qa-q h3{font-size:1rem}
-    .mode .m{font-size:.95rem}
     .hero-ctas .btn{width:100%}
     .final .btn-line{min-width:0;width:100%}
     body{padding-bottom:76px}
     .stickybar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);transition:transform .25s}
     .stickybar.hide{transform:translateY(110%)}
-    .stickybar a{display:flex;align-items:center;justify-content:center;min-height:48px;background:var(--line-green);color:#fff;font-weight:700;font-size:1rem;border-radius:999px}
-  }
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    .js .panel.on{animation:none}
-    .poly{transition:none;transform:none}
+    .stickybar a{display:flex;align-items:center;justify-content:center;min-height:48px;background:var(--line-green);color:#fff;font-weight:700;font-size:1rem;border-radius:4px}
   }
 </style>
-<script>document.documentElement.className+=' js';</script>
 </head>
 <body>
 
 <div class="topbar">新規開校キャンペーン！<br class="sp3">今なら<b>限定10名</b>入塾金<b>無料！</b></div>
 
 <header class="site">
-  <div class="wrap bar">
-    <a class="logo" href="#home" data-tab="home"><img src="logo.jpg" alt="信稀塾"></a>
-    <a class="btn btn-line btn-sm" href="https://lin.ee/URgXpEQ" target="_blank" rel="noopener">LINEで無料相談</a>
+  <div class="wrap">
+    <a href="#top"><img src="logo.jpg" alt="信稀塾"></a>
+    <nav>
+      <a class="nl" href="#about">信稀塾の考え方</a>
+      <a class="nl" href="#method">指導の特長</a>
+      <a class="nl" href="#parents">保護者の方へ</a>
+      <a class="nl" href="#price">料金</a>
+      <a class="nl" href="#classroom">教室</a>
+      <a class="nl" href="#faq">よくある質問</a>
+      <a class="btn btn-line btn-sm" href="https://lin.ee/URgXpEQ" target="_blank" rel="noopener">公式LINEで無料相談</a>
+    </nav>
   </div>
-  <nav class="tabs" aria-label="ページ内タブ">
-    <ul role="tablist">
-      <li><a role="tab" href="#home" data-tab="home" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>ホーム</a></li>
-      <li><a role="tab" href="#strength" data-tab="strength" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>3つの強み</a></li>
-      <li><a role="tab" href="#month" data-tab="month" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>塾の1か月</a></li>
-      <li><a role="tab" href="#parents" data-tab="parents" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="10" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 20c0-2.2 1.2-4.2 3-4.9 2 .5 3.5 2.4 3.5 4.9"/></svg>保護者・代表</a></li>
-      <li><a role="tab" href="#price" data-tab="price" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>料金・教室</a></li>
-      <li><a role="tab" href="#faq" data-tab="faq" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.6 2.6 0 1 1 3.6 2.4c-.7.3-1.1.9-1.1 1.6v.5M12 17.2v.1"/></svg>入塾・質問</a></li>
-    </ul>
+  <nav class="sp-tabs" aria-label="ページ内メニュー">
+    <a href="#about">考え方</a>
+    <a href="#method">指導の特長</a>
+    <a href="#parents">保護者の方へ</a>
+    <a href="#founder">代表紹介</a>
+    <a href="#price">料金</a>
+    <a href="#classroom">教室</a>
+    <a href="#faq">よくある質問</a>
   </nav>
 </header>
 
 <main id="top">
 
-<!-- ================================================================ -->
-<!-- TAB: ホーム -->
-<!-- ================================================================ -->
-<div class="panel on" id="home" role="tabpanel">
-
+<!-- ===== ヒーロー ===== -->
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="tag"><i>NEW</i>新規開校｜大阪府八尾市</span>
-      <a class="mode" href="#qa3" data-tab="home">
-        <span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>オンライン</span>
-        <span class="x">×</span>
-        <span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5l8-3 8 3v16"/><path d="M9 21v-5h6v5M8 8h2M14 8h2M8 12h2M14 12h2"/></svg>貸会議室</span>
-        <span class="t">で指導中<small>なぜこの形？ →</small></span>
-      </a>
+      <span class="tag">2026年10月 開講｜大阪府八尾市</span>
       <h1>部活も、勉強も。<br><span class="mark">あきらめない高校生活を。</span></h1>
       <p class="sub">「やらされる勉強」から、<br class="sp">「自分で回せる勉強」へ。<br>仕組みと熱量で、合格させる塾。</p>
       <p class="area">八尾高校・山本高校生を中心とした、大学受験のための学習習慣サポート塾</p>
@@ -568,428 +360,112 @@
     </div>
     <div class="hero-photo">
       <img src="study.jpg" alt="自習室で勉強する生徒" width="436" height="554">
-      <div class="hero-badges">
-        <div class="hb y">無料体験<b>2週間</b></div>
-        <div class="hb">入塾金<b>0円</b>限定10名</div>
-      </div>
     </div>
   </div>
 </section>
 
-<!-- ===== 悩み ===== -->
-<section id="worry" class="bg-pale">
+<!-- ===== お悩み ===== -->
+<section id="worry">
   <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">CHECK</span>
-      <h2 class="sec">こんな悩みはありませんか？</h2>
-    </div>
-    <div class="worries">
-      <div class="worry">
-        <div class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="48" height="32" rx="4" fill="#fff" stroke="#24405d" stroke-width="3"/><path d="M28 23l11 7-11 7z" fill="#5b86b8"/><path d="M24 54h16M32 46v8" stroke="#24405d" stroke-width="3" stroke-linecap="round"/><path d="M46 6l6 6m0-6l-6 6" stroke="#e0533d" stroke-width="3" stroke-linecap="round"/></svg></div>
-        <p>映像授業や集団授業を受けているのに、なかなか成績が上がらない</p>
-      </div>
-      <div class="worry">
-        <div class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="10" width="34" height="44" rx="4" fill="#fff" stroke="#24405d" stroke-width="3"/><path d="M19 22h20M19 30h14M19 38h17" stroke="#d3dae4" stroke-width="3" stroke-linecap="round"/><circle cx="46" cy="44" r="12" fill="#ffe27a" stroke="#24405d" stroke-width="3"/><path d="M42.5 41a3.6 3.6 0 1 1 5 3.3c-.9.4-1.5 1.1-1.5 2.1M46 50.5v.2" stroke="#24405d" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></div>
-        <p>「今日なにを勉強すればいいか」がわからず、手が止まってしまう</p>
-      </div>
-      <div class="worry">
-        <div class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="22" cy="24" r="12" fill="#fff" stroke="#24405d" stroke-width="3"/><path d="M12 20c6 2 14 2 20 0M22 12c-3 4-3 20 0 24" stroke="#24405d" stroke-width="2" fill="none"/><rect x="34" y="30" width="22" height="24" rx="3" fill="#fff" stroke="#24405d" stroke-width="3"/><path d="M34 37h22M40 27v6M50 27v6" stroke="#24405d" stroke-width="3" stroke-linecap="round"/><path d="M40 44l3 3 6-6" stroke="#e0533d" stroke-width="3" stroke-linecap="round" fill="none" stroke-dasharray="3 3"/></svg></div>
-        <p>部活や学校生活と両立しながら、毎日コツコツ続ける習慣がつかない</p>
-      </div>
-      <div class="worry">
-        <div class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 54l14-22 9 12 9-16 16 26z" fill="#dfe7f1" stroke="#24405d" stroke-width="3" stroke-linejoin="round"/><path d="M40 28V8" stroke="#24405d" stroke-width="3" stroke-linecap="round"/><path d="M40 9h14l-4 5 4 5H40" fill="#f5872e" stroke="#24405d" stroke-width="2.5" stroke-linejoin="round"/><circle cx="14" cy="16" r="6" fill="none" stroke="#5b86b8" stroke-width="3" stroke-dasharray="4 3"/></svg></div>
-        <p>志望校への明確なイメージが湧かず、モチベーションが続かない</p>
-      </div>
+    <h2 class="sec">周りに流されて、<br>勉強サボってない？</h2>
+    <p class="lead">部活や文化祭準備に熱中して、勉強を後回しにしたあなたへ。</p>
+    <div class="checks">
+      <div class="check">計画を立てても続かない</div>
+      <div class="check">このやり方で合っているのか不安</div>
+      <div class="check">部活が忙しくて、周りに流されて、つい勉強が後回しになってしまう</div>
     </div>
     <p class="statement">足りないのは、能力ではありません。<br>勉強を続けられる<em>「仕組み」</em>と、それを一緒に支える<em>「伴走者」</em>です。</p>
   </div>
 </section>
 
-<!-- ===== 合格を支える4つの力 ===== -->
-<section id="four">
+<!-- ===== 信稀塾の考え方 ===== -->
+<section id="about" class="bg-pale">
   <div class="wrap">
-    <span class="eyebrow">4 POWERS</span>
-    <h2 class="sec">合格を支える4つの力</h2>
-    <p class="lead">テストの点数は「学力」と「戦略」だけでは伸びきりません。土台になる「習慣」、そして「メンタル」がある上で積み上げた力が点数になります。信稀塾は、学力と戦略はもちろん、この<b>土台づくりまで仕組みで支えます。</b></p>
-    <div class="pyr">
-      <div class="pyr-fig">
-        <svg viewBox="0 0 440 330" role="img" aria-label="合格を支える4つの力のピラミッド。上から学力、戦略、習慣、メンタル。習慣とメンタルが土台">
-          <polygon points="170,22 190,22 228,82 132,82" fill="#dfe7f1"/>
-          <polygon points="180,8 236,94 124,94" fill="#cfdcec"/>
-          <polygon points="124,100 236,100 276,162 84,162" fill="#a9c1de"/>
-          <polygon points="84,168 276,168 318,232 42,232" fill="#33587e"/>
-          <polygon points="42,238 318,238 360,302 0,302" fill="#24405d"/>
-          <g font-family="Shippori Mincho B1,serif" font-weight="800" text-anchor="middle">
-            <text x="180" y="78" font-size="22" fill="#24405d">学力</text>
-            <text x="180" y="142" font-size="24" fill="#24405d">戦略</text>
-            <text x="180" y="212" font-size="30" fill="#fff">習慣</text>
-            <text x="180" y="282" font-size="32" fill="#fff">メンタル</text>
-          </g>
-          <path d="M330 170c14 0 14 8 14 20v18c0 8 6 12 12 12-6 0-12 4-12 12v18c0 12 0 20-14 20" fill="none" stroke="#24405d" stroke-width="3"/>
-          <g font-family="Zen Maru Gothic,sans-serif" font-weight="700" text-anchor="middle" fill="#24405d">
-            <text x="400" y="196" font-size="14">信稀塾が</text>
-            <text x="400" y="216" font-size="14">一番大切に</text>
-            <text x="400" y="236" font-size="14">する</text>
-          </g>
-          <circle cx="400" cy="270" r="30" fill="#f5872e"/>
-          <text x="400" y="278" font-size="20" font-weight="800" fill="#fff" text-anchor="middle" font-family="Shippori Mincho B1,serif">土台</text>
-          <text x="180" y="326" font-size="13" fill="#565c63" text-anchor="middle" font-family="Zen Maru Gothic,sans-serif">土台がしっかりすれば、点数は自然と伸びていく</text>
-        </svg>
+    <h2 class="sec">信稀塾の考え方</h2>
+    <p class="lead">理念は「環境に抗える環境を作る」。家庭や地域、学校、周りの人間関係を理由に、自分の可能性をあきらめなくていい塾でありたいと考えています。</p>
+
+    <div class="about-item">
+      <div class="n">01</div>
+      <div>
+        <h3>授業ではなく、勉強習慣を支える塾</h3>
+        <p>高校の勉強でつまずく原因の多くは「分からない」ではなく「続かない」ことです。信稀塾では5教科を一から講義するのではなく、志望校から逆算した学習計画づくりと、その実行を毎週支えることに力を注ぎます。ゴールは、生徒が自分で考え、自分で勉強を回せる「自走力」を身につけることです。</p>
       </div>
-      <ul class="pyr-list">
-        <li><span class="dot" style="background:#a9c1de;color:#24405d">学</span><div><h3>学力</h3><p>テストで点を取るための「知識・解法・考える力」</p></div></li>
-        <li><span class="dot" style="background:#5b86b8">戦</span><div><h3>戦略</h3><p>「何を・いつ・どの順で」やるかを決める力</p></div></li>
-        <li class="base"><span class="dot" style="background:#33587e">習</span><div><h3>習慣</h3><p>気分に関係なく、毎日机に向かえる力</p></div></li>
-        <li class="base"><span class="dot" style="background:#24405d">心</span><div><h3>メンタル</h3><p>勉強へのやる気、あきらめずに続ける力</p></div></li>
-      </ul>
+    </div>
+    <div class="about-item">
+      <div class="n">02</div>
+      <div>
+        <h3>「分かる」で終わらせず、「できる」まで</h3>
+        <p>成績が上がるのは、授業で理解した内容を、自分の手で解けるようになったときです。信稀塾では「授業を聞く時間」を「自分で手を動かす時間」に変えます。分からない問題はAIと講師に質問したあと、「なぜその間違いが起きやすいのか」の分析まで行い、毎週の確認テストで「本当にできるようになったか」を確かめます。</p>
+      </div>
+    </div>
+    <div class="about-item">
+      <div class="n">03</div>
+      <div>
+        <h3>やる気は落ちる前提で、仕組みをつくる</h3>
+        <p>どんな生徒にも、やる気が出ない日はあります。信稀塾では「最低限のToDo」と「余裕がある日のToDo」の2段階で計画を立て、調子が悪い日でも最低ラインだけは守れるように設計します。叱って管理するのではなく、勉強タイプ診断で本人の特性や生活リズムを理解したうえで、続けられる習慣をつくります。</p>
+      </div>
+    </div>
+
+    <div class="values">
+      <div><h3>仕組みで支える</h3><p>努力不足だけを問題にせず、続かない原因を見つけて改善策を設計します。</p></div>
+      <div><h3>熱量を持って伴走する</h3><p>調子を崩した時こそ対話し、もう一度目標に向かえるよう支えます。</p></div>
+      <div><h3>成果に責任を持つ</h3><p>教えて満足せず、生徒の変化を確かめて指導を改善し続けます。</p></div>
     </div>
   </div>
 </section>
 
-<!-- ===== 他塾との違い（レーダー） ===== -->
-<section id="diff" class="bg-pale">
+<!-- ===== 指導の特長 ===== -->
+<section id="method">
   <div class="wrap">
-    <span class="eyebrow">DIFFERENCE</span>
-    <h2 class="sec">ほかの塾との違いは、<br class="sp">「習慣」と「メンタル」</h2>
-    <p class="lead">一般的な授業型の塾が得意なのは「学力」を伸ばす授業。信稀塾は、その手前でつまずきやすい「習慣」と「メンタル」に特化して、合格までの土台を支えます。</p>
-    <div class="radar">
-      <div class="radar-fig" id="radarFig">
-        <svg viewBox="0 0 300 300" role="img" aria-label="レーダーチャート。信稀塾は習慣とメンタルが最大、一般的な授業型の塾は学力が最大">
-          <g fill="none" stroke="#d3dae4">
-            <polygon points="150,50 250,150 150,250 50,150"/>
-            <polygon points="150,83 217,150 150,217 83,150"/>
-            <polygon points="150,117 183,150 150,183 117,150"/>
-            <path d="M150 50V250M50 150H250"/>
-          </g>
-          <polygon class="poly" points="150,90 250,150 150,190 130,150" fill="rgba(120,130,143,.25)" stroke="#78828f" stroke-width="2" stroke-dasharray="6 4"/>
-          <polygon class="poly" points="150,90 240,150 150,250 50,150" fill="rgba(51,88,126,.45)" stroke="#24405d" stroke-width="3" stroke-linejoin="round"/>
-          <g font-family="Shippori Mincho B1,serif" font-weight="800" font-size="17" text-anchor="middle">
-            <text x="150" y="38" fill="#24405d">戦略</text>
-            <text x="276" y="156" fill="#24405d">学力</text>
-            <text x="150" y="278" fill="#f5872e">習慣</text>
-            <text x="26" y="146" fill="#f5872e">メン</text>
-            <text x="26" y="166" fill="#f5872e">タル</text>
-          </g>
-          <g fill="#f5872e"><circle cx="150" cy="250" r="5"/><circle cx="50" cy="150" r="5"/></g>
-        </svg>
-        <div class="legend"><span><i style="background:#33587e"></i>信稀塾</span><span><i style="background:#b7bec7"></i>一般的な授業型の塾</span></div>
-        <small>※ 当塾の評価によるイメージ図です</small>
-      </div>
-      <div class="cmp">
-        <div><b>戦略</b><p>志望校選び・学習計画</p></div>
-        <div><b>学力</b><p>授業の代わりに、AI×講師の「質問ストック＆根本分析」で弱点を攻略。学力もしっかり伸ばします</p></div>
-        <div class="hl"><b>習慣</b><p>毎日のToDo・自習・確認テストで、勉強が途切れない仕組みをつくる</p></div>
-        <div class="hl"><b>メンタル</b><p>声かけ・動機づけ・志望校の現役大学生とのつながりで、やる気を支える</p></div>
-      </div>
+    <h2 class="sec">合格に必要な4つの力</h2>
+    <p class="lead">大学受験の合格には「戦略・学力・習慣・メンタル」の4つがそろう必要があります。信稀塾は、その中でも特に「習慣」と「メンタル」に力を入れています。</p>
+    <div class="grid4">
+      <div class="card"><span class="cap">志望校選び・学習計画</span><h3>戦略</h3><p>月初面談で志望校までの現在地を確認し、年間・月間の計画を一緒に立てます。</p></div>
+      <div class="card"><span class="cap">問題を解く力</span><h3>学力</h3><p>「分からない」をストックし、AIと大学生の受験ノウハウで苦手の根本を分析します。</p></div>
+      <div class="card hl"><span class="cap">毎日続ける仕組み</span><h3>習慣</h3><p>ToDo作成・週次面談・確認テストで、部活がある日も勉強が途切れないようにします。</p></div>
+      <div class="card hl"><span class="cap">気持ちの波への備え</span><h3>メンタル</h3><p>勉強タイプ診断で、日々の勉強習慣の作り方をそれぞれに合わせます。大学生活の「生の声」を聴ける制度も実装予定です。</p></div>
     </div>
-  </div>
-</section>
 
-<!-- ===== 3つの強み（概要） ===== -->
-<section id="str-summary">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">STRENGTH</span>
-      <h2 class="sec">信稀塾の3つの強み</h2>
+    <h3 class="sub-h">「分からない」を、学力に変える4ステップ</h3>
+    <p class="lead" style="margin-bottom:24px">学力を伸ばすために行うのは、AIと大学生の受験ノウハウをもとにした「生徒課題の本質的な解説」です。定期テストで間違えた問題や、日々の自習で分からなかった問題を分析し、その子に共通する課題を導き出して、根本的な問題から解決します。</p>
+    <div class="steps">
+      <div class="step"><span class="lb">STEP 1</span><h3>集める</h3><p>定期テストで間違えた問題と、日々の自習で分からなかった問題</p></div>
+      <div class="step"><span class="lb">STEP 2</span><h3>ためる</h3><p>「分からない」をその場かぎりにせず、ストックしておく</p></div>
+      <div class="step"><span class="lb">STEP 3</span><h3>分析する</h3><p>AIと大学生の受験ノウハウで、間違いに共通するクセを探す</p></div>
+      <div class="step last"><span class="lb">STEP 4</span><h3>解決する</h3><p>その子に共通する課題を特定し、根本から対策を立てる</p></div>
     </div>
-    <div class="str3">
-      <div class="s-card">
-        <div class="circle c1"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 40h10V30h10V20h10V10h6"/><path d="M36 6l6 4-6 4"/></svg><span>習慣</span></div>
-        <h3>「レベルアップ形式」で、<br class="pc">やらされる勉強から「自走」へ</h3>
-        <p>最初は「今日やること」を塾が指定。成長に合わせて、自分で計画を回せる力を段階的に育てます。</p>
-        <a href="#s1" data-tab="strength">くわしく見る →</a>
-      </div>
-      <div class="s-card">
-        <div class="circle c2"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18l20-10 20 10-20 10z"/><path d="M12 22v10c0 3 6 6 12 6s12-3 12-6V22"/><path d="M44 18v12"/></svg><span>メンタル</span></div>
-        <h3>志望校・志望学部の<br class="pc">「現役大学生」と直接つながれる</h3>
-        <p>やる気を「根性」に頼らず、憧れをリアルな目標に変える環境を用意しています。</p>
-        <a href="#s2" data-tab="strength">くわしく見る →</a>
-      </div>
-      <div class="s-card">
-        <div class="circle c3"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="14" width="28" height="22" rx="6"/><path d="M24 14V8M18 24v2M30 24v2M18 31h12"/><circle cx="24" cy="7" r="2"/><path d="M6 22v6M42 22v6"/></svg><span>学力保証</span></div>
-        <h3>AI×講師の「質問ストック＆<br class="pc">根本分析」で弱点を攻略</h3>
-        <p>日々の質問を蓄積・分析して、苦手の正体を特定。効率よく点数を伸ばします。</p>
-        <a href="#s3" data-tab="strength">くわしく見る →</a>
-      </div>
-    </div>
-  </div>
-</section>
+    <p class="example"><b>たとえば（架空の例）</b>　間違えた問題：数学の文章題を、毎回ちがう問題で間違えている　→　見えてきた共通課題：問題文の条件を式に置き換える手順があいまい　→　対策：条件を図や表に書き出してから式を立てる練習をToDoに</p>
 
-<!-- ===== Q&A ===== -->
-<section id="qa" class="bg-pale">
-  <div class="wrap">
-    <span class="eyebrow">Q&amp;A</span>
-    <h2 class="sec">よくいただくご質問</h2>
-    <p class="lead">体験や相談の前に、よく聞かれることにお答えします。</p>
-    <div class="qa">
-
-      <div class="qa-item" id="qa1">
-        <div class="qa-q"><span class="q">Q</span><h3>習慣やメンタルはわかったけど、肝心の「学力」や「わからない問題の解決」は大丈夫？</h3></div>
-        <div class="qa-a"><span class="a">A</span><div>
-          <p class="lead-a">ご安心ください。<span class="mark">「質問のストックと根本分析」</span>で、学力を効率よく伸ばします。</p>
-          <div class="mini-flow"><span>質問をすぐ解決</span><i>→</i><span>質問をすべてストック</span><i>→</i><span>苦手の正体を特定</span><i>→</i><span class="hl">対策・戦略を決める</span></div>
-          <p>わからない問題は、AIと信稀塾の講師がしっかり回答して解決します。ただ、教えて終わりにはしません。テストの答案や過去問に加えて、日々の<b>「質問内容」もすべてデータとしてストック</b>します。溜まった質問を分析すると、その生徒ならではの「苦手の正体」や「間違いの共通項」がはっきり見えてきます。</p>
-          <div class="split">
-            <div><b>根本から潰す</b>この苦手は、原因からつぶしにいく</div>
-            <div><b>戦略的に避ける</b>本番では無理に立ち向かわず、他の分野で点を取る</div>
-          </div>
-          <p style="margin-top:10px">苦手の正体まで見抜いたうえで、どちらで攻めるかを判断します。ただ授業を聞くよりも効率よく弱点を攻略でき、八尾高校・山本高校などの生徒が、自分で効率よく勉強して結果を出せる環境を整えています。</p>
-        </div></div>
-      </div>
-
-      <div class="qa-item" id="qa2">
-        <div class="qa-q"><span class="q">Q</span><h3>計画を立てて管理する塾は他にもあるけど、何が違うの？</h3></div>
-        <div class="qa-a"><span class="a">A</span><div>
-          <p class="lead-a">大きく<span class="mark">2つ</span>違います。</p>
-          <div class="pair">
-            <div><span class="k">違い①　習慣</span><h4>ずっと管理し続けない</h4><p>「レベルアップ形式」で、自分で計画できるまで育てます。受験本番や大学進学後にも活きる「自走力」が身につきます。</p></div>
-            <div><span class="k">違い②　メンタル</span><h4>志望校の現役大学生と話せる</h4><p>塾長が厳選した志望校・志望学部の現役大学生と直接話せます。「なぜそこに行きたいのか」というメンタル面まで本気で引き上げるのが、最大の強みです。</p></div>
-          </div>
-        </div></div>
-      </div>
-
-      <div class="qa-item" id="qa3">
-        <div class="qa-q"><span class="q">Q</span><h3>なぜ「オンライン×貸会議室」で指導しているの？</h3></div>
-        <div class="qa-a"><span class="a">A</span><div>
-          <p class="lead-a">部活で忙しい高校生が、<span class="mark">いちばん勉強を続けやすい形</span>だからです。</p>
-          <div class="reasons">
-            <div class="reason">
-              <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#24405d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L20 7l15 12"/><path d="M9 16v17h22V16"/><rect x="15" y="22" width="10" height="11" fill="#ffe27a"/></svg></div>
-              <span class="no">理由 1</span>
-              <h4>家での習慣がいちばん大事</h4>
-              <p>塾に通っても、一日でいちばん長く過ごすのは家。だからこそ、家で勉強する習慣をつけておくことが欠かせません。</p>
-            </div>
-            <div class="reason">
-              <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#24405d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="21" r="13" fill="#fff"/><path d="M20 13v8l5 4"/><path d="M16 4h8"/><path d="M31 10l2-2" stroke="#f5872e"/></svg></div>
-              <span class="no">理由 2</span>
-              <h4>移動時間を勉強と休憩に</h4>
-              <p>部活で忙しい中、塾への移動時間を少しでも勉強に回せば、そのぶん休憩の時間もしっかり取れます。</p>
-            </div>
-            <div class="reason room">
-              <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#24405d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="18" width="28" height="4" rx="1" fill="#ffe27a"/><path d="M10 22v11M30 22v11"/><circle cx="14" cy="11" r="3.5"/><circle cx="26" cy="11" r="3.5"/></svg></div>
-              <span class="no">貸会議室の役割</span>
-              <h4>土日にまとめて集中</h4>
-              <p>土日の部活終わりなど、まとまった時間がとれる日にしっかりこなす場所。家以外で集中でき、気分転換にもなります。</p>
-            </div>
-          </div>
-        </div></div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ===== 結びメッセージ ===== -->
-<section class="bg-navy closing center">
-  <div class="wrap">
-    <span class="eyebrow">MESSAGE</span>
-    <h2>「教え込む」のではなく、<br><span class="mk">「自分で勉強できる<br class="sp">環境と仕組み」</span>を<br class="sp">整える塾です。</h2>
-    <div class="schools"><span>八尾高校</span><span>山本高校</span><span>地元の高校生</span></div>
-    <p>八尾高校・山本高校をはじめとする地元の高校生が、部活や学校生活と両立しながら、自分の力で志望校合格を掴み取るサポートをします。</p>
-  </div>
-</section>
-
-<div class="next-tab no-js-hide"><a href="#strength" data-tab="strength">次へ：3つの強みをくわしく見る →</a></div>
-</div>
-
-<!-- ================================================================ -->
-<!-- TAB: 3つの強み -->
-<!-- ================================================================ -->
-<div class="panel" id="strength" role="tabpanel">
-<div class="wrap">
-
-  <!-- ① 習慣 -->
-  <div class="sd" id="s1">
-    <div class="sd-head">
-      <div class="no c1"><small>POINT</small><b>01</b></div>
-      <div><span class="kw c1">習慣</span><h2>「レベルアップ形式」で、やらされる勉強から「自走」へ</h2></div>
-    </div>
-    <p class="lead">目標から逆算した月間・週間計画の作成に加え、生徒の成長に合わせて段階的に自走力を育てます。</p>
-    <div class="lv">
-      <div class="lv-step">
-        <span class="star">★</span>
-        <span class="lb">STEP 1</span>
-        <h3>徹底設計</h3>
-        <p>最初は「今日やること」を塾側で細かく指定し、迷わず机に向かえる状態を作る</p>
-        <div class="meter"><div class="t"><span>塾のサポート</span><span>自分で</span></div><div class="tr"><i style="width:80%"></i></div></div>
-      </div>
-      <div class="lv-step">
-        <span class="star">★★</span>
-        <span class="lb">STEP 2</span>
-        <h3>半自走</h3>
-        <p>週の目標を一緒に決め、日々のタスクは生徒自身が設定・塾がチェック</p>
-        <div class="meter"><div class="t"><span>塾のサポート</span><span>自分で</span></div><div class="tr"><i style="width:50%"></i></div></div>
-      </div>
-      <div class="lv-step">
-        <span class="star">★★★</span>
-        <span class="lb">STEP 3</span>
-        <h3>完全自走</h3>
-        <p>目標設定から日々の計画・振り返りまで、自分で回せる状態へ</p>
-        <div class="meter"><div class="t"><span>塾のサポート</span><span>自分で</span></div><div class="tr"><i style="width:15%"></i></div></div>
-      </div>
-    </div>
-    <p class="lv-arrow">LEVEL UP！自分で回せる力へ</p>
-    <div class="effect">
-      <div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="#24405d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4a8 8 0 0 0-5 14.2V22h10v-3.8A8 8 0 0 0 16 4z"/><path d="M12 26h8M13 29h6"/></svg></div>
-      <p><b>期待できる効果：</b>能動的に勉強することで学習の質が上がり、大学進学後にも活きる自己管理力が身につきます。</p>
-    </div>
-  </div>
-
-  <!-- ② メンタル -->
-  <div class="sd" id="s2">
-    <div class="sd-head">
-      <div class="no c2"><small>POINT</small><b>02</b></div>
-      <div><span class="kw c2">メンタル</span><h2>志望校・志望学部の「現役大学生」と直接つながれる</h2></div>
-    </div>
-    <p class="lead">モチベーションの維持を「根性」に頼らず、憧れをリアルな目標に変える環境を用意しています。</p>
-    <div class="net">
-      <div class="net-fig">
-        <svg viewBox="0 0 400 340" role="img" aria-label="あなたを中心に、産近甲龍・関関同立・大阪公立大・京阪神の現役大学生とつながるネットワーク図">
-          <g stroke="#f5872e" stroke-width="2.5" stroke-dasharray="5 5">
-            <path d="M200 170L80 70M200 170L320 70M200 170L80 270M200 170L320 270"/>
-          </g>
-          <circle cx="200" cy="170" r="118" fill="none" stroke="#dfe7f1" stroke-width="2"/>
-          <circle cx="200" cy="170" r="52" fill="#24405d"/>
-          <circle cx="200" cy="158" r="12" fill="#fff"/>
-          <path d="M180 192c2-12 10-18 20-18s18 6 20 18" fill="#fff"/>
-          <g font-family="Zen Maru Gothic,sans-serif" font-weight="700" text-anchor="middle">
-            <circle cx="80" cy="70" r="50" fill="#fff" stroke="#24405d" stroke-width="2.5"/>
-            <text x="80" y="66" font-size="15" fill="#24405d">産近甲龍</text>
-            <text x="80" y="86" font-size="11" fill="#565c63">の先輩</text>
-            <circle cx="320" cy="70" r="50" fill="#fff" stroke="#24405d" stroke-width="2.5"/>
-            <text x="320" y="66" font-size="15" fill="#24405d">関関同立</text>
-            <text x="320" y="86" font-size="11" fill="#565c63">の先輩</text>
-            <circle cx="80" cy="270" r="50" fill="#fff" stroke="#24405d" stroke-width="2.5"/>
-            <text x="80" y="266" font-size="14" fill="#24405d">大阪公立大</text>
-            <text x="80" y="286" font-size="11" fill="#565c63">の先輩</text>
-            <circle cx="320" cy="270" r="50" fill="#fff" stroke="#24405d" stroke-width="2.5"/>
-            <text x="320" y="266" font-size="15" fill="#24405d">京阪神</text>
-            <text x="320" y="286" font-size="11" fill="#565c63">の先輩</text>
-            <rect x="160" y="236" width="80" height="26" rx="13" fill="#f5872e"/>
-            <text x="200" y="254" font-size="13" fill="#fff">あなた</text>
-          </g>
-        </svg>
-      </div>
-      <div class="pts">
-        <div class="pt"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M11 7.3L6.3 15.8M13 7.3l4.7 8.5M7.5 18h9"/></svg></span><div><h3>圧倒的なネットワーク</h3><p>産近甲龍・関関同立・大阪公立大・京阪神など、塾側が厳選した優秀な現役大学生と直接話せる</p></div></div>
-        <div class="pt"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l3 3 5-6"/><circle cx="12" cy="12" r="9"/></svg></span><div><h3>学部単位でのマッチング</h3><p>興味のある大学・学部の先輩を、塾側が直接セッティングします</p></div></div>
-        <div class="pt"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><div><h3>リアルな情報と戦略</h3><p>大学での学びやキャンパスライフの雑談から、「この時期にどんな勉強をしたか」という具体的な受験アドバイスまで直接聞ける</p></div></div>
-      </div>
-    </div>
-    <div class="chat">
-      <p class="cap">たとえば…（マッチングのイメージ）</p>
-      <div class="msg-row"><span class="avatar" style="background:#5b86b8">高校生</span><p class="bubble">立命館の法学部に興味があるんですけど、実際どんな感じですか？</p></div>
-      <div class="msg-row r"><span class="avatar" style="background:#24405d">信稀塾</span><p class="bubble">現役の立命館・法学部生との対話をセッティングします！</p></div>
-      <div class="msg-row"><span class="avatar" style="background:#f5872e">先輩</span><p class="bubble">授業のことも、高2のこの時期にやってた勉強のことも、何でも聞いてね！</p></div>
-    </div>
-  </div>
-
-  <!-- ③ 学力保証 -->
-  <div class="sd" id="s3">
-    <div class="sd-head">
-      <div class="no c3"><small>POINT</small><b>03</b></div>
-      <div><span class="kw c3">学力保証</span><h2>AI×講師の「質問ストック＆根本分析」で弱点を攻略</h2></div>
-    </div>
-    <p class="lead">わからない問題を解決するだけでなく、データを蓄積して効率よく点数を伸ばします。</p>
-    <div class="cyc">
-      <div class="cyc-fig">
-        <svg viewBox="0 0 360 340" role="img" aria-label="質問、ストック、分析、対策を繰り返すサイクル図">
-          <defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b86b8"/></marker></defs>
-          <circle cx="180" cy="170" r="112" fill="none" stroke="#dfe7f1" stroke-width="18"/>
-          <g fill="none" stroke="#5b86b8" stroke-width="4" marker-end="url(#ah)">
-            <path d="M232 76A112 112 0 0 1 276 122"/>
-            <path d="M276 218A112 112 0 0 1 232 264"/>
-            <path d="M128 264A112 112 0 0 1 84 218"/>
-            <path d="M84 122A112 112 0 0 1 128 76"/>
-          </g>
-          <circle cx="180" cy="170" r="54" fill="#24405d"/>
-          <text x="180" y="164" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="Zen Maru Gothic,sans-serif">AI × 講師</text>
-          <text x="180" y="186" text-anchor="middle" font-size="12" fill="#dbe4ee" font-family="Zen Maru Gothic,sans-serif">根本分析</text>
-          <g font-family="Zen Maru Gothic,sans-serif" font-weight="700" text-anchor="middle">
-            <circle cx="180" cy="50" r="40" fill="#fff" stroke="#24405d" stroke-width="2.5"/><text x="180" y="46" font-size="15" fill="#24405d">①質問</text><text x="180" y="64" font-size="10" fill="#565c63">すぐ解決</text>
-            <circle cx="304" cy="170" r="40" fill="#fff" stroke="#24405d" stroke-width="2.5"/><text x="304" y="166" font-size="13" fill="#24405d">②ストック</text><text x="304" y="184" font-size="10" fill="#565c63">すべて蓄積</text>
-            <circle cx="180" cy="290" r="40" fill="#fff" stroke="#24405d" stroke-width="2.5"/><text x="180" y="286" font-size="15" fill="#24405d">③分析</text><text x="180" y="304" font-size="10" fill="#565c63">苦手の正体</text>
-            <circle cx="56" cy="170" r="40" fill="#f5872e"/><text x="56" y="166" font-size="15" fill="#fff">④対策</text><text x="56" y="184" font-size="10" fill="#fff">点を取る戦略</text>
-          </g>
-        </svg>
-      </div>
-      <div class="tips">
-        <div class="tip"><h3>疑問を即解決</h3><p>普段のわからない問題は、AIと信稀塾の講師が丁寧に回答します。</p></div>
-        <div class="tip"><h3>質問のストックと可視化</h3><p>過去問やテストの答案に加え、日々の「質問内容」をすべて蓄積・分析し、間違いの共通項や苦手の正体を特定します。</p></div>
-        <div class="tip"><h3>戦略的な弱点対策</h3><p>苦手を根本から潰す対策はもちろん、「本番で無理に立ち向かわず、どう避けて他で点を取るか」という実践的な入試戦略まで設計します。</p></div>
-      </div>
-    </div>
-    <div class="example">
-      <b>たとえば（架空の例）</b>
-      <div class="ex-flow">
-        <div><small>間違えた問題</small>数学の文章題を、毎回ちがう問題で間違えている</div>
-        <span>▶</span>
-        <div><small>見えてきた共通課題</small>問題文の条件を式に置き換える手順があいまい</div>
-        <span>▶</span>
-        <div><small>対策</small>条件を図や表に書き出してから式を立てる練習をToDoに</div>
-      </div>
-    </div>
-  </div>
-
-</div>
-<div class="next-tab no-js-hide"><a href="#month" data-tab="month">次へ：塾の1か月を見る →</a></div>
-</div>
-
-<!-- ================================================================ -->
-<!-- TAB: 塾の1か月 -->
-<!-- ================================================================ -->
-<div class="panel" id="month" role="tabpanel">
-<section>
-  <div class="wrap">
-    <span class="eyebrow">MONTHLY CYCLE</span>
-    <h2 class="sec">信稀塾での1か月</h2>
-    <p class="lead">勉強に必要な4つの要素を、確実に補う1か月のサイクル。毎月これを繰り返して、合格へ近づきます。</p>
-    <div class="chev">
-      <div><h3>月初</h3><p>振り返りと目標設定。現役大学生の話でやる気UP</p><span class="pw">戦略・メンタル</span></div>
-      <div><h3>毎週</h3><p>面談で1週間のやることを決定。確認テストで定着チェック</p><span class="pw">戦略・習慣</span></div>
-      <div><h3>毎日</h3><p>勉強報告。分からない問題はAI×講師で解決＆分析</p><span class="pw">習慣・学力</span></div>
-      <div class="goal">これを毎月<br>くり返して<br>合格へ！</div>
-    </div>
+    <h3 class="sub-h">指導の流れ ― 信稀塾の1か月</h3>
     <div class="flow-month">
       <div class="fm"><h3>① 月初面談（60分）</h3><p>前半30分で先月の振り返りと今月の目標のすり合わせ、後半30分で「なぜその大学に行きたいのか」を一緒に掘り下げます。志望校までの現在地を確認し、長期（第一志望合格）・中期（半年〜1年後）・短期（1か月後）の目標を設定します。</p></div>
       <div class="fm"><h3>② 週次面談（毎週）</h3><p>月の目標を1週間単位のToDoに落とし込み、部活がある日・ない日に合わせて、朝の暗記や夜の演習まで具体的に決めます。オンライン・貸会議室の期間は、LINEで「今日何ができたか」を共有できます。</p></div>
       <div class="fm"><h3>③ 週末の確認テスト</h3><p>週末に英数（または英国）の確認テストを行い、1週間の成果を確認します。結果をもとに翌週の計画を調整し、自学自習で起こりやすい「不安」や「ずれ」を早めに修正します。</p></div>
       <div class="fm"><h3>④ 毎日の自習<small>店舗開校時</small></h3><p>入室時にその日のToDoを宣言し、自習の終わりにAIが作る5分間の小テストで定着を確認します。分からない問題はAI質問対応と講師がサポートします。</p></div>
     </div>
+    <p class="small">毎月このサイクルを回し、計画と実行のずれをその都度修正します。</p>
   </div>
 </section>
 
-<section id="about" class="bg-pale">
+<!-- ===== アンケート ===== -->
+<section id="data" class="bg-pale">
   <div class="wrap">
-    <span class="eyebrow">PHILOSOPHY</span>
-    <h2 class="sec">信稀塾の考え方</h2>
-    <p class="lead">理念は「環境に抗える環境を作る」。家庭や地域、学校、周りの人間関係を理由に、自分の可能性をあきらめなくていい塾でありたいと考えています。</p>
-    <div class="about-item">
-      <div class="n">01</div>
-      <div><h3>授業ではなく、勉強習慣を支える塾</h3><p>高校の勉強でつまずく原因の多くは「分からない」ではなく「続かない」ことです。信稀塾では5教科を一から講義するのではなく、志望校から逆算した学習計画づくりと、その実行を毎週支えることに力を注ぎます。</p></div>
-    </div>
-    <div class="about-item">
-      <div class="n">02</div>
-      <div><h3>「分かる」で終わらせず、「できる」まで</h3><p>成績が上がるのは、授業で理解した内容を、自分の手で解けるようになったときです。信稀塾では「授業を聞く時間」を「自分で手を動かす時間」に変え、毎週の確認テストで「本当にできるようになったか」を確かめます。</p></div>
-    </div>
-    <div class="about-item">
-      <div class="n">03</div>
-      <div><h3>やる気は落ちる前提で、仕組みをつくる</h3><p>どんな生徒にも、やる気が出ない日はあります。「最低限のToDo」と「余裕がある日のToDo」の2段階で計画を立て、調子が悪い日でも最低ラインだけは守れるように設計します。勉強タイプ診断で本人の特性や生活リズムを理解したうえで、続けられる習慣をつくります。</p></div>
-    </div>
+    <h2 class="sec">全国の大学生500人に聞いた、<br>塾に求められていること</h2>
+    <p class="lead">私たちが独自に行った学習塾アンケート（2026年6月、全国の大学生500人が対象）の結果です。「自習室」「学習計画や進捗の管理」「大学選び・自己分析のサポート」について、回答が寄せられました。信稀塾はこの3つに応える設計です。</p>
+
+    <div class="bar"><div class="t"><span>自習室が快適でいつでも集中できた<small>（過去に通った塾の良かった点）</small></span><b>166名</b></div><div class="track"><div class="fill" style="width:45.1%"></div></div><p class="by">回答者 368名中</p></div>
+    <div class="bar"><div class="t"><span>学習計画や進捗を管理してくれるサービスが欲しい</span><b>118名</b></div><div class="track"><div class="fill" style="width:37.9%"></div></div><p class="by">回答者 311名中</p></div>
+    <div class="bar"><div class="t"><span>大学選びや自己分析のサポートが欲しい</span><b>88名</b></div><div class="track"><div class="fill" style="width:28.3%"></div></div><p class="by">回答者 311名中</p></div>
+    <p class="src">出典：信稀塾 学習塾アンケート（2026年6月実施／全国の大学生500人対象）。項目ごとに有効回答数が異なります。</p>
   </div>
 </section>
-<div class="next-tab no-js-hide" style="padding-top:40px"><a href="#parents" data-tab="parents">次へ：保護者の方へ・代表紹介 →</a></div>
-</div>
 
-<!-- ================================================================ -->
-<!-- TAB: 保護者・代表 -->
-<!-- ================================================================ -->
-<div class="panel" id="parents" role="tabpanel">
-<section class="bg-pale">
+<!-- ===== 保護者の方へ ===== -->
+<section id="parents">
   <div class="wrap">
-    <span class="eyebrow">FOR PARENTS</span>
     <h2 class="sec">保護者さまへの3つの約束</h2>
     <p class="lead">お子さまの頑張りが「見える」安心を、お届けします。</p>
+
     <div class="promise">
       <div class="n">01</div>
       <div class="b">
@@ -1015,9 +491,35 @@
   </div>
 </section>
 
+<!-- ===== 教えて先輩システム ===== -->
+<section id="senpai" class="bg-navy">
+  <div class="wrap">
+    <h2 class="sec">教えて先輩システム<span class="badge">実装予定</span></h2>
+    <p class="lead">「大学で何を学べるのか分からない」「入ってからの生活がイメージできない」――。目的があいまいなままでは、受験勉強の熱量は続きません。信稀塾では、志望大学に通う現役大学生とつながり、パンフレットには載っていない本音を聞ける仕組みをつくります。</p>
+    <div class="grid2">
+      <div class="whitecard">
+        <h3>仕組み</h3>
+        <p>生徒が志望大学・学部について知りたいことを相談 → 信稀塾が聞きたい内容を整理し、合う先輩をご紹介。塾内に該当する講師がいなくても、代表の丸田が大学間サークルを通じてつながる外部の大学生ネットワークと連携します。月初面談の「大学で学べることの調査」とも連動させます。</p>
+        <p style="font-size:.9rem;margin-top:8px">面談・オンライン・イベントなどで、先輩の話を直接聞ける機会をつくります（形式は準備中）。</p>
+      </div>
+      <div class="whitecard">
+        <h3>先輩に聞けることの例</h3>
+        <ul class="qlist" style="grid-template-columns:1fr;margin-top:6px">
+          <li>大学では、どんなことを学べるの？</li>
+          <li>履修登録ってどうやるの？</li>
+          <li>一人暮らし・生活費はいくらかかってる？</li>
+          <li>サークル・アルバイトとの両立は？</li>
+          <li>受験生のとき、やってよかったことは？</li>
+          <li>その大学・学部を選んだ理由は？</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 代表 ===== -->
 <section id="founder">
   <div class="wrap">
-    <span class="eyebrow">FOUNDER</span>
     <h2 class="sec">代表紹介</h2>
     <div class="profile">
       <img src="maruta.jpg" alt="信稀塾 代表 丸田稀月">
@@ -1029,7 +531,7 @@
       </div>
     </div>
 
-    <div class="msg bg-pale">
+    <div class="msg">
       <h3>はじめに ― 保護者の皆さまへ</h3>
       <p>お子さまは、部活動に打ち込みながらも、勉強のことをずっと気にかけているのではないでしょうか。そのもどかしさは、私自身が高校時代に味わったものです。</p>
       <p>私自身、八尾高校に通い陸上部で3年の6月まで必死に頑張ってきましたが、部活が忙しくて疲れた自分を管理できず、勉強から逃げてしまっていました。その結果、現役の大学受験では<b>あと1.75点</b>で第一志望に届きませんでした。翌年、自宅浪人を経て大阪公立大学に合格しましたが、その1年で痛感したのは、正しい計画と、それをやり切る習慣があれば結果は変えられるということです。</p>
@@ -1054,16 +556,10 @@
     <p class="small">※信稀塾は2026年開校のため、合格実績は2027年春以降に掲載予定です。</p>
   </div>
 </section>
-<div class="next-tab no-js-hide"><a href="#price" data-tab="price">次へ：料金・教室を見る →</a></div>
-</div>
 
-<!-- ================================================================ -->
-<!-- TAB: 料金・教室 -->
-<!-- ================================================================ -->
-<div class="panel" id="price" role="tabpanel">
-<section class="bg-pale">
+<!-- ===== 料金 ===== -->
+<section id="price" class="bg-pale">
   <div class="wrap">
-    <span class="eyebrow">PRICE</span>
     <h2 class="sec">料金案内</h2>
     <p class="lead">基本料金は入塾金30,000円、月謝25,000円（オンライン・貸会議室での指導期間）ですが、開校初期にあたりますので、下記の特別料金でご案内しています。</p>
 
@@ -1094,14 +590,14 @@
   </div>
 </section>
 
+<!-- ===== 教室 ===== -->
 <section id="classroom">
   <div class="wrap">
-    <span class="eyebrow">CLASSROOM</span>
     <h2 class="sec">教室のご案内</h2>
     <div class="route">
       <div class="a"><p class="t">2027年2月まで</p><h3>貸会議室での指導</h3><p style="font-size:.9rem">プリズムホール（八尾市文化会館）</p></div>
       <div class="arrow">▶</div>
-      <div class="b"><p class="t" style="color:var(--orange)">2027年3月（春休み）</p><h3 style="color:var(--navy)">店舗開校（予定）</h3><p style="font-size:.9rem;color:var(--muted)">八尾高校から自転車圏内</p></div>
+      <div class="b"><p class="t" style="color:var(--blue)">2027年3月（春休み）</p><h3 style="color:var(--navy)">店舗開校（予定）</h3><p style="font-size:.9rem;color:var(--muted)">八尾高校から自転車圏内</p></div>
     </div>
 
     <div class="where">
@@ -1114,26 +610,20 @@
 
     <h3 style="font-size:1.25rem;font-weight:800;color:var(--navy);margin-bottom:6px">2027年3月、店舗ができるとこう変わります</h3>
     <p class="small" style="margin:0 0 14px">春休みから利用できるよう準備中です。開校時間は別途お知らせします。</p>
-    <div class="feat">
-      <div><h3>自分の席がいつでもある</h3><p>予約なしで使える自習室。部活帰りや休日にすぐ勉強を始められます。</p></div>
-      <div><h3>部活帰りに寄れる距離</h3><p>八尾高校から自転車圏内。移動の時間を勉強の時間に変えられます。</p></div>
-      <div><h3>その場で質問・面談</h3><p>分からない問題をその場で解決。落ち着いた面談スペースで相談できます。</p></div>
-      <div><h3>集中できる環境</h3><p>家では誘惑が多い生徒も、勉強に集中するための空間で取り組めます。</p></div>
-      <div><h3>仲間と頑張れる</h3><p>同じ目標を持つ高校生と同じ空間で勉強し、刺激をもらえます。</p></div>
-      <div><h3>保護者さまも安心</h3><p>教室をご見学いただけます。入退室の記録は週次レポートでお知らせします。</p></div>
+    <div class="grid3">
+      <div class="card"><h3>自分の席がいつでもある</h3><p>予約なしで使える自習室。部活帰りや休日にすぐ勉強を始められます。</p></div>
+      <div class="card"><h3>部活帰りに寄れる距離</h3><p>八尾高校から自転車圏内。移動の時間を勉強の時間に変えられます。</p></div>
+      <div class="card"><h3>その場で質問・面談</h3><p>分からない問題をその場で解決。落ち着いた面談スペースで相談できます。</p></div>
+      <div class="card"><h3>集中できる環境</h3><p>家では誘惑が多い生徒も、勉強に集中するための空間で取り組めます。</p></div>
+      <div class="card"><h3>仲間と頑張れる</h3><p>同じ目標を持つ高校生と同じ空間で勉強し、刺激をもらえます。</p></div>
+      <div class="card"><h3>保護者さまも安心</h3><p>教室をご見学いただけます。入退室の記録は週次レポートでお知らせします。</p></div>
     </div>
   </div>
 </section>
-<div class="next-tab no-js-hide"><a href="#faq" data-tab="faq">次へ：入塾までの流れ・よくある質問 →</a></div>
-</div>
 
-<!-- ================================================================ -->
-<!-- TAB: 入塾・質問 -->
-<!-- ================================================================ -->
-<div class="panel" id="faq" role="tabpanel">
-<section class="bg-pale">
+<!-- ===== 入塾までの流れ・FAQ ===== -->
+<section id="faq" class="bg-pale">
   <div class="wrap">
-    <span class="eyebrow">FLOW</span>
     <h2 class="sec">ご入塾までの流れ</h2>
     <div class="steps">
       <div class="step"><span class="lb">STEP 1</span><h3>公式LINEを友だち追加</h3></div>
@@ -1161,12 +651,10 @@
     <details class="faq"><summary>部活が忙しくても通えますか？</summary><div class="ans">はい。部活の予定に合わせて、部活がある日・ない日それぞれのToDoを決めます。部活と両立したい生徒のための塾です。</div></details>
     <details class="faq"><summary>授業がなくて、成績は上がりますか？</summary><div class="ans">理解した内容を「自分で解ける」ようにする時間を増やし、毎週の確認テストで定着を確かめます。分からない問題はAIと講師に質問できるだけでなく、「どの傾向で詰まりやすく、どんな勉強法で解決できるか」までお伝えして次の勉強に繋げます。なお、成績の向上や合否をお約束するものではありません。</div></details>
     <details class="faq"><summary>講師はどんな人ですか？</summary><div class="ans">代表の丸田（八尾高校OB・大阪公立大学）を中心に、関関同立以上の現役大学生が伴走します。</div></details>
-    <details class="faq"><summary>志望校の大学生とは、どうやってつながれますか？</summary><div class="ans">面談で興味のある大学・学部をうかがい、塾側がネットワークの中から合う先輩を探してセッティングします。面談・オンラインなど、話を聞ける形式はその都度ご案内します。</div></details>
   </div>
 </section>
-</div>
 
-<!-- ===== 最終CTA（全タブ共通） ===== -->
+<!-- ===== 最終CTA ===== -->
 <section class="bg-navy final">
   <div class="wrap">
     <h2 class="sec" style="display:inline-block;text-align:left;margin-bottom:6px">まずは公式LINEで、無料相談から。</h2>
@@ -1209,72 +697,35 @@
 </div>
 <script>
 (function(){
-  /* ---- tabs ---- */
-  var panels=[].slice.call(document.querySelectorAll('.panel'));
-  var tabs=[].slice.call(document.querySelectorAll('.tabs a[data-tab]'));
-  var header=document.querySelector('header.site');
-  function panelOf(id){
-    var el=document.getElementById(id);
-    while(el && !(el.classList && el.classList.contains('panel'))) el=el.parentNode;
-    return el;
-  }
-  function show(id,target,push){
-    var p=document.getElementById(id);
-    if(!p) return;
-    panels.forEach(function(x){x.classList.toggle('on',x===p);});
-    tabs.forEach(function(t){
-      var on=t.getAttribute('data-tab')===id;
-      t.setAttribute('aria-selected',on?'true':'false');
-      if(on && t.scrollIntoView){
-        var ul=t.parentNode.parentNode; ul.scrollTo({left:t.parentNode.offsetLeft-ul.clientWidth/2+t.parentNode.clientWidth/2,behavior:'smooth'});
-      }
-    });
-    var dest=target&&document.getElementById(target)?document.getElementById(target):null;
-    var y;
-    if(dest && dest!==p){ y=dest.getBoundingClientRect().top+window.pageYOffset-header.offsetHeight-12; }
-    else { y=p.getBoundingClientRect().top+window.pageYOffset-header.offsetHeight; }
-    window.scrollTo({top:Math.max(0,y),behavior:'auto'});
-    if(push){ try{history.replaceState(null,'','#'+(target||id));}catch(e){} }
-    if(window.gtag){ try{gtag('event','tab_view',{tab_name:id});}catch(e){} }
-    checkRadar();
-  }
-  document.addEventListener('click',function(e){
-    var a=e.target.closest?e.target.closest('a[href^="#"]'):null;
-    if(!a) return;
-    var hash=a.getAttribute('href').slice(1);
-    var p=panelOf(hash)||(a.getAttribute('data-tab')&&document.getElementById(a.getAttribute('data-tab')));
-    if(!p) return;
-    e.preventDefault();
-    show(p.id,hash,true);
-  });
-  function fromHash(){
-    var h=(location.hash||'').slice(1);
-    var p=h?panelOf(h):null;
-    if(p){ show(p.id,h,false); }
-  }
-  window.addEventListener('hashchange',fromHash);
-  if(location.hash){ setTimeout(fromHash,0); }
-
-  /* ---- radar animation ---- */
-  var rf=document.getElementById('radarFig');
-  function checkRadar(){
-    if(!rf || rf.classList.contains('in')) return;
-    var r=rf.getBoundingClientRect();
-    if(r.width && r.top<(window.innerHeight||800)*0.85) rf.classList.add('in');
-  }
-  window.addEventListener('scroll',checkRadar,{passive:true});
-  checkRadar();
-
-  /* ---- sticky LINE bar ---- */
+  try{
+    var tabs=document.querySelectorAll('.sp-tabs a');
+    if(tabs.length && 'IntersectionObserver' in window){
+      var map={};
+      tabs.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+      var io=new IntersectionObserver(function(es){
+        es.forEach(function(e){
+          if(!e.isIntersecting) return;
+          var a=map[e.target.id]; if(!a) return;
+          tabs.forEach(function(t){t.classList.toggle('on',t===a);});
+          var box=a.parentNode;
+          box.scrollTo({left:a.offsetLeft-box.clientWidth/2+a.offsetWidth/2,behavior:'smooth'});
+        });
+      },{rootMargin:'-120px 0px -60% 0px'});
+      Object.keys(map).forEach(function(id){var el=document.getElementById(id); if(el) io.observe(el);});
+    }
+  }catch(err){ }
+})();
+(function(){
   try{
     var bar=document.getElementById('stickybar');
     var targets=[document.querySelector('.hero-ctas'),document.getElementById('final-cta')];
+    if(!bar) return;
     function update(){
       var vh=window.innerHeight||document.documentElement.clientHeight;
       var seen=targets.some(function(t){
         if(!t) return false;
         var r=t.getBoundingClientRect();
-        return r.height>0 && r.bottom>0 && r.top<vh;
+        return r.bottom>0 && r.top<vh;
       });
       bar.classList.toggle('hide',seen);
     }

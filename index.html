@@ -267,12 +267,50 @@
   .about-item p{color:var(--muted);font-size:.97rem}
 
   /* ---- data ---- */
-  .donuts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .donut{background:#fff;border-radius:20px;padding:22px 18px;text-align:center}
-  .donut svg{width:150px;margin:0 auto 10px}
-  .donut p{font-weight:700;font-size:.95rem;line-height:1.6}
-  .donut small{display:block;color:var(--muted);font-size:.82rem;font-weight:400}
-  .src{font-size:.85rem;color:var(--muted);margin-top:16px}
+  /* ---- hero: online x room ---- */
+  .mode{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;background:#fff;border:2px solid var(--navy);border-radius:16px;padding:10px 14px;margin-bottom:18px;color:var(--navy);box-shadow:0 4px 0 var(--pale2);max-width:520px}
+  .mode .m{display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:#fff;font-weight:700;border-radius:999px;padding:4px 14px 4px 10px;font-size:1.02rem}
+  .mode .m svg{width:20px;height:20px}
+  .mode .x{font-weight:800;color:var(--orange);font-size:1.2rem}
+  .mode .t{font-weight:700;font-size:1rem}
+  .mode .t small{display:block;font-size:.8rem;color:var(--orange);line-height:1.3}
+  .mode:hover{background:var(--pale)}
+
+  /* ---- QA ---- */
+  .qa{display:grid;gap:22px}
+  .qa-item{background:#fff;border-radius:22px;padding:24px 24px 22px;box-shadow:0 4px 14px rgba(36,64,93,.08)}
+  .qa-q{display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:center;margin-bottom:16px}
+  .qa-q .q,.qa-a .a{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:1.3rem;color:#fff}
+  .qa-q .q{background:var(--navy)}
+  .qa-q h3{font-size:1.12rem;color:var(--navy);line-height:1.55;background:var(--pale);border-radius:4px 16px 16px 16px;padding:10px 14px}
+  .qa-a{display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:start}
+  .qa-a .a{background:var(--orange)}
+  .qa-a .lead-a{font-weight:700;font-size:1.05rem;line-height:1.7;margin-bottom:10px}
+  .qa-a .lead-a .mark{font-weight:800}
+  .qa-a p{font-size:.95rem;color:var(--muted)}
+  .qa-a p+p{margin-top:8px}
+  .qa-a b{color:var(--navy)}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+  .pair div{border-radius:16px;padding:14px 16px;background:var(--pale)}
+  .pair .k{display:inline-block;font-size:.78rem;font-weight:700;color:#fff;background:var(--navy);border-radius:999px;padding:0 10px;margin-bottom:4px}
+  .pair div:nth-child(2) .k{background:var(--orange)}
+  .pair h4{font-size:1.02rem;color:var(--navy);line-height:1.5;margin-bottom:2px}
+  .pair p{font-size:.9rem;color:var(--muted);line-height:1.65}
+  .mini-flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0}
+  .mini-flow span{background:var(--pale);border-radius:999px;padding:3px 12px;font-size:.85rem;font-weight:700;color:var(--navy)}
+  .mini-flow span.hl{background:var(--orange);color:#fff}
+  .mini-flow i{font-style:normal;color:var(--orange);font-weight:800}
+  .split{margin-top:6px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .split div{border:1.5px solid var(--line);border-radius:14px;padding:10px 14px;font-size:.88rem;line-height:1.6;color:var(--muted)}
+  .split b{display:block;color:var(--navy);font-size:.95rem}
+  .reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0 4px}
+  .reason{border-radius:16px;padding:16px;text-align:center;background:var(--pale)}
+  .reason .ic{width:62px;height:62px;border-radius:50%;background:#fff;margin:0 auto 8px;display:flex;align-items:center;justify-content:center}
+  .reason .ic svg{width:36px;height:36px}
+  .reason .no{font-size:.78rem;font-weight:700;color:var(--orange);letter-spacing:.06em}
+  .reason h4{font-size:1rem;color:var(--navy);line-height:1.5;margin-bottom:4px}
+  .reason p{font-size:.86rem;color:var(--muted);line-height:1.6;text-align:left}
+  .reason.room{background:var(--cream)}
 
   /* ---- parents ---- */
   .promise{display:grid;grid-template-columns:90px 1fr;border-radius:18px;background:#fff;margin-bottom:16px;box-shadow:0 2px 10px rgba(36,64,93,.07);overflow:hidden}
@@ -428,7 +466,7 @@
     .worry .ic{width:72px;height:72px}
     .worry .ic svg{width:46px;height:46px}
     .worry p{font-size:.88rem}
-    .str3,.donuts,.feat,.flow-month,.qlist,.incl ul{grid-template-columns:1fr}
+    .str3,.feat,.pair,.split,.reasons,.flow-month,.qlist,.incl ul{grid-template-columns:1fr}
     .s-card{display:grid;grid-template-columns:88px 1fr;text-align:left;gap:0 16px;align-items:start;padding:20px 18px}
     .s-card .circle{width:88px;height:88px;grid-row:span 3;margin:0}
     .s-card .circle svg{width:34px;height:34px}
@@ -462,6 +500,11 @@
     .tl{grid-template-columns:1fr;padding-left:20px}
     .tl .y{font-size:.95rem;color:var(--blue)}
     .hero-ctas{flex-direction:column}
+    .qa-item{padding:18px 16px}
+    .qa-q,.qa-a{grid-template-columns:38px 1fr;gap:10px}
+    .qa-q .q,.qa-a .a{width:38px;height:38px;font-size:1.1rem}
+    .qa-q h3{font-size:1rem}
+    .mode .m{font-size:.95rem}
     .hero-ctas .btn{width:100%}
     .final .btn-line{min-width:0;width:100%}
     body{padding-bottom:76px}
@@ -509,6 +552,12 @@
   <div class="wrap">
     <div>
       <span class="tag"><i>NEW</i>新規開校｜大阪府八尾市</span>
+      <a class="mode" href="#qa3" data-tab="home">
+        <span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>オンライン</span>
+        <span class="x">×</span>
+        <span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5l8-3 8 3v16"/><path d="M9 21v-5h6v5M8 8h2M14 8h2M8 12h2M14 12h2"/></svg>貸会議室</span>
+        <span class="t">で指導中<small>なぜこの形？ →</small></span>
+      </a>
       <h1>部活も、勉強も。<br><span class="mark">あきらめない高校生活を。</span></h1>
       <p class="sub">「やらされる勉強」から、<br class="sp">「自分で回せる勉強」へ。<br>仕組みと熱量で、合格させる塾。</p>
       <p class="area">八尾高校・山本高校生を中心とした、大学受験のための学習習慣サポート塾</p>
@@ -613,7 +662,7 @@
             <path d="M150 50V250M50 150H250"/>
           </g>
           <polygon class="poly" points="150,90 250,150 150,190 130,150" fill="rgba(120,130,143,.25)" stroke="#78828f" stroke-width="2" stroke-dasharray="6 4"/>
-          <polygon class="poly" points="150,90 210,150 150,250 50,150" fill="rgba(51,88,126,.45)" stroke="#24405d" stroke-width="3" stroke-linejoin="round"/>
+          <polygon class="poly" points="150,90 240,150 150,250 50,150" fill="rgba(51,88,126,.45)" stroke="#24405d" stroke-width="3" stroke-linejoin="round"/>
           <g font-family="Shippori Mincho B1,serif" font-weight="800" font-size="17" text-anchor="middle">
             <text x="150" y="38" fill="#24405d">戦略</text>
             <text x="276" y="156" fill="#24405d">学力</text>
@@ -628,7 +677,7 @@
       </div>
       <div class="cmp">
         <div><b>戦略</b><p>志望校選び・学習計画</p></div>
-        <div><b>学力</b><p>授業・解説（信稀塾は授業の代わりにAI×講師の質問対応と弱点分析）</p></div>
+        <div><b>学力</b><p>授業の代わりに、AI×講師の「質問ストック＆根本分析」で弱点を攻略。学力もしっかり伸ばします</p></div>
         <div class="hl"><b>習慣</b><p>毎日のToDo・自習・確認テストで、勉強が途切れない仕組みをつくる</p></div>
         <div class="hl"><b>メンタル</b><p>声かけ・動機づけ・志望校の現役大学生とのつながりで、やる気を支える</p></div>
       </div>
@@ -666,27 +715,67 @@
   </div>
 </section>
 
-<!-- ===== アンケート ===== -->
-<section id="data" class="bg-pale">
+<!-- ===== Q&A ===== -->
+<section id="qa" class="bg-pale">
   <div class="wrap">
-    <span class="eyebrow">RESEARCH</span>
-    <h2 class="sec">全国の大学生500人に聞いた、<br>塾に求められていること</h2>
-    <p class="lead">私たちが独自に行った学習塾アンケート（2026年6月、全国の大学生500人が対象）の結果です。信稀塾は、この3つに応える設計です。</p>
-    <div class="donuts">
-      <div class="donut">
-        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="48" fill="none" stroke="#dfe7f1" stroke-width="16"/><circle cx="60" cy="60" r="48" fill="none" stroke="#24405d" stroke-width="16" stroke-dasharray="136 302" transform="rotate(-90 60 60)" stroke-linecap="round"/><text x="60" y="58" text-anchor="middle" font-size="24" font-weight="800" fill="#24405d" font-family="Shippori Mincho B1,serif">45.1%</text><text x="60" y="78" text-anchor="middle" font-size="11" fill="#565c63">166名/368名</text></svg>
-        <p>自習室が快適でいつでも集中できた<small>（過去に通った塾の良かった点）</small></p>
+    <span class="eyebrow">Q&amp;A</span>
+    <h2 class="sec">よくいただくご質問</h2>
+    <p class="lead">体験や相談の前に、よく聞かれることにお答えします。</p>
+    <div class="qa">
+
+      <div class="qa-item" id="qa1">
+        <div class="qa-q"><span class="q">Q</span><h3>習慣やメンタルはわかったけど、肝心の「学力」や「わからない問題の解決」は大丈夫？</h3></div>
+        <div class="qa-a"><span class="a">A</span><div>
+          <p class="lead-a">ご安心ください。<span class="mark">「質問のストックと根本分析」</span>で、学力を効率よく伸ばします。</p>
+          <div class="mini-flow"><span>質問をすぐ解決</span><i>→</i><span>質問をすべてストック</span><i>→</i><span>苦手の正体を特定</span><i>→</i><span class="hl">対策・戦略を決める</span></div>
+          <p>わからない問題は、AIと信稀塾の講師がしっかり回答して解決します。ただ、教えて終わりにはしません。テストの答案や過去問に加えて、日々の<b>「質問内容」もすべてデータとしてストック</b>します。溜まった質問を分析すると、その生徒ならではの「苦手の正体」や「間違いの共通項」がはっきり見えてきます。</p>
+          <div class="split">
+            <div><b>根本から潰す</b>この苦手は、原因からつぶしにいく</div>
+            <div><b>戦略的に避ける</b>本番では無理に立ち向かわず、他の分野で点を取る</div>
+          </div>
+          <p style="margin-top:10px">苦手の正体まで見抜いたうえで、どちらで攻めるかを判断します。ただ授業を聞くよりも効率よく弱点を攻略でき、八尾高校・山本高校などの生徒が、自分で効率よく勉強して結果を出せる環境を整えています。</p>
+        </div></div>
       </div>
-      <div class="donut">
-        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="48" fill="none" stroke="#dfe7f1" stroke-width="16"/><circle cx="60" cy="60" r="48" fill="none" stroke="#f5872e" stroke-width="16" stroke-dasharray="114 302" transform="rotate(-90 60 60)" stroke-linecap="round"/><text x="60" y="58" text-anchor="middle" font-size="24" font-weight="800" fill="#24405d" font-family="Shippori Mincho B1,serif">37.9%</text><text x="60" y="78" text-anchor="middle" font-size="11" fill="#565c63">118名/311名</text></svg>
-        <p>学習計画や進捗を管理してくれるサービスが欲しい</p>
+
+      <div class="qa-item" id="qa2">
+        <div class="qa-q"><span class="q">Q</span><h3>計画を立てて管理する塾は他にもあるけど、何が違うの？</h3></div>
+        <div class="qa-a"><span class="a">A</span><div>
+          <p class="lead-a">大きく<span class="mark">2つ</span>違います。</p>
+          <div class="pair">
+            <div><span class="k">違い①　習慣</span><h4>ずっと管理し続けない</h4><p>「レベルアップ形式」で、自分で計画できるまで育てます。受験本番や大学進学後にも活きる「自走力」が身につきます。</p></div>
+            <div><span class="k">違い②　メンタル</span><h4>志望校の現役大学生と話せる</h4><p>塾長が厳選した志望校・志望学部の現役大学生と直接話せます。「なぜそこに行きたいのか」というメンタル面まで本気で引き上げるのが、最大の強みです。</p></div>
+          </div>
+        </div></div>
       </div>
-      <div class="donut">
-        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="48" fill="none" stroke="#dfe7f1" stroke-width="16"/><circle cx="60" cy="60" r="48" fill="none" stroke="#5b86b8" stroke-width="16" stroke-dasharray="85 302" transform="rotate(-90 60 60)" stroke-linecap="round"/><text x="60" y="58" text-anchor="middle" font-size="24" font-weight="800" fill="#24405d" font-family="Shippori Mincho B1,serif">28.3%</text><text x="60" y="78" text-anchor="middle" font-size="11" fill="#565c63">88名/311名</text></svg>
-        <p>大学選びや自己分析のサポートが欲しい</p>
+
+      <div class="qa-item" id="qa3">
+        <div class="qa-q"><span class="q">Q</span><h3>なぜ「オンライン×貸会議室」で指導しているの？</h3></div>
+        <div class="qa-a"><span class="a">A</span><div>
+          <p class="lead-a">部活で忙しい高校生が、<span class="mark">いちばん勉強を続けやすい形</span>だからです。</p>
+          <div class="reasons">
+            <div class="reason">
+              <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#24405d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L20 7l15 12"/><path d="M9 16v17h22V16"/><rect x="15" y="22" width="10" height="11" fill="#ffe27a"/></svg></div>
+              <span class="no">理由 1</span>
+              <h4>家での習慣がいちばん大事</h4>
+              <p>塾に通っても、一日でいちばん長く過ごすのは家。だからこそ、家で勉強する習慣をつけておくことが欠かせません。</p>
+            </div>
+            <div class="reason">
+              <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#24405d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="21" r="13" fill="#fff"/><path d="M20 13v8l5 4"/><path d="M16 4h8"/><path d="M31 10l2-2" stroke="#f5872e"/></svg></div>
+              <span class="no">理由 2</span>
+              <h4>移動時間を勉強と休憩に</h4>
+              <p>部活で忙しい中、塾への移動時間を少しでも勉強に回せば、そのぶん休憩の時間もしっかり取れます。</p>
+            </div>
+            <div class="reason room">
+              <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#24405d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="18" width="28" height="4" rx="1" fill="#ffe27a"/><path d="M10 22v11M30 22v11"/><circle cx="14" cy="11" r="3.5"/><circle cx="26" cy="11" r="3.5"/></svg></div>
+              <span class="no">貸会議室の役割</span>
+              <h4>土日にまとめて集中</h4>
+              <p>土日の部活終わりなど、まとまった時間がとれる日にしっかりこなす場所。家以外で集中でき、気分転換にもなります。</p>
+            </div>
+          </div>
+        </div></div>
       </div>
+
     </div>
-    <p class="src">出典：信稀塾 学習塾アンケート（2026年6月実施／全国の大学生500人対象）。項目ごとに有効回答数が異なります。</p>
   </div>
 </section>
 

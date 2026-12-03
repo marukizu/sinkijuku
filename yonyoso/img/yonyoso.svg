@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" font-family="'Yu Mincho','YuMincho','Hiragino Mincho ProN','Noto Serif JP',serif" text-anchor="middle">
+  <g fill="none" stroke-width="2">
+    <circle cx="260" cy="168" r="120" stroke="#22201c"/>
+    <circle cx="168" cy="260" r="120" stroke="#22201c"/>
+    <circle cx="352" cy="260" r="120" stroke="#22201c"/>
+    <circle cx="260" cy="352" r="120" stroke="#b5472a"/>
+  </g>
+  <circle cx="260" cy="260" r="38" fill="#1a3a6b"/>
+  <text x="260" y="268" font-size="24" fill="#f6f3ec" letter-spacing="2">合格</text>
+  <g font-size="30" font-weight="700" fill="#22201c" letter-spacing="4">
+    <text x="260" y="112">戦略</text>
+    <text x="104" y="270">習慣</text>
+    <text x="416" y="270">学力</text>
+    <text x="260" y="430" fill="#b5472a">心と体</text>
+  </g>
+  <g font-size="14" fill="#6b655b" letter-spacing="3">
+    <text x="260" y="84">壱</text>
+    <text x="104" y="234">弐</text>
+    <text x="416" y="234">参</text>
+    <text x="260" y="400">肆</text>
+  </g>
+</svg>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自己診断 ｜ 大学受験に必要な四つの要素 ｜ 信稀塾</title>
+<meta name="description" content="十二の質問に答えて、戦略・習慣・学力・心と体の四つの要素のバランスを診断します。">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-title" href="index.html"><img src="img/favicon.svg" alt="" width="34" height="34">大学受験 四つの要素</a>
+  <nav class="gnav" aria-label="メインメニュー">
+    <ul>
+      <li><a href="index.html">はじめに</a></li>
+      <li><a href="senryaku.html">壱 戦略</a></li>
+      <li><a href="shukan.html">弐 習慣</a></li>
+      <li><a href="gakuryoku.html">参 学力</a></li>
+      <li><a href="kokoro.html">肆 心と体</a></li>
+      <li><a href="shindan.html" aria-current="page">自己診断</a></li>
+    </ul>
+  </nav>
+</header>
+<hr class="rule">
+
+<main>
+
+  <div class="page-hero">
+    <img src="img/favicon.svg" alt="四つの円が集まった図" width="180" height="180">
+    <div>
+      <h1>自己診断</h1>
+      <p>十二の質問で、いまの自分の<br>「四つの要素」のバランスを知る。</p>
+    </div>
+  </div>
+
+  <section class="section" aria-labelledby="s1">
+    <div class="section-head">
+      <h2 id="s1">あてはまるものを選ぶ</h2>
+    </div>
+    <p>
+      直感で答えてかまいません。「はい」は2点、「ときどき」は1点、「いいえ」は0点として、
+      要素ごとに100点満点に換算します。回答はどこにも送信されません。
+    </p>
+    <form class="quiz" id="quiz">
+      <fieldset data-element="senryaku">
+        <legend><span class="tag">戦略</span>Q1. 第一志望の大学・学部が決まっている</legend>
+        <div class="choices">
+          <label><input type="radio" name="q1" value="2">はい</label>
+          <label><input type="radio" name="q1" value="1">ときどき・半分くらい</label>
+          <label><input type="radio" name="q1" value="0">いいえ</label>
+        </div>
+      </fieldset>
+      <fieldset data-element="senryaku">
+        <legend><span class="tag">戦略</span>Q2. 志望校の入試科目と配点を知っている</legend>
+        <div class="choices">
+          <label><input type="radio" name="q2" value="2">はい</label>
+          <label><input type="radio" name="q2" value="1">ときどき・半分くらい</label>
+          <label><input type="radio" name="q2" value="0">いいえ</label>
+        </div>
+      </fieldset>
+      <fieldset data-element="senryaku">
+        <legend><span class="tag">戦略</span>Q3. 本番から逆算した月ごとの目標がある</legend>
+        <div class="choices">
+          <label><input type="radio" name="q3" value="2">はい</label>
+          <label><input type="radio" name="q3" value="1">ときどき・半分くらい</label>
+          <label><input type="radio" name="q3" value="0">いいえ</label>
+        </div>
+      </fieldset>
+      <fieldset data-element="shukan">
+        <legend><span class="tag">習慣</span>Q4. ほぼ毎日、決まった時間に勉強を始めている</legend>
+        <div class="choices">
+          <label><input type="radio" name="q4" value="2">はい</label>
+          <label><input type="radio" name="q4" value="1">ときどき・半分くらい</label>
+          <label><input type="radio" name="q4" value="0">いいえ</label>
+        </div>
+      </fieldset>
+      <fieldset data-element="shukan">
+        <legend><span class="tag">習慣</span>Q5. やる気が出ない日でも、少しは勉強している</legend>
+        <div class="choices">
+          <label><input type="radio" name="q5" value="2">はい</label>
+          <label><input type="radio" name="q5" value="1">ときどき・半分くらい</label>
+          <label><input type="radio" name="q5" value="0">いいえ</label>
+        </div>
+      </fieldset>
+      <fieldset data-element="shukan">
+        <legend><span class="tag">習慣</span>Q6. 勉強した内容や時間を記録している</legend>
+        <div class="choices">
+          <label><input type="radio" name="q6" value="2">はい</label>
+          <label><input type="radio" name="q6" value="1">ときどき・半分くらい</label>
+          <label><input type="radio" name="q6" value="0">いいえ</label>
+        </div>
+      </fieldset>
+      <fieldset data-element="gakuryoku">
+        <legend><span class="tag">学力</span>Q7. 英単語や公式などの基礎に不安がない</legend>
+        <div class="choices">
+          <label><input type="radio" name="q7" value="2">はい</label>
+          <label><input type="radio" name="q7" value="1">ときどき・半分くらい</label>
+          <label><input type="radio" name="q7" value="0">いいえ</label>
+        </div>
+      </fieldset>
+      <fieldset data-element="gakuryoku">
+        <legend><span class="tag">学力</span>Q8. 間違えた問題を、解けるまで解き直している</legend>
+        <div class="choices">
+          <label><input type="radio" name="q8" value="2">はい</label>
+          <label><input type="radio" name="q8" value="1">ときどき・半分くらい</label>
+          <label><input type="radio" name="q8" value="0">いいえ</label>
+        </div>
+      </fieldset>
+      <fieldset data-element="gakuryoku">
+        <legend><span class="tag">学力</span>Q9. 志望校の過去問を解いたことがある</legend>
+        <div class="choices">
+          <label><input type="radio" name="q9" value="2">はい</label>
+          <label><input type="radio" name="q9" value="1">ときどき・半分くらい</label>
+          <label><input type="radio" name="q9" value="0">いいえ</label>
+        </div>
+      </fieldset>
+      <fieldset data-element="kokoro">
+        <legend><span class="tag">心と体</span>Q10. 毎日おおむね7時間前後眠れている</legend>
+        <div class="choices">
+          <label><input type="radio" name="q10" value="2">はい</label>
+          <label><input type="radio" name="q10" value="1">ときどき・半分くらい</label>
+          <label><input type="radio" name="q10" value="0">いいえ</label>
+        </div>
+      </fieldset>
+      <fieldset data-element="kokoro">
+        <legend><span class="tag">心と体</span>Q11. 模試の結果に一喜一憂しすぎず、次の行動を決められる</legend>
+        <div class="choices">
+          <label><input type="radio" name="q11" value="2">はい</label>
+          <label><input type="radio" name="q11" value="1">ときどき・半分くらい</label>
+          <label><input type="radio" name="q11" value="0">いいえ</label>
+        </div>
+      </fieldset>
+      <fieldset data-element="kokoro">
+        <legend><span class="tag">心と体</span>Q12. 悩みや不安を相談できる人がいる</legend>
+        <div class="choices">
+          <label><input type="radio" name="q12" value="2">はい</label>
+          <label><input type="radio" name="q12" value="1">ときどき・半分くらい</label>
+          <label><input type="radio" name="q12" value="0">いいえ</label>
+        </div>
+      </fieldset>
+      <p class="center" id="quiz-notice" aria-live="polite"></p>
+      <button type="submit" class="round-button">診断する</button>
+    </form>
+
+    <div class="result" id="result" hidden>
+      <div class="section-head">
+        <h2>あなたの四つの要素</h2>
+      </div>
+      <svg id="radar" viewBox="-50 0 480 400" role="img" aria-label="四つの要素の得点を示すレーダーチャート"></svg>
+      <p class="lead" id="result-summary"></p>
+      <ul class="result-list" id="result-list"></ul>
+      <p class="result-cta">伸びしろのある要素を、一人で立て直すのは大変です。<br>信稀塾では、診断結果をもとにした無料相談・2週間の無料体験を受け付けています。</p>
+      <p class="center promo-links">
+        <a class="more" href="../">信稀塾 公式ホームページ</a>
+        <a class="more" href="https://lin.ee/URgXpEQ" target="_blank" rel="noopener">公式LINEで無料相談</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <ul class="footer-nav">
+    <li><a href="index.html">はじめに</a></li>
+    <li><a href="senryaku.html">戦略</a></li>
+    <li><a href="shukan.html">習慣</a></li>
+    <li><a href="gakuryoku.html">学力</a></li>
+    <li><a href="kokoro.html">心と体</a></li>
+    <li><a href="shindan.html">自己診断</a></li>
+  </ul>
+  <p>大学受験に必要な四つの要素<br><a href="../">信稀塾 公式ホームページ</a></p>
+</footer>
+
+</body>
+</html>

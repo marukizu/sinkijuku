@@ -1,0 +1,800 @@
+@charset "UTF-8";
+
+/* ===== 大学受験に必要な四つの要素 共通スタイル ===== */
+
+:root {
+  --paper: #f6f3ec;
+  --paper-deep: #ece6da;
+  --ink: #22201c;
+  --sub: #6b655b;
+  --line: #cfc6b6;
+  --navy: #1a3a6b;
+  --shu: #b5472a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: "Shippori Mincho", "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  font-size: 17px;
+  line-height: 2;
+  letter-spacing: 0.04em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--navy);
+}
+
+p {
+  margin: 0 0 1.4em;
+}
+
+/* ===== ヘッダー・ナビゲーション ===== */
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 28px 6vw 18px;
+}
+
+.site-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+}
+
+.site-title img {
+  width: 34px;
+  height: 34px;
+}
+
+.gnav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 26px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gnav a {
+  color: var(--ink);
+  font-size: 15px;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+.gnav a:hover,
+.gnav a[aria-current="page"] {
+  color: var(--shu);
+  border-bottom-color: var(--shu);
+}
+
+.rule {
+  max-width: 1200px;
+  height: 1px;
+  margin: 0 auto;
+  border: 0;
+  background-color: var(--line);
+}
+
+/* ===== トップページ ヒーロー ===== */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: 48px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 72px 6vw 40px;
+}
+
+.hero-text {
+  display: flex;
+  justify-content: center;
+  gap: 36px;
+}
+
+.hero-title {
+  margin: 0;
+  writing-mode: vertical-rl;
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: 0.18em;
+}
+
+.hero-title .accent {
+  color: var(--shu);
+}
+
+.hero-lead {
+  margin: 0;
+  padding-top: 5em;
+  writing-mode: vertical-rl;
+  color: var(--sub);
+  font-size: 16px;
+  line-height: 2.2;
+  letter-spacing: 0.16em;
+}
+
+.hero-figure {
+  position: relative;
+  margin: 0;
+}
+
+.hero-figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.hero-figure figcaption {
+  margin-top: 14px;
+  color: var(--sub);
+  font-size: 13px;
+  text-align: center;
+}
+
+/* ===== カウントダウン ===== */
+
+.countdown {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px 6vw 8px;
+  text-align: center;
+}
+
+.countdown-label {
+  margin: 0;
+  color: var(--sub);
+  font-size: 15px;
+}
+
+.countdown-num {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.6;
+}
+
+.countdown-num strong {
+  color: var(--shu);
+  font-size: 64px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+/* ===== 共通セクション ===== */
+
+.section {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 72px 6vw;
+}
+
+.section-wide {
+  max-width: 1100px;
+}
+
+.section-head {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.section-head .kicker {
+  display: block;
+  color: var(--shu);
+  font-size: 14px;
+  letter-spacing: 0.3em;
+}
+
+.section-head h2 {
+  margin: 6px 0 0;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.12em;
+}
+
+.section-head::after {
+  content: "";
+  display: block;
+  width: 1px;
+  height: 48px;
+  margin: 24px auto 0;
+  background-color: var(--ink);
+}
+
+.section h3 {
+  margin: 48px 0 12px;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.lead {
+  font-size: 18px;
+  line-height: 2.2;
+}
+
+.center {
+  text-align: center;
+}
+
+blockquote.point {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+/* 区切りは背景色の箱ではなく、見出し下の縦線と余白で表現する */
+.tinted {
+  padding-top: 40px;
+}
+
+/* ===== 四つの要素（トップ） ===== */
+
+.elements {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px 72px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.element {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 0 28px;
+  align-items: start;
+}
+
+.element img {
+  width: 112px;
+  height: 112px;
+}
+
+.element .num {
+  display: block;
+  color: var(--shu);
+  font-size: 14px;
+  letter-spacing: 0.24em;
+}
+
+.element h3 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+.element p {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.more {
+  color: var(--ink);
+  font-size: 15px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--shu);
+}
+
+.more:hover {
+  color: var(--shu);
+}
+
+.diagram {
+  margin: 0 auto;
+  max-width: 520px;
+  text-align: center;
+}
+
+.diagram figcaption {
+  color: var(--sub);
+  font-size: 14px;
+}
+
+/* ===== 下層ページ見出し ===== */
+
+.page-hero {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  align-items: center;
+  gap: 40px;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 72px 6vw 24px;
+}
+
+.page-hero img {
+  width: 180px;
+  height: 180px;
+}
+
+.page-hero .num {
+  color: var(--shu);
+  font-size: 15px;
+  letter-spacing: 0.3em;
+}
+
+.page-hero h1 {
+  margin: 4px 0 12px;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.14em;
+}
+
+.page-hero p {
+  margin: 0;
+  color: var(--sub);
+}
+
+/* ===== 要点（縦線） ===== */
+
+.point {
+  margin: 32px 0;
+  padding: 4px 0 4px 24px;
+  border-left: 2px solid var(--shu);
+  font-size: 19px;
+  line-height: 2;
+}
+
+.point cite {
+  display: block;
+  color: var(--sub);
+  font-size: 14px;
+  font-style: normal;
+}
+
+/* ===== 番号付きの流れ（円と線） ===== */
+
+.steps {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.steps li {
+  position: relative;
+  padding: 0 0 36px 76px;
+  counter-increment: step;
+}
+
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  background-color: var(--paper);
+  font-size: 20px;
+  line-height: 46px;
+  text-align: center;
+}
+
+.steps li::after {
+  content: "";
+  position: absolute;
+  top: 52px;
+  bottom: 4px;
+  left: 24px;
+  width: 1px;
+  background-color: var(--line);
+}
+
+.steps li:last-child::after {
+  display: none;
+}
+
+.steps strong {
+  display: block;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+}
+
+/* ===== 表（縦罫なし・上下の太罫のみ） ===== */
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 24px 0 8px;
+}
+
+table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  border-top: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+caption {
+  padding-bottom: 10px;
+  color: var(--sub);
+  font-size: 14px;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  border-bottom: 1px solid var(--ink);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+tbody th {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.note {
+  color: var(--sub);
+  font-size: 13px;
+}
+
+/* ===== 写真（アーチ形） ===== */
+
+.photo {
+  margin: 40px auto;
+  max-width: 420px;
+  text-align: center;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 210px 210px 0 0;
+}
+
+.photo figcaption {
+  margin-top: 12px;
+  color: var(--sub);
+  font-size: 14px;
+}
+
+/* ===== 習慣トラッカー（円） ===== */
+
+.tracker {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin: 28px 0 12px;
+}
+
+.day {
+  width: 64px;
+  height: 64px;
+  padding: 0;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  background-color: transparent;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 17px;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.day.is-done {
+  border-color: #8f3820;
+  background-color: var(--shu);
+  color: #ffffff;
+}
+
+.tracker-msg {
+  min-height: 2em;
+  text-align: center;
+}
+
+.text-button {
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--sub);
+  background-color: transparent;
+  color: var(--sub);
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ===== 自己診断 ===== */
+
+.quiz fieldset {
+  margin: 0 0 8px;
+  padding: 20px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.quiz legend {
+  float: left;
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 0;
+  font-size: 17px;
+}
+
+.quiz legend .tag {
+  margin-right: 10px;
+  color: var(--shu);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+}
+
+.choices {
+  clear: both;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 28px;
+}
+
+.choices label {
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.choices input {
+  margin-right: 6px;
+  accent-color: var(--shu);
+}
+
+.round-button {
+  display: block;
+  width: 148px;
+  height: 148px;
+  margin: 48px auto 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: var(--navy);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 18px;
+  letter-spacing: 0.16em;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.round-button:hover {
+  background-color: var(--shu);
+}
+
+.result {
+  margin-top: 56px;
+  text-align: center;
+}
+
+.result[hidden] {
+  display: none;
+}
+
+.result svg {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+}
+
+.result-list {
+  margin: 24px auto 0;
+  padding: 0;
+  max-width: 620px;
+  list-style: none;
+  text-align: left;
+}
+
+.result-list li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+/* ===== 信稀塾の紹介 ===== */
+
+.promo-list {
+  margin: 32px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.promo-list li {
+  display: grid;
+  grid-template-columns: 4.5em 1fr;
+  gap: 0 20px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.promo-tag {
+  color: var(--shu);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.promo-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 40px;
+  font-size: 18px;
+}
+
+/* ===== フッター ===== */
+
+.site-footer {
+  margin-top: 40px;
+  padding: 48px 6vw 56px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--sub);
+}
+
+.site-footer::before {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 1px;
+  margin: 0 auto 32px;
+  background-color: var(--ink);
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 22px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-nav a {
+  color: var(--sub);
+  text-decoration: none;
+}
+
+.footer-nav a:hover {
+  color: var(--shu);
+}
+
+/* ===== ふわっと表示（JS有効時のみ） ===== */
+
+.js .reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ===== スマートフォン ===== */
+
+@media (max-width: 760px) {
+  body {
+    font-size: 16px;
+  }
+
+  .site-header {
+    padding: 20px 16px 14px;
+  }
+
+  .gnav ul {
+    gap: 2px 18px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 40px 16px 24px;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-lead {
+    padding-top: 3em;
+    font-size: 14px;
+  }
+
+  .section {
+    padding: 56px 16px;
+  }
+
+  .section-head h2 {
+    font-size: 26px;
+  }
+
+  .elements {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .element {
+    grid-template-columns: 80px 1fr;
+    gap: 0 18px;
+  }
+
+  .element img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .page-hero {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 48px 16px 16px;
+    text-align: center;
+  }
+
+  .page-hero img {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+  }
+
+  .page-hero h1 {
+    font-size: 34px;
+  }
+
+  .countdown-num strong {
+    font-size: 48px;
+  }
+
+  .day {
+    width: 52px;
+    height: 52px;
+    font-size: 15px;
+  }
+}
+
+.result-cta {
+  margin-top: 40px;
+  font-size: 16px;
+}
+

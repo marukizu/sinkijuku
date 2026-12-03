@@ -32,7 +32,7 @@ function setupReveal() {
 function setupCountdown() {
   const box = document.getElementById("countdown");
   if (!box) { return; }
-  const exam = new Date("2027-01-16T09:00:00+09:00");
+  const exam = new Date("2028-01-15T09:00:00+09:00");
   const days = Math.ceil((exam.getTime() - Date.now()) / (1000 * 60 * 60 * 24));
   const num = document.getElementById("countdown-days");
   const msg = document.getElementById("countdown-msg");

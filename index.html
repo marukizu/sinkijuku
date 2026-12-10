@@ -107,11 +107,10 @@
   .news-info .k{display:block;font-size:.9rem;font-weight:700;color:var(--accent);margin-bottom:4px}
   .news-info .v{display:block;font-size:1.15rem;font-weight:800;color:var(--navy);line-height:1.5}
   .news-info small{display:block;color:var(--muted);font-size:.9rem;margin-top:4px}
-  .news-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:920px;margin:0 auto 36px}
+  .news-photos{max-width:420px;margin:0 auto 36px}
   .news-photos figure{margin:0}
   .news-photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:#fff}
   .news-photos figcaption{font-size:.92rem;font-weight:700;color:var(--navy);margin-top:8px}
-  @media (max-width:760px){.news-photos{grid-template-columns:1fr}}
   .news-map{max-width:760px;margin:0 auto 36px}
   .news-map img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px;background:#fff}
   .news-cta{text-align:center}
@@ -614,14 +613,6 @@
   <div class="wrap">
     <div>
       <span class="tag"><i>NEW</i>店舗オープン｜大阪府八尾市</span>
-      <a class="mode" href="#qa3" data-tab="home">
-        <span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>オンライン</span>
-        <span class="x">×</span>
-        <span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5l8-3 8 3v16"/><path d="M9 21v-5h6v5M8 8h2M14 8h2M8 12h2M14 12h2"/></svg>貸会議室</span>
-        <span class="x">×</span>
-        <span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 13v8h14v-8"/><path d="M10 21v-5h4v5"/></svg>店舗</span>
-        <span class="t">で指導中<small>なぜこの形？ →</small></span>
-      </a>
       <a class="open-banner" href="#news" data-tab="news">
         <span class="ob-badge">店舗オープン</span>
         <span class="ob-text"><b>2026年12月、八尾市明美町に教室ができました</b><small>月・火・水 17:00〜22:00｜八尾高校から自転車で約3分　くわしく見る →</small></span>
@@ -830,33 +821,6 @@
         </div></div>
       </div>
 
-      <div class="qa-item" id="qa3">
-        <div class="qa-q"><span class="q">Q</span><h3>なぜ「オンライン×貸会議室」で指導しているの？</h3></div>
-        <div class="qa-a"><span class="a">A</span><div>
-          <p class="lead-a">部活で忙しい高校生が、<span class="mark">いちばん勉強を続けやすい形</span>だからです。</p>
-          <div class="reasons">
-            <div class="reason">
-              <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#24405d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L20 7l15 12"/><path d="M9 16v17h22V16"/><rect x="15" y="22" width="10" height="11" fill="#ffe27a"/></svg></div>
-              <span class="no">理由 1</span>
-              <h4>家での習慣がいちばん大事</h4>
-              <p>塾に通っても、一日でいちばん長く過ごすのは家。だからこそ、家で勉強する習慣をつけておくことが欠かせません。</p>
-            </div>
-            <div class="reason">
-              <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#24405d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="21" r="13" fill="#fff"/><path d="M20 13v8l5 4"/><path d="M16 4h8"/><path d="M31 10l2-2" stroke="#f5872e"/></svg></div>
-              <span class="no">理由 2</span>
-              <h4>移動時間を勉強と休憩に</h4>
-              <p>部活で忙しい中、塾への移動時間を少しでも勉強に回せば、そのぶん休憩の時間もしっかり取れます。</p>
-            </div>
-            <div class="reason room">
-              <div class="ic"><svg viewBox="0 0 40 40" fill="none" stroke="#24405d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="18" width="28" height="4" rx="1" fill="#ffe27a"/><path d="M10 22v11M30 22v11"/><circle cx="14" cy="11" r="3.5"/><circle cx="26" cy="11" r="3.5"/></svg></div>
-              <span class="no">貸会議室の役割</span>
-              <h4>土日にまとめて集中</h4>
-              <p>土日の部活終わりなど、まとまった時間がとれる日にしっかりこなす場所。家以外で集中でき、気分転換にもなります。</p>
-            </div>
-          </div>
-        </div></div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -883,16 +847,14 @@
     <span class="eyebrow">NEWS</span><br>
     <span class="news-date">2026年12月</span>
     <h2 class="news-title">信稀塾、<br class="sp"><em>店舗オープン！</em></h2>
-    <p class="news-sub">八尾市明美町に、部活帰りに寄れる教室ができました。<br>オンライン・貸会議室に加えて、店舗でも指導しています。</p>
+    <p class="news-sub">八尾市明美町に、部活帰りに寄れる教室ができました。</p>
     <div class="news-info">
       <div><span class="k">場所</span><span class="v">大阪府八尾市明美町2丁目1−24</span><small>鶏みそ焼き とりいち八尾店（間借り）</small></div>
       <div><span class="k">指導日</span><span class="v">月・火・水<br>17:00〜22:00</span></div>
       <div><span class="k">アクセス</span><span class="v">八尾高校から<br>自転車で約3分</span></div>
     </div>
     <div class="news-photos">
-      <figure><img src="store-1.jpg" alt="店舗の外観。鶏みそ焼き とりいち八尾店の入口" width="1050" height="1400" loading="lazy" style="object-position:50% 60%"><figcaption>外観（入口）</figcaption></figure>
-      <figure><img src="store-2.jpg" alt="店舗内の座敷席" width="1400" height="1050" loading="lazy"><figcaption>座敷席</figcaption></figure>
-      <figure><img src="store-3.jpg" alt="店舗内のテーブル席" width="1400" height="1050" loading="lazy"><figcaption>テーブル席</figcaption></figure>
+      <figure><img src="store-1.jpg" alt="店舗の外観。鶏みそ焼き とりいち八尾店の入口" width="1050" height="1400" loading="lazy" style="aspect-ratio:3/4"><figcaption>外観（入口）</figcaption></figure>
     </div>
     <figure class="news-map"><img src="access-map.jpg" alt="信稀塾（とりいち）周辺の案内図。JR八尾駅、大阪府立八尾高校、八尾郵便局、八尾市立安中小学校との位置関係" width="1065" height="843" loading="lazy"></figure>
     <div class="news-cta">
@@ -1064,7 +1026,7 @@
     </div>
     <div class="flow-month">
       <div class="fm"><h3>① 月初面談（60分）</h3><p>前半30分で先月の振り返りと今月の目標のすり合わせ、後半30分で「なぜその大学に行きたいのか」を一緒に掘り下げます。志望校までの現在地を確認し、長期（第一志望合格）・中期（半年〜1年後）・短期（1か月後）の目標を設定します。</p></div>
-      <div class="fm"><h3>② 週次面談（毎週）</h3><p>月の目標を1週間単位のToDoに落とし込み、部活がある日・ない日に合わせて、朝の暗記や夜の演習まで具体的に決めます。オンライン・貸会議室の期間は、LINEで「今日何ができたか」を共有できます。</p></div>
+      <div class="fm"><h3>② 週次面談（毎週）</h3><p>月の目標を1週間単位のToDoに落とし込み、部活がある日・ない日に合わせて、朝の暗記や夜の演習まで具体的に決めます。LINEで「今日何ができたか」を共有できます。</p></div>
       <div class="fm"><h3>③ 週末の確認テスト</h3><p>週末に英数（または英国）の確認テストを行い、1週間の成果を確認します。結果をもとに翌週の計画を調整し、自学自習で起こりやすい「不安」や「ずれ」を早めに修正します。</p></div>
     </div>
   </div>
@@ -1154,7 +1116,7 @@
       <div class="tl"><div class="y">2025</div><div><h4>自宅浪人を経て、大阪公立大学に合格</h4><p>予備校に通わず、支えてくれる人たちに助けられながら、計画と習慣の力で1年間をやり切る。</p></div></div>
       <div class="tl"><div class="y">2025〜</div><div><h4>塾講師として中高校生を幅広く指導</h4><p>担当した生徒の80%以上が、定期テストで20点以上アップ。</p></div></div>
       <div class="tl"><div class="y">2026</div><div><h4>学習塾の起業を決意</h4><p>出資説明会を重ね、多くの方の支援を受けて開業準備を進める。</p></div></div>
-      <div class="tl now"><div class="y">2026.12</div><div><h4>信稀塾 開講・店舗オープン</h4><p>オンライン・貸会議室（プリズムホール）での指導からスタート。12月、八尾市明美町に店舗（月・火・水）をオープン。</p></div></div>
+      <div class="tl now"><div class="y">2026.12</div><div><h4>信稀塾 開講・店舗オープン</h4><p>八尾市明美町に店舗（月・火・水）をオープンし、指導をスタート。</p></div></div>
     </div>
     <figure>
       <img src="student-days.jpg" alt="八尾高校陸上部で走る高校時代の代表" width="706" height="1044" loading="lazy">
@@ -1176,10 +1138,10 @@
   <div class="wrap">
     <span class="eyebrow">PRICE</span>
     <h2 class="sec">料金案内</h2>
-    <p class="lead">基本料金は入塾金30,000円、月謝25,000円（オンライン・貸会議室での指導期間）ですが、開校初期にあたりますので、下記の特別料金でご案内しています。</p>
+    <p class="lead">基本料金は入塾金30,000円、月謝25,000円ですが、開校初期にあたりますので、下記の特別料金でご案内しています。</p>
 
     <div class="price-box">
-      <p class="price-head">開校初期の特別料金<small>オンライン・貸会議室での指導期間</small></p>
+      <p class="price-head">開校初期の特別料金</p>
       <div class="price-row"><div class="l">入塾金</div><div class="v"><s>30,000円</s><span class="ar">→</span><strong>0円</strong><small>限定10名</small></div></div>
       <div class="price-row"><div class="l">月謝（税込）</div><div class="v"><s>25,000円</s><span class="ar">→</span><strong>20,000円</strong><small>／月</small></div></div>
     </div>
@@ -1190,7 +1152,7 @@
         <li>月初面談（60分）</li>
         <li>週次面談・ToDo作成</li>
         <li>週末の確認テスト（英数 または 英国）</li>
-        <li>貸会議室での自習・質問対応</li>
+        <li>店舗での自習・質問対応</li>
         <li>AIによる質問対応</li>
         <li>保護者さまへの週次レポート</li>
       </ul>
@@ -1205,12 +1167,6 @@
   <div class="wrap">
     <span class="eyebrow">CLASSROOM</span>
     <h2 class="sec">教室のご案内</h2>
-    <div class="route">
-      <div class="a"><p class="t">これまで</p><h3>貸会議室での指導</h3><p style="font-size:.9rem">プリズムホール（八尾市文化会館）</p></div>
-      <div class="arrow">▶</div>
-      <div class="b"><p class="t" style="color:var(--orange)">2026年12月〜</p><h3 style="color:var(--navy)">店舗オープン</h3><p style="font-size:.9rem;color:var(--muted)">八尾高校から自転車で約3分</p></div>
-    </div>
-
     <div class="where" style="border:2px solid var(--accent)">
       <p class="t" style="color:var(--accent)">店舗｜2026年12月オープン</p>
       <h3>鶏みそ焼き とりいち八尾店（間借り）</h3>
@@ -1218,15 +1174,7 @@
       <figure class="access-map"><img src="access-map.jpg" alt="信稀塾（とりいち）周辺の案内図。JR八尾駅、大阪府立八尾高校、八尾郵便局、八尾市立安中小学校との位置関係" width="1065" height="843" loading="lazy"></figure>
     </div>
 
-    <div class="where">
-      <p class="t">会議室</p>
-      <h3>八尾市文化会館 プリズムホール（会議室）</h3>
-      <p>〒581-0803 大阪府八尾市光町2-40<br>近鉄八尾駅から東へ徒歩約5分</p>
-      <p style="margin-top:8px">店舗のほか、こちらの会議室とオンラインでも指導を行います。実施日時は個別にご案内します。</p>
-      <p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%85%AB%E5%B0%BE%E5%B8%82%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8%E3%83%97%E3%83%AA%E3%82%BA%E3%83%A0%E3%83%9B%E3%83%BC%E3%83%AB" target="_blank" rel="noopener">地図で場所を確認する</a></p>
-    </div>
-
-    <h3 style="font-size:1.25rem;font-weight:800;color:var(--navy);margin-bottom:6px">店舗ができて、こう変わりました</h3>
+    <h3 style="font-size:1.25rem;font-weight:800;color:var(--navy);margin-bottom:6px">店舗でできること</h3>
     <p class="small" style="margin:0 0 14px">店舗は月・火・水の17:00〜22:00に利用できます。</p>
     <div class="feat">
       <div><h3>部活帰りに寄れる距離</h3><p>八尾高校から自転車圏内。移動の時間を勉強の時間に変えられます。</p></div>
@@ -1306,7 +1254,7 @@
     <div class="row">
       <div>
         <img src="logo.jpg" alt="信稀塾">
-        <p>信稀塾（しんきじゅく）　代表 丸田 稀月<br>店舗：〒581-0087 大阪府八尾市明美町2丁目1−24（とりいち八尾店を間借り／月・火・水 17:00〜22:00）<br>教室：八尾市文化会館 プリズムホール（〒581-0803 大阪府八尾市光町2-40）<br>電話：<a href="tel:08067157354">080-6715-7354</a>　メール：<a href="mailto:wantianxiyue@gmail.com">wantianxiyue@gmail.com</a></p>
+        <p>信稀塾（しんきじゅく）　代表 丸田 稀月<br>店舗：〒581-0087 大阪府八尾市明美町2丁目1−24（とりいち八尾店を間借り／月・火・水 17:00〜22:00）<br>電話：<a href="tel:08067157354">080-6715-7354</a>　メール：<a href="mailto:wantianxiyue@gmail.com">wantianxiyue@gmail.com</a></p>
       </div>
       <div class="links">
         <a href="qr.html">サイトQRコード</a>

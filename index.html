@@ -93,6 +93,30 @@
   .tabs a svg{width:18px;height:18px;flex:none}
   .tabs a[aria-selected="true"]{background:var(--navy);color:#fff}
   .tabs a:hover{border-color:var(--navy)}
+  .tabs a.tab-news{background:#fde8e4;color:var(--accent)}
+  .tabs a.tab-news[aria-selected="true"]{background:var(--accent);color:#fff}
+  .tabs a.tab-news:hover{border-color:var(--accent)}
+  /* ---- NEWS ---- */
+  .news-hero{background:var(--cream);text-align:center;padding:72px 0 64px;border-top:6px solid var(--accent)}
+  .news-date{display:inline-block;background:var(--accent);color:#fff;font-weight:800;border-radius:999px;padding:6px 20px;font-size:1rem;margin-bottom:18px}
+  .news-title{font-size:clamp(2.4rem,7.5vw,4.6rem);font-weight:800;color:var(--navy);line-height:1.25;margin-bottom:18px}
+  .news-title em{font-style:normal;color:var(--accent)}
+  .news-sub{font-size:clamp(1.05rem,2.6vw,1.4rem);color:var(--ink);margin:0 auto 36px;max-width:36em}
+  .news-info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:920px;margin:0 auto 36px;text-align:left}
+  .news-info div{background:#fff;border:2px solid var(--line);border-radius:16px;padding:18px 20px}
+  .news-info .k{display:block;font-size:.9rem;font-weight:700;color:var(--accent);margin-bottom:4px}
+  .news-info .v{display:block;font-size:1.15rem;font-weight:800;color:var(--navy);line-height:1.5}
+  .news-info small{display:block;color:var(--muted);font-size:.9rem;margin-top:4px}
+  .news-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:920px;margin:0 auto 36px}
+  .news-photos figure{margin:0}
+  .news-photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:#fff}
+  .news-photos figcaption{font-size:.92rem;font-weight:700;color:var(--navy);margin-top:8px}
+  @media (max-width:760px){.news-photos{grid-template-columns:1fr}}
+  .news-map{max-width:760px;margin:0 auto 36px}
+  .news-map img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px;background:#fff}
+  .news-cta{text-align:center}
+  .news-cta .note{color:var(--muted);font-size:.92rem;margin-top:12px}
+  @media (max-width:760px){.news-info{grid-template-columns:1fr}.news-hero{padding:52px 0 48px}}
 
   /* tab panels: all visible without JS */
   .js .panel{display:none}
@@ -569,6 +593,7 @@
   <nav class="tabs" aria-label="ページ内タブ">
     <ul role="tablist">
       <li><a role="tab" href="#home" data-tab="home" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>ホーム</a></li>
+      <li><a role="tab" class="tab-news" href="#news" data-tab="news" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>NEWS</a></li>
       <li><a role="tab" href="#strength" data-tab="strength" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>3つの強み</a></li>
       <li><a role="tab" href="#month" data-tab="month" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>塾の1か月</a></li>
       <li><a role="tab" href="#parents" data-tab="parents" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="10" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 20c0-2.2 1.2-4.2 3-4.9 2 .5 3.5 2.4 3.5 4.9"/></svg>保護者・代表</a></li>
@@ -597,9 +622,9 @@
         <span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 13v8h14v-8"/><path d="M10 21v-5h4v5"/></svg>店舗</span>
         <span class="t">で指導中<small>なぜこの形？ →</small></span>
       </a>
-      <a class="open-banner" href="#classroom" data-tab="price">
+      <a class="open-banner" href="#news" data-tab="news">
         <span class="ob-badge">店舗オープン</span>
-        <span class="ob-text"><b>2026年12月、八尾市明美町に教室ができました</b><small>月・火・水 17:00〜22:00｜八尾高校から自転車で約3分　場所を見る →</small></span>
+        <span class="ob-text"><b>2026年12月、八尾市明美町に教室ができました</b><small>月・火・水 17:00〜22:00｜八尾高校から自転車で約3分　くわしく見る →</small></span>
       </a>
       <h1>部活も、勉強も。<br><span class="mark">あきらめない高校生活を。</span></h1>
       <p class="sub">「やらされる勉強」から、<br class="sp">「自分で回せる勉強」へ。<br>仕組みと熱量で、合格させる塾。</p>
@@ -847,6 +872,36 @@
 </section>
 
 <div class="next-tab no-js-hide"><a href="#strength" data-tab="strength">次へ：3つの強みをくわしく見る →</a></div>
+</div>
+
+<!-- ================================================================ -->
+<!-- TAB: NEWS -->
+<!-- ================================================================ -->
+<div class="panel" id="news" role="tabpanel">
+<section class="news-hero">
+  <div class="wrap">
+    <span class="eyebrow">NEWS</span><br>
+    <span class="news-date">2026年12月</span>
+    <h2 class="news-title">信稀塾、<br class="sp"><em>店舗オープン！</em></h2>
+    <p class="news-sub">八尾市明美町に、部活帰りに寄れる教室ができました。<br>オンライン・貸会議室に加えて、店舗でも指導しています。</p>
+    <div class="news-info">
+      <div><span class="k">場所</span><span class="v">大阪府八尾市明美町2丁目1−24</span><small>鶏みそ焼き とりいち八尾店（間借り）</small></div>
+      <div><span class="k">指導日</span><span class="v">月・火・水<br>17:00〜22:00</span></div>
+      <div><span class="k">アクセス</span><span class="v">八尾高校から<br>自転車で約3分</span></div>
+    </div>
+    <div class="news-photos">
+      <figure><img src="store-1.jpg" alt="店舗の外観。鶏みそ焼き とりいち八尾店の入口" width="1050" height="1400" loading="lazy" style="object-position:50% 60%"><figcaption>外観（入口）</figcaption></figure>
+      <figure><img src="store-2.jpg" alt="店舗内の座敷席" width="1400" height="1050" loading="lazy"><figcaption>座敷席</figcaption></figure>
+      <figure><img src="store-3.jpg" alt="店舗内のテーブル席" width="1400" height="1050" loading="lazy"><figcaption>テーブル席</figcaption></figure>
+    </div>
+    <figure class="news-map"><img src="access-map.jpg" alt="信稀塾（とりいち）周辺の案内図。JR八尾駅、大阪府立八尾高校、八尾郵便局、八尾市立安中小学校との位置関係" width="1065" height="843" loading="lazy"></figure>
+    <div class="news-cta">
+      <a class="btn btn-line" href="https://lin.ee/URgXpEQ" target="_blank" rel="noopener">公式LINEで無料相談・体験申込</a>
+      <p class="note">友だち追加のあと、トークで「相談希望」または「体験希望」と送ってください。</p>
+    </div>
+  </div>
+</section>
+<div class="next-tab no-js-hide"><a href="#strength" data-tab="strength">次へ：3つの強みを見る →</a></div>
 </div>
 
 <!-- ================================================================ -->

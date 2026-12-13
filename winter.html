@@ -127,8 +127,9 @@
   .c-new li::before{background:var(--accent)}
   .r-list{display:none;list-style:none}
   .r-list li{display:flex;align-items:center;gap:12px;padding:6px 6px;color:var(--navy);font-weight:700}
-  .r-list li span{flex:none;width:64px;text-align:center;background:var(--navy);color:#fff;border-radius:999px;font-size:.85rem;padding:2px 0}
-  .r-list li small{color:var(--muted);font-weight:500;font-size:.85rem}
+  .r-list li span:not(.nb2){flex:none;width:64px;text-align:center;background:var(--navy);color:#fff;border-radius:999px;font-size:.85rem;padding:2px 0}
+  .r-list li small{color:var(--muted);font-weight:500;font-size:.85rem;display:block}
+  .r-list li b{font-weight:700}
   .real{margin-top:22px;background:#fff;border-radius:14px;padding:16px}
   .turn .real-ttl{color:var(--navy);font-weight:700;margin-bottom:10px}
   .real img{border-radius:10px;width:100%;height:auto}
@@ -136,7 +137,7 @@
   .r-sub{display:grid;grid-template-columns:1.3fr 1fr;gap:12px;margin-top:14px;align-items:start}
   .turn{margin-top:40px;background:var(--navy);color:#fff;border-radius:18px;padding:30px 26px}
   .turn h3{font-size:1.35rem;margin-bottom:10px}
-  .turn h3 span{color:var(--yellow)}
+  .turn h3 span:not(.nb2){color:var(--yellow)}
   .turn p{color:#dfe7f1}
   .routine{margin-top:22px;background:#fff;border-radius:14px;padding:18px 12px 10px}
   .routine svg{width:100%;height:auto;display:block}
@@ -189,7 +190,7 @@
   /* compare */
   .vs{background:#fff;border:1.5px solid var(--line);border-radius:16px;overflow:hidden}
   .vs-head,.vs-row{display:grid;grid-template-columns:6.5em 1fr 1fr}
-  .vs-head span{padding:12px 14px;font-weight:700;text-align:center;font-size:.95rem}
+  .vs-head span:not(.nb2){padding:12px 14px;font-weight:700;text-align:center;font-size:.95rem}
   .vs-head .h-old{background:#f3f4f6;color:var(--muted)}
   .vs-head .h-new{background:var(--accent);color:#fff}
   .vs-row>span{padding:14px;border-top:1px solid var(--line);line-height:1.65;font-size:.95rem}
@@ -291,7 +292,7 @@
     .founder img{max-width:220px}
     .final h2{font-size:1.4rem}
     .vs-head,.vs-row{grid-template-columns:4.2em 1fr 1fr}
-    .vs-head span{padding:10px 6px;font-size:.82rem}
+    .vs-head span:not(.nb2){padding:10px 6px;font-size:.82rem}
     .vs-row>span{padding:10px 8px;font-size:.84rem}
     .vs-row .k{font-size:.8rem;justify-content:center;text-align:center}
     .pc{display:none}
@@ -473,11 +474,11 @@
           </g>
         </svg>
         <ol class="r-list">
-          <li><span>9:00</span><span class="nb2">図書館へ</span></li>
-          <li><span><span class="nb2">着いたら</span></span><span class="nb2">まず</span><span class="nb2">英単語</span></li>
-          <li><span><span class="nb2">次に</span></span><span class="nb2">数学</span></li>
-          <li><span><span class="nb2">昼食後</span></span><span class="nb2">問題集を</span><span class="nb2">1問</span> <small><span class="nb2">（数学・</span><span class="nb2">理科・</span><span class="nb2">社会）</span></small></li>
-          <li><span><span class="nb2">寝る前</span></span><span class="nb2">単語帳</span></li>
+          <li><span>9:00</span>図書館へ</li>
+          <li><span>着いたら</span>まず英単語</li>
+          <li><span>次に</span>数学</li>
+          <li><span>昼食後</span><b>問題集を1問<small>（数学・理科・社会）</small></b></li>
+          <li><span>寝る前</span>単語帳</li>
         </ol>
       </div>
       <div class="real">

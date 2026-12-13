@@ -170,7 +170,7 @@
   .radar{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
   .radar-fig{max-width:440px;width:100%;margin:0 auto;background:#fff;border-radius:24px;padding:18px 10px 12px;box-shadow:0 4px 14px rgba(36,64,93,.08)}
   .legend{display:flex;justify-content:center;gap:18px;font-size:.88rem;font-weight:700;margin-top:6px;flex-wrap:wrap}
-  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend span:not(.nb2){display:inline-flex;align-items:center;gap:6px}
   .legend i{width:14px;height:14px;border-radius:4px;display:inline-block}
   .radar-fig small{display:block;text-align:center;font-size:.78rem;color:var(--muted);margin-top:4px}
   .cmp{display:grid;gap:12px}
@@ -187,7 +187,7 @@
   .s-card{background:#fff;border-radius:22px;padding:26px 22px;text-align:center;box-shadow:0 4px 14px rgba(36,64,93,.08);display:flex;flex-direction:column;align-items:center}
   .s-card .circle{width:110px;height:110px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;margin-bottom:14px;line-height:1.2}
   .s-card .circle svg{width:46px;height:46px;margin-bottom:2px}
-  .s-card .circle span{font-weight:800;font-size:1.1rem;font-family:"Shippori Mincho B1",serif}
+  .s-card .circle span:not(.nb2){font-weight:800;font-size:1.1rem;font-family:"Shippori Mincho B1",serif}
   .s-card h3{font-size:1.1rem;color:var(--navy);line-height:1.55;margin-bottom:8px}
   .s-card p{font-size:.93rem;color:var(--muted);margin-bottom:14px}
   .s-card a{margin-top:auto;font-weight:700;font-size:.92rem}
@@ -255,7 +255,7 @@
   .ex-flow{display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr;gap:6px;align-items:center;margin-top:8px}
   .ex-flow div{background:var(--pale);border-radius:10px;padding:10px 12px;font-size:.88rem;line-height:1.55;color:var(--ink);height:100%}
   .ex-flow div small{display:block;font-weight:700;color:var(--blue);font-size:.76rem}
-  .ex-flow span{text-align:center;color:var(--navy);font-weight:800}
+  .ex-flow span:not(.nb2){text-align:center;color:var(--navy);font-weight:800}
 
   /* ---- message (closing) ---- */
   .closing{position:relative;overflow:hidden}
@@ -266,7 +266,7 @@
   .closing h2 .mk{color:var(--yellow)}
   .closing p{color:#dbe4ee;max-width:40em;margin:0 auto}
   .schools{display:flex;justify-content:center;gap:12px;margin:22px 0 4px;flex-wrap:wrap}
-  .schools span{border:1.5px solid rgba(255,255,255,.6);border-radius:999px;padding:4px 18px;font-weight:700;font-size:.95rem}
+  .schools span:not(.nb2){border:1.5px solid rgba(255,255,255,.6);border-radius:999px;padding:4px 18px;font-weight:700;font-size:.95rem}
 
   /* ---- monthly flow (chevrons) ---- */
   .chev{display:grid;grid-template-columns:repeat(3,1fr) 1.1fr;gap:6px;margin:8px 0 24px}
@@ -305,6 +305,7 @@
   .open-banner .ob-text small{display:block;font-size:.9rem;color:var(--muted);line-height:1.5}
   .open-banner:hover{background:#fff3d6}
   .nb{display:inline-block}
+  .nb2{display:inline-block}
   body{word-break:auto-phrase}
   .more-link{display:inline-block;margin-top:4px;font-size:.88rem;font-weight:700;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
   .winter-banner .more-link{color:var(--yellow)}
@@ -361,7 +362,7 @@
   .pair h4{font-size:1.02rem;color:var(--navy);line-height:1.5;margin-bottom:2px}
   .pair p{font-size:.9rem;color:var(--muted);line-height:1.65}
   .mini-flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0}
-  .mini-flow span{background:var(--pale);border-radius:999px;padding:3px 12px;font-size:.85rem;font-weight:700;color:var(--navy)}
+  .mini-flow span:not(.nb2){background:var(--pale);border-radius:999px;padding:3px 12px;font-size:.85rem;font-weight:700;color:var(--navy)}
   .mini-flow span.hl{background:var(--orange);color:#fff}
   .mini-flow i{font-style:normal;color:var(--orange);font-weight:800}
   .split{margin-top:6px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -386,7 +387,7 @@
   .promise .s{font-size:.95rem;color:var(--orange);font-weight:700;margin-bottom:6px}
   .promise p{font-size:.95rem;color:var(--muted)}
   .reportlist{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-  .reportlist span{background:var(--pale);border-radius:999px;padding:2px 12px;font-size:.88rem;color:var(--ink)}
+  .reportlist span:not(.nb2){background:var(--pale);border-radius:999px;padding:2px 12px;font-size:.88rem;color:var(--ink)}
 
   /* ---- profile ---- */
   .profile{display:grid;grid-template-columns:280px 1fr;gap:36px;align-items:center}
@@ -536,7 +537,7 @@
     .s-card{display:grid;grid-template-columns:88px 1fr;text-align:left;gap:0 16px;align-items:start;padding:20px 18px}
     .s-card .circle{width:88px;height:88px;grid-row:span 3;margin:0}
     .s-card .circle svg{width:34px;height:34px}
-    .s-card .circle span{font-size:.95rem}
+    .s-card .circle span:not(.nb2){font-size:.95rem}
     .s-card p{margin-bottom:6px}
     .lv{grid-template-columns:1fr;gap:12px}
     .lv-step:nth-child(1),.lv-step:nth-child(2){margin-top:0}
@@ -545,7 +546,7 @@
     .lv-step:nth-child(3){margin-left:24%}
     .lv-step{padding:14px 14px 16px}
     .ex-flow{grid-template-columns:1fr}
-    .ex-flow span{transform:rotate(90deg);height:18px;line-height:18px}
+    .ex-flow span:not(.nb2){transform:rotate(90deg);height:18px;line-height:18px}
     .sd-head{align-items:flex-start;gap:12px}
     .sd-head .no{width:56px;height:56px}
     .sd-head .no b{font-size:1.3rem}
@@ -647,29 +648,29 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="tag"><i>NEW</i>店舗オープン｜大阪府八尾市</span>
+      <span class="tag"><i>NEW</i><span class="nb2">店舗オープン｜大阪府八尾市</span></span>
       <a class="winter-banner" href="winter.html">
-        <span class="wb-badge">冬期講習</span>
-        <span class="wb-text"><b><span class="nb">12/29〜1/3、</span><span class="nb">年末年始も</span><span class="nb">自習室を開けます</span></b><small><span class="nb">朝7時〜夜10時・</span><span class="nb">定員10名</span></small><span class="more-link">くわしく見る →</span></span>
+        <span class="wb-badge"><span class="nb2">冬期講習</span></span>
+        <span class="wb-text"><b><span class="nb">12/29〜1/3、</span><span class="nb">年末年始も</span><span class="nb">自習室を開けます</span></b><small><span class="nb">朝7時〜夜10時・</span><span class="nb">定員10名</span></small><span class="more-link"><span class="nb2">くわしく見る →</span></span></span>
       </a>
       <a class="open-banner" href="#news" data-tab="news">
-        <span class="ob-badge">店舗オープン</span>
-        <span class="ob-text"><b><span class="nb">2026年12月、</span><span class="nb">八尾市明美町に</span><span class="nb">教室ができました</span></b><small><span class="nb">月・火・水 16:00〜22:00｜</span><span class="nb">八尾高校から自転車で約3分</span></small><span class="more-link">くわしく見る →</span></span>
+        <span class="ob-badge"><span class="nb2">店舗オープン</span></span>
+        <span class="ob-text"><b><span class="nb">2026年12月、</span><span class="nb">八尾市明美町に</span><span class="nb">教室ができました</span></b><small><span class="nb">月・火・水 16:00〜22:00｜</span><span class="nb">八尾高校から自転車で約3分</span></small><span class="more-link"><span class="nb2">くわしく見る →</span></span></span>
       </a>
-      <h1>部活も、勉強も。<br><span class="mark">あきらめない高校生活を。</span></h1>
-      <p class="sub">「やらされる勉強」から、<br class="sp">「自分で回せる勉強」へ。<br>仕組みと熱量で、合格させる塾。</p>
-      <p class="area">八尾高校・山本高校生を中心とした、大学受験のための個別指導・学習習慣サポート塾</p>
+      <h1><span class="nb2">部活も、</span><span class="nb2">勉強も。</span><br><span class="mark"><span class="nb2">あきらめない</span><span class="nb2">高校生活を。</span></span></h1>
+      <p class="sub"><span class="nb2">「やらされる勉強」から、</span><br class="sp"><span class="nb2">「自分で回せる勉強」へ。</span><br><span class="nb2">仕組みと熱量で、</span><span class="nb2">合格させる塾。</span></p>
+      <p class="area"><span class="nb2">八尾高校・山本高校生を</span><span class="nb2">中心とした、</span><span class="nb2">大学受験のための</span><span class="nb2">個別指導・学習習慣サポート塾</span></p>
       <div class="hero-ctas">
         <a class="btn btn-main" href="apply.html?type=winter">冬期講習を申し込む</a>
         <a class="btn btn-sub" href="apply.html?type=consult">無料相談を申し込む</a>
       </div>
-      <p class="note">申し込みはスマホで1分。申し込んだだけで入塾を決める必要はありません。</p>
+      <p class="note"><span class="nb2">申し込みは</span><span class="nb2">スマホで</span><span class="nb2">1分。</span><br><span class="nb2">申し込んだだけで</span><span class="nb2">入塾を</span><span class="nb2">決める</span><span class="nb2">必要はありません。</span></p>
     </div>
     <div class="hero-photo">
       <img src="study.jpg" alt="自習室で勉強する生徒" width="436" height="554">
       <div class="hero-badges">
-        <div class="hb y">無料体験<b>2週間</b></div>
-        <div class="hb">入塾金<b>0円</b>限定10名</div>
+        <div class="hb y"><span class="nb2">無料体験</span><b><span class="nb2">2週間</span></b></div>
+        <div class="hb"><span class="nb2">入塾金</span><b><span class="nb2">0円</span></b><span class="nb2">限定10名</span></div>
       </div>
     </div>
   </div>
@@ -680,27 +681,27 @@
   <div class="wrap">
     <div class="center">
       <span class="eyebrow">CHECK</span>
-      <h2 class="sec">こんな悩みはありませんか？</h2>
+      <h2 class="sec"><span class="nb2">こんな</span><span class="nb2">悩みはありませんか？</span></h2>
     </div>
     <div class="worries">
       <div class="worry">
         <div class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="48" height="32" rx="4" fill="#fff" stroke="#24405d" stroke-width="3"/><path d="M28 23l11 7-11 7z" fill="#5b86b8"/><path d="M24 54h16M32 46v8" stroke="#24405d" stroke-width="3" stroke-linecap="round"/><path d="M46 6l6 6m0-6l-6 6" stroke="#e0533d" stroke-width="3" stroke-linecap="round"/></svg></div>
-        <p>映像授業や集団授業を受けているのに、なかなか成績が上がらない</p>
+        <p><span class="nb2">映像授業や</span><span class="nb2">集団授業を</span><span class="nb2">受けているのに、</span><span class="nb2">なかなか</span><span class="nb2">成績が</span><span class="nb2">上がらない</span></p>
       </div>
       <div class="worry">
         <div class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="10" width="34" height="44" rx="4" fill="#fff" stroke="#24405d" stroke-width="3"/><path d="M19 22h20M19 30h14M19 38h17" stroke="#d3dae4" stroke-width="3" stroke-linecap="round"/><circle cx="46" cy="44" r="12" fill="#ffe27a" stroke="#24405d" stroke-width="3"/><path d="M42.5 41a3.6 3.6 0 1 1 5 3.3c-.9.4-1.5 1.1-1.5 2.1M46 50.5v.2" stroke="#24405d" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></div>
-        <p>「今日なにを勉強すればいいか」がわからず、手が止まってしまう</p>
+        <p><span class="nb2">「今日なにを</span><span class="nb2">勉強すれば</span><span class="nb2">いいか」が</span><span class="nb2">わからず、</span><span class="nb2">手が止まってしまう</span></p>
       </div>
       <div class="worry">
         <div class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="22" cy="24" r="12" fill="#fff" stroke="#24405d" stroke-width="3"/><path d="M12 20c6 2 14 2 20 0M22 12c-3 4-3 20 0 24" stroke="#24405d" stroke-width="2" fill="none"/><rect x="34" y="30" width="22" height="24" rx="3" fill="#fff" stroke="#24405d" stroke-width="3"/><path d="M34 37h22M40 27v6M50 27v6" stroke="#24405d" stroke-width="3" stroke-linecap="round"/><path d="M40 44l3 3 6-6" stroke="#e0533d" stroke-width="3" stroke-linecap="round" fill="none" stroke-dasharray="3 3"/></svg></div>
-        <p>部活や学校生活と両立しながら、毎日コツコツ続ける習慣がつかない</p>
+        <p><span class="nb2">部活や</span><span class="nb2">学校生活と</span><span class="nb2">両立しながら、</span><span class="nb2">毎日コツコツ続ける</span><span class="nb2">習慣がつかない</span></p>
       </div>
       <div class="worry">
         <div class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 54l14-22 9 12 9-16 16 26z" fill="#dfe7f1" stroke="#24405d" stroke-width="3" stroke-linejoin="round"/><path d="M40 28V8" stroke="#24405d" stroke-width="3" stroke-linecap="round"/><path d="M40 9h14l-4 5 4 5H40" fill="#f5872e" stroke="#24405d" stroke-width="2.5" stroke-linejoin="round"/><circle cx="14" cy="16" r="6" fill="none" stroke="#5b86b8" stroke-width="3" stroke-dasharray="4 3"/></svg></div>
-        <p>志望校への明確なイメージが湧かず、モチベーションが続かない</p>
+        <p><span class="nb2">志望校への</span><span class="nb2">明確なイメージが</span><span class="nb2">湧かず、</span><span class="nb2">モチベーションが</span><span class="nb2">続かない</span></p>
       </div>
     </div>
-    <p class="statement">足りないのは、能力ではありません。<br>勉強を続けられる<em>「仕組み」</em>と、それを一緒に支える<em>「伴走者」</em>です。</p>
+    <p class="statement"><span class="nb2">足りないのは、</span><span class="nb2">能力ではありません。</span><br><span class="nb2">勉強を続けられる</span><em><span class="nb2">「仕組み」</span></em><span class="nb2">と、</span><span class="nb2">それを一緒に支える</span><em><span class="nb2">「伴走者」</span></em><span class="nb2">です。</span></p>
   </div>
 </section>
 
@@ -708,8 +709,8 @@
 <section id="four">
   <div class="wrap">
     <span class="eyebrow">4 POWERS</span>
-    <h2 class="sec">合格を支える4つの力</h2>
-    <p class="lead">テストの点数は「学力」と「戦略」だけでは伸びきりません。土台になる「習慣」、そして「メンタル」がある上で積み上げた力が点数になります。信稀塾は、学力と戦略はもちろん、この<b>土台づくりまで仕組みで支えます。</b></p>
+    <h2 class="sec"><span class="nb2">合格を</span><span class="nb2">支える</span><span class="nb2">4つの力</span></h2>
+    <p class="lead"><span class="nb2">テストの</span><span class="nb2">点数は</span><span class="nb2">「学力」と</span><span class="nb2">「戦略」だけでは</span><span class="nb2">伸びきりません。</span><br><span class="nb2">土台になる</span><span class="nb2">「習慣」、</span><span class="nb2">そして</span><span class="nb2">「メンタル」がある上で</span><span class="nb2">積み上げた力が</span><span class="nb2">点数になります。</span><br><span class="nb2">信稀塾は、</span><span class="nb2">学力と</span><span class="nb2">戦略はもちろん、</span><span class="nb2">この</span><b><span class="nb2">土台づくりまで</span><span class="nb2">仕組みで</span><span class="nb2">支えます。</span></b></p>
     <div class="pyr">
       <div class="pyr-fig">
         <svg viewBox="0 0 440 330" role="img" aria-label="合格を支える4つの力のピラミッド。上から学力、戦略、習慣、メンタル。習慣とメンタルが土台">
@@ -736,16 +737,16 @@
         </svg>
       </div>
       <ul class="pyr-list">
-        <li><span class="dot" style="background:#a9c1de;color:#24405d">学</span><div><h3>学力</h3><p>テストで点を取るための「知識・解法・考える力」</p></div></li>
-        <li><span class="dot" style="background:#5b86b8">戦</span><div><h3>戦略</h3><p>「何を・いつ・どの順で」やるかを決める力</p></div></li>
-        <li class="base"><span class="dot" style="background:#33587e">習</span><div><h3>習慣</h3><p>気分に関係なく、毎日机に向かえる力</p></div></li>
-        <li class="base"><span class="dot" style="background:#24405d">心</span><div><h3>メンタル</h3><p>勉強へのやる気、あきらめずに続ける力</p></div></li>
+        <li><span class="dot" style="background:#a9c1de;color:#24405d">学</span><div><h3><span class="nb2">学力</span></h3><p><span class="nb2">テストで点を</span><span class="nb2">取るための</span><span class="nb2">「知識・解法・考える力」</span></p></div></li>
+        <li><span class="dot" style="background:#5b86b8">戦</span><div><h3><span class="nb2">戦略</span></h3><p><span class="nb2">「何を・いつ・どの順で」やるかを</span><span class="nb2">決める力</span></p></div></li>
+        <li class="base"><span class="dot" style="background:#33587e">習</span><div><h3><span class="nb2">習慣</span></h3><p><span class="nb2">気分に関係なく、</span><span class="nb2">毎日机に向かえる力</span></p></div></li>
+        <li class="base"><span class="dot" style="background:#24405d">心</span><div><h3><span class="nb2">メンタル</span></h3><p><span class="nb2">勉強へのやる気、</span><span class="nb2">あきらめずに</span><span class="nb2">続ける力</span></p></div></li>
       </ul>
     </div>
     <div class="four-cta">
-      <p>いまのあなたは、どの力が強くて、どこに伸びしろがある？<br>12の質問で「4つの力」のバランスをチェックできます。</p>
+      <p><span class="nb2">いまのあなたは、</span><span class="nb2">どの力が強くて、</span><span class="nb2">どこに</span><span class="nb2">伸びしろがある？</span><br><span class="nb2">12の</span><span class="nb2">質問で</span><span class="nb2">「4つの力」の</span><span class="nb2">バランスを</span><span class="nb2">チェックできます。</span></p>
       <a class="btn btn-ghost" href="yonyoso/shindan.html">四つの能力診断をやってみる</a>
-      <p class="four-cta-sub"><a href="yonyoso/">「大学受験に必要な四つの要素」を読む</a></p>
+      <p class="four-cta-sub"><a href="yonyoso/"><span class="nb2">「大学受験に必要な四つの要素」を読む</span></a></p>
     </div>
   </div>
 </section>
@@ -754,8 +755,8 @@
 <section id="diff" class="bg-pale">
   <div class="wrap">
     <span class="eyebrow">DIFFERENCE</span>
-    <h2 class="sec">ほかの塾との違いは、<br class="sp">「習慣」と「メンタル」</h2>
-    <p class="lead">一般的な授業型の塾が得意なのは「学力」を伸ばす授業。信稀塾は、その手前でつまずきやすい「習慣」と「メンタル」に特化して、合格までの土台を支えます。</p>
+    <h2 class="sec"><span class="nb2">ほかの</span><span class="nb2">塾との</span><span class="nb2">違いは、</span><br class="sp"><span class="nb2">「習慣」と</span><span class="nb2">「メンタル」</span></h2>
+    <p class="lead"><span class="nb2">一般的な授業型の塾が</span><span class="nb2">得意なのは</span><span class="nb2">「学力」を</span><span class="nb2">伸ばす</span><span class="nb2">授業。</span><br><span class="nb2">信稀塾は、</span><span class="nb2">その手前でつまずきやすい</span><span class="nb2">「習慣」と</span><span class="nb2">「メンタル」に</span><span class="nb2">特化して、</span><span class="nb2">合格までの</span><span class="nb2">土台を</span><span class="nb2">支えます。</span></p>
     <div class="radar">
       <div class="radar-fig" id="radarFig">
         <svg viewBox="0 0 300 300" role="img" aria-label="レーダーチャート。信稀塾は習慣とメンタルが最大、一般的な授業型の塾は学力が最大">
@@ -776,14 +777,14 @@
           </g>
           <g fill="#f5872e"><circle cx="150" cy="250" r="5"/><circle cx="50" cy="150" r="5"/></g>
         </svg>
-        <div class="legend"><span><i style="background:#33587e"></i>信稀塾</span><span><i style="background:#b7bec7"></i>一般的な授業型の塾</span></div>
-        <small>※ 当塾の評価によるイメージ図です</small>
+        <div class="legend"><span><i style="background:#33587e"></i><span class="nb2">信稀塾</span></span><span><i style="background:#b7bec7"></i><span class="nb2">一般的な授業型の塾</span></span></div>
+        <small><span class="nb2">※ 当塾の</span><span class="nb2">評価による</span><span class="nb2">イメージ図です</span></small>
       </div>
       <div class="cmp">
-        <div><b>戦略</b><p>志望校選び・学習計画</p></div>
-        <div><b>学力</b><p>授業の代わりに、AI×講師の「質問ストック＆根本分析」で弱点を攻略。学力もしっかり伸ばします</p></div>
-        <div class="hl"><b>習慣</b><p>毎日のToDo・自習・確認テストで、勉強が途切れない仕組みをつくる</p></div>
-        <div class="hl"><b>メンタル</b><p>声かけ・動機づけ・志望校の現役大学生とのつながりで、やる気を支える</p></div>
+        <div><b><span class="nb2">戦略</span></b><p><span class="nb2">志望校選び・学習計画</span></p></div>
+        <div><b><span class="nb2">学力</span></b><p><span class="nb2">授業の代わりに、</span><span class="nb2">AI×講師の</span><span class="nb2">「質問ストック＆</span><span class="nb2">根本分析」で</span><span class="nb2">弱点を</span><span class="nb2">攻略。</span><br><span class="nb2">学力もしっかり</span><span class="nb2">伸ばします</span></p></div>
+        <div class="hl"><b><span class="nb2">習慣</span></b><p><span class="nb2">毎日の</span><span class="nb2">ToDo・自習・</span><span class="nb2">確認テストで、</span><span class="nb2">勉強が</span><span class="nb2">途切れない</span><span class="nb2">仕組みをつくる</span></p></div>
+        <div class="hl"><b><span class="nb2">メンタル</span></b><p><span class="nb2">声かけ</span><span class="nb2">・動機づけ</span><span class="nb2">・志望校の</span><span class="nb2">現役大学生との</span><span class="nb2">つながりで、</span><span class="nb2">やる気を支える</span></p></div>
       </div>
     </div>
   </div>
@@ -794,26 +795,26 @@
   <div class="wrap">
     <div class="center">
       <span class="eyebrow">STRENGTH</span>
-      <h2 class="sec">信稀塾の3つの強み</h2>
+      <h2 class="sec"><span class="nb2">信稀塾の3つの強み</span></h2>
     </div>
     <div class="str3">
       <div class="s-card">
-        <div class="circle c1"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 40h10V30h10V20h10V10h6"/><path d="M36 6l6 4-6 4"/></svg><span>習慣</span></div>
-        <h3>「レベルアップ形式」で、<br class="pc">やらされる勉強から「自走」へ</h3>
-        <p>最初は「今日やること」を塾が指定。成長に合わせて、自分で計画を回せる力を段階的に育てます。</p>
-        <a href="#s1" data-tab="strength">くわしく見る →</a>
+        <div class="circle c1"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 40h10V30h10V20h10V10h6"/><path d="M36 6l6 4-6 4"/></svg><span><span class="nb2">習慣</span></span></div>
+        <h3><span class="nb2">「レベルアップ</span><span class="nb2">形式」で、</span><br class="pc"><span class="nb2">やらされる</span><span class="nb2">勉強から</span><span class="nb2">「自走」へ</span></h3>
+        <p><span class="nb2">最初は</span><span class="nb2">「今日やること」を塾が</span><span class="nb2">指定。</span><br><span class="nb2">成長に合わせて、</span><span class="nb2">自分で</span><span class="nb2">計画を</span><span class="nb2">回せる力を</span><span class="nb2">段階的に</span><span class="nb2">育てます。</span></p>
+        <a href="#s1" data-tab="strength"><span class="nb2">くわしく見る →</span></a>
       </div>
       <div class="s-card">
-        <div class="circle c2"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18l20-10 20 10-20 10z"/><path d="M12 22v10c0 3 6 6 12 6s12-3 12-6V22"/><path d="M44 18v12"/></svg><span>メンタル</span></div>
-        <h3>志望校・志望学部の<br class="pc">「現役大学生」と直接つながれる</h3>
-        <p>やる気を「根性」に頼らず、憧れをリアルな目標に変える環境を用意しています。</p>
-        <a href="#s2" data-tab="strength">くわしく見る →</a>
+        <div class="circle c2"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18l20-10 20 10-20 10z"/><path d="M12 22v10c0 3 6 6 12 6s12-3 12-6V22"/><path d="M44 18v12"/></svg><span><span class="nb2">メンタル</span></span></div>
+        <h3><span class="nb2">志望校・志望学部の</span><br class="pc"><span class="nb2">「現役大学生」と</span><span class="nb2">直接つながれる</span></h3>
+        <p><span class="nb2">やる気を</span><span class="nb2">「根性」に</span><span class="nb2">頼らず、</span><span class="nb2">憧れを</span><span class="nb2">リアルな目標に</span><span class="nb2">変える</span><span class="nb2">環境を</span><span class="nb2">用意しています。</span></p>
+        <a href="#s2" data-tab="strength"><span class="nb2">くわしく見る →</span></a>
       </div>
       <div class="s-card">
-        <div class="circle c3"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="14" width="28" height="22" rx="6"/><path d="M24 14V8M18 24v2M30 24v2M18 31h12"/><circle cx="24" cy="7" r="2"/><path d="M6 22v6M42 22v6"/></svg><span>学力保証</span></div>
-        <h3>AI×講師の「質問ストック＆<br class="pc">根本分析」で弱点を攻略</h3>
-        <p>日々の質問を蓄積・分析して、苦手の正体を特定。効率よく点数を伸ばします。</p>
-        <a href="#s3" data-tab="strength">くわしく見る →</a>
+        <div class="circle c3"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="14" width="28" height="22" rx="6"/><path d="M24 14V8M18 24v2M30 24v2M18 31h12"/><circle cx="24" cy="7" r="2"/><path d="M6 22v6M42 22v6"/></svg><span><span class="nb2">学力保証</span></span></div>
+        <h3><span class="nb2">AI×講師の</span><span class="nb2">「質問ストック＆</span><br class="pc"><span class="nb2">根本分析」で</span><span class="nb2">弱点を攻略</span></h3>
+        <p><span class="nb2">日々の</span><span class="nb2">質問を</span><span class="nb2">蓄積・分析して、</span><span class="nb2">苦手の正体を特定。</span><br><span class="nb2">効率よく</span><span class="nb2">点数を</span><span class="nb2">伸ばします。</span></p>
+        <a href="#s3" data-tab="strength"><span class="nb2">くわしく見る →</span></a>
       </div>
     </div>
   </div>
@@ -823,40 +824,40 @@
 <section id="qa" class="bg-pale">
   <div class="wrap">
     <span class="eyebrow">Q&amp;A</span>
-    <h2 class="sec">よくいただくご質問</h2>
-    <p class="lead">体験や相談の前に、よく聞かれることにお答えします。</p>
+    <h2 class="sec"><span class="nb2">よくいただくご質問</span></h2>
+    <p class="lead"><span class="nb2">体験や相談の前に、</span><span class="nb2">よく聞かれることにお</span><span class="nb2">答えします。</span></p>
     <div class="qa">
 
       <div class="qa-item" id="qa-kobetsu">
-        <div class="qa-q"><span class="q">Q</span><h3>信稀塾は個別指導ですか？集団授業ですか？</h3></div>
+        <div class="qa-q"><span class="q">Q</span><h3><span class="nb2">信稀塾は</span><span class="nb2">個別指導ですか？</span><span class="nb2">集団授業ですか？</span></h3></div>
         <div class="qa-a"><span class="a">A</span><div>
-          <p class="lead-a">生徒一人ひとりに合わせた<span class="mark">個別指導</span>です。</p>
-          <p>みんなで同じ授業を受ける集団授業ではありません。志望校・部活の予定・苦手な分野は一人ひとり違うため、月初面談と毎週の面談で、その生徒だけの学習計画を一緒に立てます。わからない問題も、AIと信稀塾の講師が個別に回答します。</p>
-          <p>講義を聞くだけの個別指導ではなく、<b>自分で勉強を回せるようになるまで一人ひとりに伴走する「個別の学習コーチング」</b>が信稀塾の特徴です。</p>
+          <p class="lead-a"><span class="nb2">生徒一人ひとりに</span><span class="nb2">合わせた</span><span class="mark"><span class="nb2">個別指導</span></span><span class="nb2">です。</span></p>
+          <p><span class="nb2">みんなで</span><span class="nb2">同じ授業を</span><span class="nb2">受ける</span><span class="nb2">集団授業ではありません。</span><br><span class="nb2">志望校・部活の</span><span class="nb2">予定・苦手な分野は</span><span class="nb2">一人ひとり</span><span class="nb2">違うため、</span><span class="nb2">月初面談と</span><span class="nb2">毎週の</span><span class="nb2">面談で、</span><span class="nb2">その生徒だけの</span><span class="nb2">学習計画を</span><span class="nb2">一緒に</span><span class="nb2">立てます。</span><br><span class="nb2">わからない問題も、</span><span class="nb2">AIと</span><span class="nb2">信稀塾の</span><span class="nb2">講師が</span><span class="nb2">個別に</span><span class="nb2">回答します。</span></p>
+          <p><span class="nb2">講義を</span><span class="nb2">聞くだけの</span><span class="nb2">個別指導ではなく、</span><b><span class="nb2">自分で</span><span class="nb2">勉強を</span><span class="nb2">回せるようになるまで</span><span class="nb2">一人ひとりに</span><span class="nb2">伴走する</span><span class="nb2">「個別の学習コーチング」</span></b><span class="nb2">が信稀塾の</span><span class="nb2">特徴です。</span></p>
         </div></div>
       </div>
 
       <div class="qa-item" id="qa1">
-        <div class="qa-q"><span class="q">Q</span><h3>習慣やメンタルはわかったけど、肝心の「学力」や「わからない問題の解決」は大丈夫？</h3></div>
+        <div class="qa-q"><span class="q">Q</span><h3><span class="nb2">習慣や</span><span class="nb2">メンタルはわかったけど、</span><span class="nb2">肝心の</span><span class="nb2">「学力」や</span><span class="nb2">「わからない問題の解決」は</span><span class="nb2">大丈夫？</span></h3></div>
         <div class="qa-a"><span class="a">A</span><div>
-          <p class="lead-a">ご安心ください。<span class="mark">「質問のストックと根本分析」</span>で、学力を効率よく伸ばします。</p>
-          <div class="mini-flow"><span>質問をすぐ解決</span><i>→</i><span>質問をすべてストック</span><i>→</i><span>苦手の正体を特定</span><i>→</i><span class="hl">対策・戦略を決める</span></div>
-          <p>わからない問題は、AIと信稀塾の講師がしっかり回答して解決します。ただ、教えて終わりにはしません。テストの答案や過去問に加えて、日々の<b>「質問内容」もすべてデータとしてストック</b>します。溜まった質問を分析すると、その生徒ならではの「苦手の正体」や「間違いの共通項」がはっきり見えてきます。</p>
+          <p class="lead-a"><span class="nb2">ご安心ください。</span><span class="mark"><span class="nb2">「質問のストックと根本分析」</span></span><span class="nb2">で、</span><span class="nb2">学力を</span><span class="nb2">効率よく</span><span class="nb2">伸ばします。</span></p>
+          <div class="mini-flow"><span><span class="nb2">質問をすぐ解決</span></span><i>→</i><span><span class="nb2">質問をすべて</span><span class="nb2">ストック</span></span><i>→</i><span><span class="nb2">苦手の正体を特定</span></span><i>→</i><span class="hl"><span class="nb2">対策・戦略を決める</span></span></div>
+          <p><span class="nb2">わからない問題は、</span><span class="nb2">AIと</span><span class="nb2">信稀塾の</span><span class="nb2">講師がしっかり</span><span class="nb2">回答して</span><span class="nb2">解決します。</span><br><span class="nb2">ただ、</span><span class="nb2">教えて</span><span class="nb2">終わりにはしません。</span><br><span class="nb2">テストの</span><span class="nb2">答案や</span><span class="nb2">過去問に</span><span class="nb2">加えて、</span><span class="nb2">日々の</span><b><span class="nb2">「質問内容」もすべて</span><span class="nb2">データとして</span><span class="nb2">ストック</span></b><span class="nb2">します。</span><br><span class="nb2">溜まった</span><span class="nb2">質問を</span><span class="nb2">分析すると、</span><span class="nb2">その生徒ならではの</span><span class="nb2">「苦手の正体」や</span><span class="nb2">「間違いの共通項」がはっきり</span><span class="nb2">見えてきます。</span></p>
           <div class="split">
-            <div><b>根本から潰す</b>この苦手は、原因からつぶしにいく</div>
-            <div><b>戦略的に避ける</b>本番では無理に立ち向かわず、他の分野で点を取る</div>
+            <div><b><span class="nb2">根本から潰す</span></b><span class="nb2">この苦手は、</span><span class="nb2">原因からつぶしにいく</span></div>
+            <div><b><span class="nb2">戦略的に避ける</span></b><span class="nb2">本番では</span><span class="nb2">無理に</span><span class="nb2">立ち向かわず、</span><span class="nb2">他の分野で点を取る</span></div>
           </div>
-          <p style="margin-top:10px">苦手の正体まで見抜いたうえで、どちらで攻めるかを判断します。ただ授業を聞くよりも効率よく弱点を攻略でき、八尾高校・山本高校などの生徒が、自分で効率よく勉強して結果を出せる環境を整えています。</p>
+          <p style="margin-top:10px"><span class="nb2">苦手の</span><span class="nb2">正体まで</span><span class="nb2">見抜いたうえで、</span><span class="nb2">どちらで</span><span class="nb2">攻めるかを</span><span class="nb2">判断します。</span><br><span class="nb2">ただ授業を</span><span class="nb2">聞くよりも</span><span class="nb2">効率よく</span><span class="nb2">弱点を</span><span class="nb2">攻略でき、</span><span class="nb2">八尾高校・山本高校などの</span><span class="nb2">生徒が、</span><span class="nb2">自分で</span><span class="nb2">効率よく</span><span class="nb2">勉強して</span><span class="nb2">結果を</span><span class="nb2">出せる</span><span class="nb2">環境を</span><span class="nb2">整えています。</span></p>
         </div></div>
       </div>
 
       <div class="qa-item" id="qa2">
-        <div class="qa-q"><span class="q">Q</span><h3>計画を立てて管理する塾は他にもあるけど、何が違うの？</h3></div>
+        <div class="qa-q"><span class="q">Q</span><h3><span class="nb2">計画を</span><span class="nb2">立てて</span><span class="nb2">管理する塾は</span><span class="nb2">他にもあるけど、</span><span class="nb2">何が違うの？</span></h3></div>
         <div class="qa-a"><span class="a">A</span><div>
-          <p class="lead-a">大きく<span class="mark">2つ</span>違います。</p>
+          <p class="lead-a"><span class="nb2">大きく</span><span class="mark"><span class="nb2">2つ</span></span><span class="nb2">違います。</span></p>
           <div class="pair">
-            <div><span class="k">違い①　習慣</span><h4>ずっと管理し続けない</h4><p>「レベルアップ形式」で、自分で計画できるまで育てます。受験本番や大学進学後にも活きる「自走力」が身につきます。</p></div>
-            <div><span class="k">違い②　メンタル</span><h4>志望校の現役大学生と話せる</h4><p>塾長が厳選した志望校・志望学部の現役大学生と直接話せます。「なぜそこに行きたいのか」というメンタル面まで本気で引き上げるのが、最大の強みです。</p></div>
+            <div><span class="k"><span class="nb2">違い①　習慣</span></span><h4><span class="nb2">ずっと</span><span class="nb2">管理し続けない</span></h4><p><span class="nb2">「レベルアップ</span><span class="nb2">形式」で、</span><span class="nb2">自分で</span><span class="nb2">計画できるまで</span><span class="nb2">育てます。</span><br><span class="nb2">受験本番や</span><span class="nb2">大学進学後にも</span><span class="nb2">活きる</span><span class="nb2">「自走力」が</span><span class="nb2">身につきます。</span></p></div>
+            <div><span class="k"><span class="nb2">違い②　メンタル</span></span><h4><span class="nb2">志望校の</span><span class="nb2">現役大学生と</span><span class="nb2">話せる</span></h4><p><span class="nb2">塾長が</span><span class="nb2">厳選した</span><span class="nb2">志望校・志望学部の</span><span class="nb2">現役大学生と</span><span class="nb2">直接話せます。</span><br><span class="nb2">「なぜそこに</span><span class="nb2">行きたいのか」という</span><span class="nb2">メンタル面まで</span><span class="nb2">本気で</span><span class="nb2">引き上げるのが、</span><span class="nb2">最大の強みです。</span></p></div>
           </div>
         </div></div>
       </div>
@@ -869,9 +870,9 @@
 <section class="bg-navy closing center">
   <div class="wrap">
     <span class="eyebrow">MESSAGE</span>
-    <h2>「教え込む」のではなく、<br><span class="mk">「自分で勉強できる<br class="sp">環境と仕組み」</span>を<br class="sp">整える塾です。</h2>
-    <div class="schools"><span>八尾高校</span><span>山本高校</span><span>地元の高校生</span></div>
-    <p>八尾高校・山本高校をはじめとする地元の高校生が、部活や学校生活と両立しながら、自分の力で志望校合格を掴み取るサポートをします。</p>
+    <h2><span class="nb2">「教え込む」のではなく、</span><br><span class="mk"><span class="nb2">「自分で勉強できる</span><br class="sp"><span class="nb2">環境と仕組み」</span></span>を<br class="sp"><span class="nb2">整える塾です。</span></h2>
+    <div class="schools"><span><span class="nb2">八尾高校</span></span><span><span class="nb2">山本高校</span></span><span><span class="nb2">地元の高校生</span></span></div>
+    <p><span class="nb2">八尾高校・山本高校をはじめとする</span><span class="nb2">地元の</span><span class="nb2">高校生が、</span><span class="nb2">部活や</span><span class="nb2">学校生活と</span><span class="nb2">両立しながら、</span><span class="nb2">自分の力で</span><span class="nb2">志望校合格を</span><span class="nb2">掴み取るサポートをします。</span></p>
   </div>
 </section>
 
@@ -885,36 +886,36 @@
 <section class="news-hero">
   <div class="wrap">
     <div class="news-winter">
-      <span class="nw-tag">冬期講習のお知らせ</span>
-      <h3>みんなが休む年末年始、あなたはどうする？</h3>
-      <p>年末年始も、朝7時から夜10時まで自習室を開けます。はじめに面談で冬休みの計画を一緒に作り、最後に振り返りまでやり切ります。</p>
+      <span class="nw-tag"><span class="nb2">冬期講習のお知らせ</span></span>
+      <h3><span class="nb2">みんなが</span><span class="nb2">休む年末年始、</span><span class="nb2">あなたはどうする？</span></h3>
+      <p><span class="nb2">年末年始も、</span><span class="nb2">朝7時から</span><span class="nb2">夜10時まで</span><span class="nb2">自習室を</span><span class="nb2">開けます。</span><br><span class="nb2">はじめに</span><span class="nb2">面談で</span><span class="nb2">冬休みの</span><span class="nb2">計画を</span><span class="nb2">一緒に</span><span class="nb2">作り、</span><span class="nb2">最後に</span><span class="nb2">振り返りまでやり</span><span class="nb2">切ります。</span></p>
       <ul>
-        <li><b>12/24〜28</b>計画づくりの面談（オンライン・30分）</li>
-        <li><b>12/29〜1/3</b>自習室（7:00〜22:00・出入り自由）</li>
-        <li><b>1/5・1/6</b>振り返り</li>
+        <li><b>12/24〜28</b><span class="nb2">計画づくりの</span><span class="nb2">面談（オンライン・30分）</span></li>
+        <li><b>12/29〜1/3</b><span class="nb2">自習室</span><span class="nb2">（7:00〜22:00・</span><span class="nb2">出入り自由）</span></li>
+        <li><b><span class="nb2">1/5・1/6</span></b><span class="nb2">振り返り</span></li>
       </ul>
-      <p>定員10名・<b style="color:var(--yellow)">12/25（金）申込締切</b>。塾生でなくても参加できます。</p>
+      <p><span class="nb2">定員10名・</span><b style="color:var(--yellow)"><span class="nb2">12/25（金）申込締切</span></b>。<br><span class="nb2">塾生でなくても</span><span class="nb2">参加できます。</span></p>
       <div class="row-btn">
         <a class="btn btn-main" href="apply.html?type=winter">冬期講習を申し込む</a>
         <a class="btn btn-sub" href="winter.html">くわしい案内を見る</a>
       </div>
     </div>
     <span class="eyebrow">NEWS</span><br>
-    <span class="news-date">2026年12月</span>
-    <h2 class="news-title">信稀塾、<br class="sp"><em>店舗オープン！</em></h2>
-    <p class="news-sub">八尾市明美町に、部活帰りに寄れる教室ができました。</p>
+    <span class="news-date"><span class="nb2">2026年12月</span></span>
+    <h2 class="news-title"><span class="nb2">信稀塾、</span><br class="sp"><em><span class="nb2">店舗オープン！</span></em></h2>
+    <p class="news-sub"><span class="nb2">八尾市明美町に、</span><span class="nb2">部活帰りに</span><span class="nb2">寄れる</span><span class="nb2">教室ができました。</span></p>
     <div class="news-info">
-      <div><span class="k">場所</span><span class="v">大阪府八尾市明美町2丁目1−24</span><small>鶏みそ焼き とりいち八尾店（間借り）</small></div>
-      <div><span class="k">指導日</span><span class="v">月・火・水<br>16:00〜22:00</span></div>
-      <div><span class="k">アクセス</span><span class="v">八尾高校から<br>自転車で約3分</span></div>
+      <div><span class="k"><span class="nb2">場所</span></span><span class="v"><span class="nb2">大阪府八尾市明美町2丁目1−24</span></span><small><span class="nb2">鶏みそ</span><span class="nb2">焼き とりいち</span><span class="nb2">八尾店（間借り）</span></small></div>
+      <div><span class="k"><span class="nb2">指導日</span></span><span class="v"><span class="nb2">月・火・水</span><br>16:00〜22:00</span></div>
+      <div><span class="k"><span class="nb2">アクセス</span></span><span class="v"><span class="nb2">八尾高校から</span><br><span class="nb2">自転車で約3分</span></span></div>
     </div>
     <div class="news-photos">
-      <figure><img src="store-1.jpg" alt="店舗の外観。鶏みそ焼き とりいち八尾店の入口" width="1050" height="1400" loading="lazy" style="aspect-ratio:3/4"><figcaption>外観（入口）</figcaption></figure>
+      <figure><img src="store-1.jpg" alt="店舗の外観。鶏みそ焼き とりいち八尾店の入口" width="1050" height="1400" loading="lazy" style="aspect-ratio:3/4"><figcaption><span class="nb2">外観（入口）</span></figcaption></figure>
     </div>
     <figure class="news-map"><img src="access-map.jpg" alt="信稀塾（とりいち）周辺の案内図。JR八尾駅、大阪府立八尾高校、八尾郵便局、八尾市立安中小学校との位置関係" width="1065" height="843" loading="lazy"></figure>
     <div class="news-cta">
       <a class="btn btn-main" href="apply.html?type=consult">無料相談を申し込む</a>
-      <p class="note">申し込みのあと、相談の日時を決めます。体験を希望する場合も、こちらからどうぞ。</p>
+      <p class="note"><span class="nb2">申し込みのあと、</span><span class="nb2">相談の</span><span class="nb2">日時を</span><span class="nb2">決めます。</span><br><span class="nb2">体験を</span><span class="nb2">希望する</span><span class="nb2">場合も、</span><span class="nb2">こちらからどうぞ。</span></p>
     </div>
   </div>
 </section>
@@ -931,36 +932,36 @@
   <div class="sd" id="s1">
     <div class="sd-head">
       <div class="no c1"><small>POINT</small><b>01</b></div>
-      <div><span class="kw c1">習慣</span><h2>「レベルアップ形式」で、やらされる勉強から「自走」へ</h2></div>
+      <div><span class="kw c1"><span class="nb2">習慣</span></span><h2><span class="nb2">「レベルアップ</span><span class="nb2">形式」で、</span><span class="nb2">やらされる</span><span class="nb2">勉強から</span><span class="nb2">「自走」へ</span></h2></div>
     </div>
-    <p class="lead">目標から逆算した月間・週間計画の作成に加え、生徒の成長に合わせて段階的に自走力を育てます。</p>
+    <p class="lead"><span class="nb2">目標から</span><span class="nb2">逆算した</span><span class="nb2">月間・週間計画の</span><span class="nb2">作成に</span><span class="nb2">加え、</span><span class="nb2">生徒の</span><span class="nb2">成長に</span><span class="nb2">合わせて</span><span class="nb2">段階的に</span><span class="nb2">自走力を</span><span class="nb2">育てます。</span></p>
     <div class="lv">
       <div class="lv-step">
         <span class="star">★</span>
         <span class="lb">STEP 1</span>
-        <h3>徹底設計</h3>
-        <p>最初は「今日やること」を塾側で細かく指定し、迷わず机に向かえる状態を作る</p>
-        <div class="meter"><div class="t"><span>塾のサポート</span><span>自分で</span></div><div class="tr"><i style="width:80%"></i></div></div>
+        <h3><span class="nb2">徹底設計</span></h3>
+        <p><span class="nb2">最初は</span><span class="nb2">「今日やること」を</span><span class="nb2">塾側で</span><span class="nb2">細かく</span><span class="nb2">指定し、</span><span class="nb2">迷わず机に</span><span class="nb2">向かえる</span><span class="nb2">状態を作る</span></p>
+        <div class="meter"><div class="t"><span><span class="nb2">塾のサポート</span></span><span><span class="nb2">自分で</span></span></div><div class="tr"><i style="width:80%"></i></div></div>
       </div>
       <div class="lv-step">
         <span class="star">★★</span>
         <span class="lb">STEP 2</span>
-        <h3>半自走</h3>
-        <p>週の目標を一緒に決め、日々のタスクは生徒自身が設定・塾がチェック</p>
-        <div class="meter"><div class="t"><span>塾のサポート</span><span>自分で</span></div><div class="tr"><i style="width:50%"></i></div></div>
+        <h3><span class="nb2">半自走</span></h3>
+        <p><span class="nb2">週の目標を</span><span class="nb2">一緒に</span><span class="nb2">決め、</span><span class="nb2">日々の</span><span class="nb2">タスクは</span><span class="nb2">生徒自身が</span><span class="nb2">設定・塾が</span><span class="nb2">チェック</span></p>
+        <div class="meter"><div class="t"><span><span class="nb2">塾のサポート</span></span><span><span class="nb2">自分で</span></span></div><div class="tr"><i style="width:50%"></i></div></div>
       </div>
       <div class="lv-step">
         <span class="star">★★★</span>
         <span class="lb">STEP 3</span>
-        <h3>完全自走</h3>
-        <p>目標設定から日々の計画・振り返りまで、自分で回せる状態へ</p>
-        <div class="meter"><div class="t"><span>塾のサポート</span><span>自分で</span></div><div class="tr"><i style="width:15%"></i></div></div>
+        <h3><span class="nb2">完全自走</span></h3>
+        <p><span class="nb2">目標設定から</span><span class="nb2">日々の</span><span class="nb2">計画・振り返りまで、</span><span class="nb2">自分で回せる状態へ</span></p>
+        <div class="meter"><div class="t"><span><span class="nb2">塾のサポート</span></span><span><span class="nb2">自分で</span></span></div><div class="tr"><i style="width:15%"></i></div></div>
       </div>
     </div>
     <p class="lv-arrow">LEVEL UP！自分で回せる力へ</p>
     <div class="effect">
       <div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="#24405d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4a8 8 0 0 0-5 14.2V22h10v-3.8A8 8 0 0 0 16 4z"/><path d="M12 26h8M13 29h6"/></svg></div>
-      <p><b>期待できる効果：</b>能動的に勉強することで学習の質が上がり、大学進学後にも活きる自己管理力が身につきます。</p>
+      <p><b><span class="nb2">期待できる効果：</span></b><span class="nb2">能動的に</span><span class="nb2">勉強することで</span><span class="nb2">学習の質が</span><span class="nb2">上がり、</span><span class="nb2">大学進学後にも</span><span class="nb2">活きる</span><span class="nb2">自己管理力が</span><span class="nb2">身につきます。</span></p>
     </div>
   </div>
 
@@ -968,9 +969,9 @@
   <div class="sd" id="s2">
     <div class="sd-head">
       <div class="no c2"><small>POINT</small><b>02</b></div>
-      <div><span class="kw c2">メンタル</span><h2>志望校・志望学部の「現役大学生」と直接つながれる</h2></div>
+      <div><span class="kw c2"><span class="nb2">メンタル</span></span><h2><span class="nb2">志望校・志望学部の</span><span class="nb2">「現役大学生」と</span><span class="nb2">直接つながれる</span></h2></div>
     </div>
-    <p class="lead">モチベーションの維持を「根性」に頼らず、憧れをリアルな目標に変える環境を用意しています。</p>
+    <p class="lead"><span class="nb2">モチベーションの</span><span class="nb2">維持を</span><span class="nb2">「根性」に</span><span class="nb2">頼らず、</span><span class="nb2">憧れを</span><span class="nb2">リアルな目標に</span><span class="nb2">変える</span><span class="nb2">環境を</span><span class="nb2">用意しています。</span></p>
     <div class="net">
       <div class="net-fig">
         <svg viewBox="0 0 400 340" role="img" aria-label="あなたを中心に、産近甲龍・関関同立・大阪公立大・京阪神の現役大学生とつながるネットワーク図">
@@ -1000,16 +1001,16 @@
         </svg>
       </div>
       <div class="pts">
-        <div class="pt"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M11 7.3L6.3 15.8M13 7.3l4.7 8.5M7.5 18h9"/></svg></span><div><h3>圧倒的なネットワーク</h3><p>産近甲龍・関関同立・大阪公立大・京阪神など、塾側が厳選した優秀な現役大学生と直接話せる</p></div></div>
-        <div class="pt"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l3 3 5-6"/><circle cx="12" cy="12" r="9"/></svg></span><div><h3>学部単位でのマッチング</h3><p>興味のある大学・学部の先輩を、塾側が直接セッティングします</p></div></div>
-        <div class="pt"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><div><h3>リアルな情報と戦略</h3><p>大学での学びやキャンパスライフの雑談から、「この時期にどんな勉強をしたか」という具体的な受験アドバイスまで直接聞ける</p></div></div>
+        <div class="pt"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M11 7.3L6.3 15.8M13 7.3l4.7 8.5M7.5 18h9"/></svg></span><div><h3><span class="nb2">圧倒的なネットワーク</span></h3><p><span class="nb2">産近甲龍・</span><span class="nb2">関関同立・</span><span class="nb2">大阪公立大・</span><span class="nb2">京阪神など、</span><span class="nb2">塾側が</span><span class="nb2">厳選した</span><span class="nb2">優秀な現役大学生と</span><span class="nb2">直接話せる</span></p></div></div>
+        <div class="pt"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l3 3 5-6"/><circle cx="12" cy="12" r="9"/></svg></span><div><h3><span class="nb2">学部単位での</span><span class="nb2">マッチング</span></h3><p><span class="nb2">興味のある</span><span class="nb2">大学・学部の</span><span class="nb2">先輩を、</span><span class="nb2">塾側が</span><span class="nb2">直接セッティングします</span></p></div></div>
+        <div class="pt"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><div><h3><span class="nb2">リアルな情報と戦略</span></h3><p><span class="nb2">大学での</span><span class="nb2">学びや</span><span class="nb2">キャンパスライフの</span><span class="nb2">雑談から、</span><span class="nb2">「この時期に</span><span class="nb2">どんな勉強をしたか」という</span><span class="nb2">具体的な受験アドバイスまで</span><span class="nb2">直接聞ける</span></p></div></div>
       </div>
     </div>
     <div class="chat">
-      <p class="cap">たとえば…（マッチングのイメージ）</p>
-      <div class="msg-row"><span class="avatar" style="background:#5b86b8">高校生</span><p class="bubble">立命館の法学部に興味があるんですけど、実際どんな感じですか？</p></div>
-      <div class="msg-row r"><span class="avatar" style="background:#24405d">信稀塾</span><p class="bubble">現役の立命館・法学部生との対話をセッティングします！</p></div>
-      <div class="msg-row"><span class="avatar" style="background:#f5872e">先輩</span><p class="bubble">授業のことも、高2のこの時期にやってた勉強のことも、何でも聞いてね！</p></div>
+      <p class="cap"><span class="nb2">たとえば…（マッチングの</span><span class="nb2">イメージ）</span></p>
+      <div class="msg-row"><span class="avatar" style="background:#5b86b8"><span class="nb2">高校生</span></span><p class="bubble"><span class="nb2">立命館の</span><span class="nb2">法学部に</span><span class="nb2">興味があるんですけど、</span><span class="nb2">実際どんな</span><span class="nb2">感じですか？</span></p></div>
+      <div class="msg-row r"><span class="avatar" style="background:#24405d"><span class="nb2">信稀塾</span></span><p class="bubble"><span class="nb2">現役の</span><span class="nb2">立命館・法学部生との</span><span class="nb2">対話を</span><span class="nb2">セッティングします！</span></p></div>
+      <div class="msg-row"><span class="avatar" style="background:#f5872e"><span class="nb2">先輩</span></span><p class="bubble"><span class="nb2">授業のことも、</span><span class="nb2">高2のこの</span><span class="nb2">時期にやってた</span><span class="nb2">勉強のことも、</span><span class="nb2">何でも聞いてね！</span></p></div>
     </div>
   </div>
 
@@ -1017,9 +1018,9 @@
   <div class="sd" id="s3">
     <div class="sd-head">
       <div class="no c3"><small>POINT</small><b>03</b></div>
-      <div><span class="kw c3">学力保証</span><h2>AI×講師の「質問ストック＆根本分析」で弱点を攻略</h2></div>
+      <div><span class="kw c3"><span class="nb2">学力保証</span></span><h2><span class="nb2">AI×講師の</span><span class="nb2">「質問ストック＆</span><span class="nb2">根本分析」で</span><span class="nb2">弱点を攻略</span></h2></div>
     </div>
-    <p class="lead">わからない問題を解決するだけでなく、データを蓄積して効率よく点数を伸ばします。</p>
+    <p class="lead"><span class="nb2">わからない</span><span class="nb2">問題を</span><span class="nb2">解決するだけでなく、</span><span class="nb2">データを</span><span class="nb2">蓄積して</span><span class="nb2">効率よく</span><span class="nb2">点数を</span><span class="nb2">伸ばします。</span></p>
     <div class="cyc">
       <div class="cyc-fig">
         <svg viewBox="0 0 360 340" role="img" aria-label="質問、ストック、分析、対策を繰り返すサイクル図">
@@ -1043,19 +1044,19 @@
         </svg>
       </div>
       <div class="tips">
-        <div class="tip"><h3>疑問を即解決</h3><p>普段のわからない問題は、AIと信稀塾の講師が丁寧に回答します。</p></div>
-        <div class="tip"><h3>質問のストックと可視化</h3><p>過去問やテストの答案に加え、日々の「質問内容」をすべて蓄積・分析し、間違いの共通項や苦手の正体を特定します。</p></div>
-        <div class="tip"><h3>戦略的な弱点対策</h3><p>苦手を根本から潰す対策はもちろん、「本番で無理に立ち向かわず、どう避けて他で点を取るか」という実践的な入試戦略まで設計します。</p></div>
+        <div class="tip"><h3><span class="nb2">疑問を即解決</span></h3><p><span class="nb2">普段のわからない</span><span class="nb2">問題は、</span><span class="nb2">AIと</span><span class="nb2">信稀塾の</span><span class="nb2">講師が</span><span class="nb2">丁寧に</span><span class="nb2">回答します。</span></p></div>
+        <div class="tip"><h3><span class="nb2">質問の</span><span class="nb2">ストックと</span><span class="nb2">可視化</span></h3><p><span class="nb2">過去問や</span><span class="nb2">テストの</span><span class="nb2">答案に</span><span class="nb2">加え、</span><span class="nb2">日々の</span><span class="nb2">「質問内容」をすべて</span><span class="nb2">蓄積・分析し、</span><span class="nb2">間違いの</span><span class="nb2">共通項や</span><span class="nb2">苦手の</span><span class="nb2">正体を</span><span class="nb2">特定します。</span></p></div>
+        <div class="tip"><h3><span class="nb2">戦略的な弱点対策</span></h3><p><span class="nb2">苦手を</span><span class="nb2">根本から</span><span class="nb2">潰す対策はもちろん、</span><span class="nb2">「本番で</span><span class="nb2">無理に</span><span class="nb2">立ち向かわず、</span><span class="nb2">どう避けて他で点を</span><span class="nb2">取るか」という</span><span class="nb2">実践的な入試戦略まで</span><span class="nb2">設計します。</span></p></div>
       </div>
     </div>
     <div class="example">
-      <b>たとえば（架空の例）</b>
+      <b><span class="nb2">たとえば</span><span class="nb2">（架空の例）</span></b>
       <div class="ex-flow">
-        <div><small>間違えた問題</small>数学の文章題を、毎回ちがう問題で間違えている</div>
+        <div><small><span class="nb2">間違えた問題</span></small><span class="nb2">数学の文章題を、</span><span class="nb2">毎回ちがう</span><span class="nb2">問題で</span><span class="nb2">間違えている</span></div>
         <span>▶</span>
-        <div><small>見えてきた共通課題</small>問題文の条件を式に置き換える手順があいまい</div>
+        <div><small><span class="nb2">見えてきた共通課題</span></small><span class="nb2">問題文の</span><span class="nb2">条件を式に</span><span class="nb2">置き換える</span><span class="nb2">手順があいまい</span></div>
         <span>▶</span>
-        <div><small>対策</small>条件を図や表に書き出してから式を立てる練習をToDoに</div>
+        <div><small><span class="nb2">対策</span></small><span class="nb2">条件を図や表に</span><span class="nb2">書き出してから式を</span><span class="nb2">立てる</span><span class="nb2">練習を</span><span class="nb2">ToDoに</span></div>
       </div>
     </div>
   </div>
@@ -1071,18 +1072,18 @@
 <section>
   <div class="wrap">
     <span class="eyebrow">MONTHLY CYCLE</span>
-    <h2 class="sec">信稀塾での1か月</h2>
-    <p class="lead">勉強に必要な4つの要素を、確実に補う1か月のサイクル。毎月これを繰り返して、合格へ近づきます。</p>
+    <h2 class="sec"><span class="nb2">信稀塾での1か月</span></h2>
+    <p class="lead"><span class="nb2">勉強に</span><span class="nb2">必要な4つの</span><span class="nb2">要素を、</span><span class="nb2">確実に</span><span class="nb2">補う1か月の</span><span class="nb2">サイクル。</span><br><span class="nb2">毎月これを</span><span class="nb2">繰り返して、</span><span class="nb2">合格へ近づきます。</span></p>
     <div class="chev">
-      <div><h3>月初</h3><p>振り返りと目標設定。現役大学生の話でやる気UP</p><span class="pw">戦略・メンタル</span></div>
-      <div><h3>毎週</h3><p>面談で1週間のやることを決定。確認テストで定着チェック</p><span class="pw">戦略・習慣</span></div>
-      <div><h3>毎日</h3><p>勉強報告。分からない問題はAI×講師で解決＆分析</p><span class="pw">習慣・学力</span></div>
-      <div class="goal">これを毎月<br>くり返して<br>合格へ！</div>
+      <div><h3><span class="nb2">月初</span></h3><p><span class="nb2">振り返りと</span><span class="nb2">目標設定。</span><br><span class="nb2">現役大学生の</span><span class="nb2">話でやる</span><span class="nb2">気UP</span></p><span class="pw"><span class="nb2">戦略・メンタル</span></span></div>
+      <div><h3><span class="nb2">毎週</span></h3><p><span class="nb2">面談で</span><span class="nb2">1週間のやることを</span><span class="nb2">決定。</span><br><span class="nb2">確認テストで</span><span class="nb2">定着チェック</span></p><span class="pw"><span class="nb2">戦略・習慣</span></span></div>
+      <div><h3><span class="nb2">毎日</span></h3><p><span class="nb2">勉強報告。</span><br><span class="nb2">分からない</span><span class="nb2">問題は</span><span class="nb2">AI×講師で</span><span class="nb2">解決＆分析</span></p><span class="pw"><span class="nb2">習慣・学力</span></span></div>
+      <div class="goal"><span class="nb2">これを毎月</span><br><span class="nb2">くり返して</span><br><span class="nb2">合格へ！</span></div>
     </div>
     <div class="flow-month">
-      <div class="fm"><h3>① 月初面談（60分）</h3><p>前半30分で先月の振り返りと今月の目標のすり合わせ、後半30分で「なぜその大学に行きたいのか」を一緒に掘り下げます。志望校までの現在地を確認し、長期（第一志望合格）・中期（半年〜1年後）・短期（1か月後）の目標を設定します。</p></div>
-      <div class="fm"><h3>② 週次面談（毎週）</h3><p>月の目標を1週間単位のToDoに落とし込み、部活がある日・ない日に合わせて、朝の暗記や夜の演習まで具体的に決めます。LINEで「今日何ができたか」を共有できます。</p></div>
-      <div class="fm"><h3>③ 週末の確認テスト</h3><p>週末に英数（または英国）の確認テストを行い、1週間の成果を確認します。結果をもとに翌週の計画を調整し、自学自習で起こりやすい「不安」や「ずれ」を早めに修正します。</p></div>
+      <div class="fm"><h3><span class="nb2">① 月初面談（60分）</span></h3><p><span class="nb2">前半30分で</span><span class="nb2">先月の</span><span class="nb2">振り返りと</span><span class="nb2">今月の</span><span class="nb2">目標のすり</span><span class="nb2">合わせ、</span><span class="nb2">後半30分で</span><span class="nb2">「なぜその大学に行きたいのか」を</span><span class="nb2">一緒に</span><span class="nb2">掘り下げます。</span><br><span class="nb2">志望校までの</span><span class="nb2">現在地を</span><span class="nb2">確認し、</span><span class="nb2">長期（第一志望合格）・</span><span class="nb2">中期（半年〜1年後）・</span><span class="nb2">短期（1か月後）の</span><span class="nb2">目標を</span><span class="nb2">設定します。</span></p></div>
+      <div class="fm"><h3><span class="nb2">② 週次面談（毎週）</span></h3><p><span class="nb2">月の目標を</span><span class="nb2">1週間単位の</span><span class="nb2">ToDoに</span><span class="nb2">落とし込み、</span><span class="nb2">部活がある</span><span class="nb2">日・ない日に</span><span class="nb2">合わせて、</span><span class="nb2">朝の暗記や夜の</span><span class="nb2">演習まで</span><span class="nb2">具体的に</span><span class="nb2">決めます。</span><br><span class="nb2">LINEで</span><span class="nb2">「今日何ができたか」を</span><span class="nb2">共有できます。</span></p></div>
+      <div class="fm"><h3><span class="nb2">③ 週末の</span><span class="nb2">確認テスト</span></h3><p><span class="nb2">週末に</span><span class="nb2">英数（または</span><span class="nb2">英国）の</span><span class="nb2">確認テストを</span><span class="nb2">行い、</span><span class="nb2">1週間の</span><span class="nb2">成果を</span><span class="nb2">確認します。</span><br><span class="nb2">結果をもとに</span><span class="nb2">翌週の</span><span class="nb2">計画を</span><span class="nb2">調整し、</span><span class="nb2">自学自習で</span><span class="nb2">起こりやすい</span><span class="nb2">「不安」や</span><span class="nb2">「ずれ」を</span><span class="nb2">早めに</span><span class="nb2">修正します。</span></p></div>
     </div>
   </div>
 </section>
@@ -1090,19 +1091,19 @@
 <section id="about" class="bg-pale">
   <div class="wrap">
     <span class="eyebrow">PHILOSOPHY</span>
-    <h2 class="sec">信稀塾の考え方</h2>
-    <p class="lead">理念は「環境に抗える環境を作る」。家庭や地域、学校、周りの人間関係を理由に、自分の可能性をあきらめなくていい塾でありたいと考えています。</p>
+    <h2 class="sec"><span class="nb2">信稀塾の考え方</span></h2>
+    <p class="lead"><span class="nb2">理念は</span><span class="nb2">「環境に抗える環境を作る」。</span><br><span class="nb2">家庭や地域、</span><span class="nb2">学校、</span><span class="nb2">周りの</span><span class="nb2">人間関係を</span><span class="nb2">理由に、</span><span class="nb2">自分の</span><span class="nb2">可能性をあきらめなくていい</span><span class="nb2">塾でありたいと</span><span class="nb2">考えています。</span></p>
     <div class="about-item">
       <div class="n">01</div>
-      <div><h3>授業ではなく、勉強習慣を支える塾</h3><p>高校の勉強でつまずく原因の多くは「分からない」ではなく「続かない」ことです。信稀塾では5教科を一から講義するのではなく、志望校から逆算した学習計画づくりと、その実行を毎週支えることに力を注ぎます。</p></div>
+      <div><h3><span class="nb2">授業ではなく、</span><span class="nb2">勉強習慣を支える塾</span></h3><p><span class="nb2">高校の</span><span class="nb2">勉強でつまずく</span><span class="nb2">原因の</span><span class="nb2">多くは</span><span class="nb2">「分からない」ではなく</span><span class="nb2">「続かない」ことです。</span><br><span class="nb2">信稀塾では</span><span class="nb2">5教科を</span><span class="nb2">一から</span><span class="nb2">講義するのではなく、</span><span class="nb2">志望校から</span><span class="nb2">逆算した</span><span class="nb2">学習計画づくりと、</span><span class="nb2">その実行を</span><span class="nb2">毎週支えることに力を</span><span class="nb2">注ぎます。</span></p></div>
     </div>
     <div class="about-item">
       <div class="n">02</div>
-      <div><h3>「分かる」で終わらせず、「できる」まで</h3><p>成績が上がるのは、授業で理解した内容を、自分の手で解けるようになったときです。信稀塾では「授業を聞く時間」を「自分で手を動かす時間」に変え、毎週の確認テストで「本当にできるようになったか」を確かめます。</p></div>
+      <div><h3><span class="nb2">「分かる」で</span><span class="nb2">終わらせず、</span><span class="nb2">「できる」まで</span></h3><p><span class="nb2">成績が上がるのは、</span><span class="nb2">授業で</span><span class="nb2">理解した</span><span class="nb2">内容を、</span><span class="nb2">自分の手で</span><span class="nb2">解けるようになったときです。</span><br><span class="nb2">信稀塾では</span><span class="nb2">「授業を聞く時間」を</span><span class="nb2">「自分で手を動かす時間」に</span><span class="nb2">変え、</span><span class="nb2">毎週の</span><span class="nb2">確認テストで</span><span class="nb2">「本当にできるようになったか」を</span><span class="nb2">確かめます。</span></p></div>
     </div>
     <div class="about-item">
       <div class="n">03</div>
-      <div><h3>やる気は落ちる前提で、仕組みをつくる</h3><p>どんな生徒にも、やる気が出ない日はあります。「最低限のToDo」と「余裕がある日のToDo」の2段階で計画を立て、調子が悪い日でも最低ラインだけは守れるように設計します。勉強タイプ診断で本人の特性や生活リズムを理解したうえで、続けられる習慣をつくります。</p></div>
+      <div><h3><span class="nb2">やる気は</span><span class="nb2">落ちる</span><span class="nb2">前提で、</span><span class="nb2">仕組みをつくる</span></h3><p><span class="nb2">どんな生徒にも、</span><span class="nb2">やる気が</span><span class="nb2">出ない</span><span class="nb2">日はあります。</span><br><span class="nb2">「最低限のToDo」と</span><span class="nb2">「余裕がある日のToDo」の</span><span class="nb2">2段階で</span><span class="nb2">計画を</span><span class="nb2">立て、</span><span class="nb2">調子が</span><span class="nb2">悪い日でも</span><span class="nb2">最低ラインだけは</span><span class="nb2">守れるように</span><span class="nb2">設計します。</span><br><span class="nb2">勉強タイプ診断で</span><span class="nb2">本人の</span><span class="nb2">特性や</span><span class="nb2">生活リズムを</span><span class="nb2">理解したうえで、</span><span class="nb2">続けられる</span><span class="nb2">習慣をつくります。</span></p></div>
     </div>
   </div>
 </section>
@@ -1116,28 +1117,28 @@
 <section class="bg-pale">
   <div class="wrap">
     <span class="eyebrow">FOR PARENTS</span>
-    <h2 class="sec">保護者さまへの3つの約束</h2>
-    <p class="lead">お子さまの頑張りが「見える」安心を、お届けします。</p>
+    <h2 class="sec"><span class="nb2">保護者さまへの</span><span class="nb2">3つの約束</span></h2>
+    <p class="lead"><span class="nb2">お子さまの</span><span class="nb2">頑張りが</span><span class="nb2">「見える」安心を、</span><span class="nb2">お届けします。</span></p>
     <div class="promise">
       <div class="n">01</div>
       <div class="b">
-        <h3>「見える」安心</h3><p class="s">毎週の学習レポート</p>
-        <p>お子さまの様子を、毎週レポートでお届けします。無料体験の期間中から、週1回メールでご連絡します。</p>
-        <div class="reportlist"><span>自習室の入退室時間</span><span>今週の学習内容と進捗</span><span>志望校とその理由</span><span>現状の合格可能性と今後の方針</span><span>ご家庭での声かけのヒント</span></div>
+        <h3><span class="nb2">「見える」安心</span></h3><p class="s"><span class="nb2">毎週の学習レポート</span></p>
+        <p><span class="nb2">お子さまの様子を、</span><span class="nb2">毎週レポートでお</span><span class="nb2">届けします。</span><br><span class="nb2">無料体験の</span><span class="nb2">期間中から、</span><span class="nb2">週1回メールでご</span><span class="nb2">連絡します。</span></p>
+        <div class="reportlist"><span><span class="nb2">自習室の入退室時間</span></span><span><span class="nb2">今週の</span><span class="nb2">学習内容と進捗</span></span><span><span class="nb2">志望校とその理由</span></span><span><span class="nb2">現状の</span><span class="nb2">合格可能性と</span><span class="nb2">今後の方針</span></span><span><span class="nb2">ご家庭での</span><span class="nb2">声かけの</span><span class="nb2">ヒント</span></span></div>
       </div>
     </div>
     <div class="promise">
       <div class="n">02</div>
       <div class="b">
-        <h3>「追加費用なし」の安心</h3><p class="s">完全定額制</p>
-        <p>夏期講習・冬期講習などの追加費用はいただきません。年間でいくらかかるのかが最初から分かります。（注）参考書などの別途費用に関しては、個別に負担いただくことがございます。</p>
+        <h3><span class="nb2">「追加費用なし」の安心</span></h3><p class="s"><span class="nb2">完全定額制</span></p>
+        <p><span class="nb2">夏期講習・冬期講習などの</span><span class="nb2">追加費用はいただきません。</span><br><span class="nb2">年間でいくらかかるのかが</span><span class="nb2">最初から</span><span class="nb2">分かります。</span><br><span class="nb2">（注）参考書などの</span><span class="nb2">別途費用に</span><span class="nb2">関しては、</span><span class="nb2">個別に</span><span class="nb2">負担いただくことが</span><span class="nb2">ございます。</span></p>
       </div>
     </div>
     <div class="promise">
       <div class="n">03</div>
       <div class="b">
-        <h3>「進路」の安心</h3><p class="s">大学選びと費用の相談</p>
-        <p>大学で学べることの共同調査、奨学金制度の一覧のご提供、保護者面談（ご希望に応じて）で、お子さまの進路をご家庭と一緒に考えます。</p>
+        <h3><span class="nb2">「進路」の安心</span></h3><p class="s"><span class="nb2">大学選びと</span><span class="nb2">費用の相談</span></p>
+        <p><span class="nb2">大学で</span><span class="nb2">学べることの</span><span class="nb2">共同調査、</span><span class="nb2">奨学金制度の</span><span class="nb2">一覧のご</span><span class="nb2">提供、</span><span class="nb2">保護者面談（ご希望に</span><span class="nb2">応じて）で、</span><span class="nb2">お子さまの</span><span class="nb2">進路をご</span><span class="nb2">家庭と</span><span class="nb2">一緒に</span><span class="nb2">考えます。</span></p>
       </div>
     </div>
   </div>
@@ -1146,53 +1147,53 @@
 <section id="founder">
   <div class="wrap">
     <span class="eyebrow">FOUNDER</span>
-    <h2 class="sec">代表紹介</h2>
+    <h2 class="sec"><span class="nb2">代表紹介</span></h2>
     <div class="profile">
       <img src="maruta.jpg" alt="信稀塾 代表 丸田稀月">
       <div>
-        <p class="role">信稀塾 代表</p>
-        <h3 class="name">丸田 稀月</h3>
-        <p class="kana">まるた きづき</p>
-        <p>大阪府立八尾高校 卒業／大阪公立大学 在学中。<br>八尾高校OBとして、地元の高校生の受験を知り尽くした伴走者です。</p>
+        <p class="role"><span class="nb2">信稀塾 代表</span></p>
+        <h3 class="name"><span class="nb2">丸田 稀月</span></h3>
+        <p class="kana"><span class="nb2">まるた きづき</span></p>
+        <p><span class="nb2">大阪府立八尾高校 卒業／</span><span class="nb2">大阪公立大学 在学中。</span><br><span class="nb2">八尾高校OBとして、</span><span class="nb2">地元の</span><span class="nb2">高校生の</span><span class="nb2">受験を</span><span class="nb2">知り尽くした</span><span class="nb2">伴走者です。</span></p>
       </div>
     </div>
 
     <div class="msg bg-pale">
-      <h3>はじめに ― 保護者の皆さまへ</h3>
-      <p>お子さまは、部活動に打ち込みながらも、勉強のことをずっと気にかけているのではないでしょうか。そのもどかしさは、私自身が高校時代に味わったものです。</p>
-      <p>私自身、八尾高校に通い陸上部で3年の5月末の引退まで必死に頑張ってきましたが、部活が忙しくて疲れた自分を管理できず、勉強から逃げてしまっていました。その結果、現役の大学受験では<b>あと1.75点</b>で第一志望に届きませんでした。翌年、自宅浪人を経て大阪公立大学に合格しましたが、その1年で痛感したのは、正しい計画と、それをやり切る習慣があれば結果は変えられるということです。</p>
-      <p>信稀塾は、授業を聞いて終わりにせず、毎日「できた」を積み重ねて、後悔のない受験にするための塾です。そして保護者の皆さまには、お子さまの頑張りが「見える」安心をお届けします。</p>
+      <h3><span class="nb2">はじめに ― 保護者の</span><span class="nb2">皆さまへ</span></h3>
+      <p><span class="nb2">お子さまは、</span><span class="nb2">部活動に</span><span class="nb2">打ち込みながらも、</span><span class="nb2">勉強のことをずっと</span><span class="nb2">気にかけているのでは</span><span class="nb2">ないでしょうか。</span><br><span class="nb2">そのもどかしさは、</span><span class="nb2">私自身が</span><span class="nb2">高校時代に</span><span class="nb2">味わったものです。</span></p>
+      <p><span class="nb2">私自身、</span><span class="nb2">八尾高校に</span><span class="nb2">通い陸上部で</span><span class="nb2">3年の</span><span class="nb2">5月末の</span><span class="nb2">引退まで</span><span class="nb2">必死に</span><span class="nb2">頑張ってきましたが、</span><span class="nb2">部活が</span><span class="nb2">忙しくて</span><span class="nb2">疲れた</span><span class="nb2">自分を</span><span class="nb2">管理できず、</span><span class="nb2">勉強から</span><span class="nb2">逃げてしまっていました。</span><br><span class="nb2">その結果、</span><span class="nb2">現役の大学受験では</span><b><span class="nb2">あと1.75点</span></b><span class="nb2">で第一志望に</span><span class="nb2">届きませんでした。</span><br><span class="nb2">翌年、</span><span class="nb2">自宅浪人を</span><span class="nb2">経て大阪公立大学に</span><span class="nb2">合格しましたが、</span><span class="nb2">その1年で</span><span class="nb2">痛感したのは、</span><span class="nb2">正しい計画と、</span><span class="nb2">それをやり</span><span class="nb2">切る習慣があれば</span><span class="nb2">結果は</span><span class="nb2">変えられるということです。</span></p>
+      <p><span class="nb2">信稀塾は、</span><span class="nb2">授業を</span><span class="nb2">聞いて</span><span class="nb2">終わりにせず、</span><span class="nb2">毎日「できた」を</span><span class="nb2">積み重ねて、</span><span class="nb2">後悔のない</span><span class="nb2">受験にするための</span><span class="nb2">塾です。</span><br><span class="nb2">そして</span><span class="nb2">保護者の</span><span class="nb2">皆さまには、</span><span class="nb2">お子さまの</span><span class="nb2">頑張りが</span><span class="nb2">「見える」安心をお</span><span class="nb2">届けします。</span></p>
     </div>
 
     <div class="story">
     <div class="timeline">
-      <div class="tl"><div class="y">2021</div><div><h4>大阪府立八尾高校に入学</h4><p>経済的な制約が多い環境の中、偏差値63の八尾高校へ進学。陸上部で3年の5月末の引退まで部活に打ち込む。</p></div></div>
-      <div class="tl"><div class="y">2024</div><div><h4>あと1.75点で、第一志望に届かず</h4><p>現役の大学受験で不合格。「正しいやり方で、もっと早く習慣にできていれば」という悔しさが、信稀塾の原点です。</p></div></div>
-      <div class="tl"><div class="y">2025</div><div><h4>自宅浪人を経て、大阪公立大学に合格</h4><p>予備校に通わず、支えてくれる人たちに助けられながら、計画と習慣の力で1年間をやり切る。</p></div></div>
-      <div class="tl"><div class="y">2025〜</div><div><h4>塾講師として中高校生を幅広く指導</h4><p>担当した生徒の80%以上が、定期テストで20点以上アップ。</p></div></div>
-      <div class="tl"><div class="y">2026</div><div><h4>学習塾の起業を決意</h4><p>出資説明会を重ね、多くの方の支援を受けて開業準備を進める。</p></div></div>
-      <div class="tl now"><div class="y">2026.12</div><div><h4>信稀塾 開講・店舗オープン</h4><p>八尾市明美町に店舗（月・火・水）をオープンし、指導をスタート。</p></div></div>
+      <div class="tl"><div class="y">2021</div><div><h4><span class="nb2">大阪府立八尾高校に入学</span></h4><p><span class="nb2">経済的な制約が</span><span class="nb2">多い環境の中、</span><span class="nb2">偏差値63の</span><span class="nb2">八尾高校へ</span><span class="nb2">進学。</span><br><span class="nb2">陸上部で</span><span class="nb2">3年の</span><span class="nb2">5月末の</span><span class="nb2">引退まで</span><span class="nb2">部活に</span><span class="nb2">打ち込む。</span></p></div></div>
+      <div class="tl"><div class="y">2024</div><div><h4><span class="nb2">あと1.75点で、</span><span class="nb2">第一志望に届かず</span></h4><p><span class="nb2">現役の</span><span class="nb2">大学受験で</span><span class="nb2">不合格。</span><br><span class="nb2">「正しいやり方で、</span><span class="nb2">もっと</span><span class="nb2">早く習慣にできていれば」という</span><span class="nb2">悔しさが、</span><span class="nb2">信稀塾の原点です。</span></p></div></div>
+      <div class="tl"><div class="y">2025</div><div><h4><span class="nb2">自宅浪人を経て、</span><span class="nb2">大阪公立大学に合格</span></h4><p><span class="nb2">予備校に通わず、</span><span class="nb2">支えてくれる</span><span class="nb2">人たちに</span><span class="nb2">助けられながら、</span><span class="nb2">計画と</span><span class="nb2">習慣の力で</span><span class="nb2">1年間をやり</span><span class="nb2">切る。</span></p></div></div>
+      <div class="tl"><div class="y">2025〜</div><div><h4><span class="nb2">塾講師として</span><span class="nb2">中高校生を</span><span class="nb2">幅広く指導</span></h4><p><span class="nb2">担当した</span><span class="nb2">生徒の</span><span class="nb2">80%以上が、</span><span class="nb2">定期テストで</span><span class="nb2">20点以上アップ。</span></p></div></div>
+      <div class="tl"><div class="y">2026</div><div><h4><span class="nb2">学習塾の起業を決意</span></h4><p><span class="nb2">出資説明会を重ね、</span><span class="nb2">多くの方の</span><span class="nb2">支援を</span><span class="nb2">受けて</span><span class="nb2">開業準備を</span><span class="nb2">進める。</span></p></div></div>
+      <div class="tl now"><div class="y">2026.12</div><div><h4><span class="nb2">信稀塾 開講・店舗オープン</span></h4><p><span class="nb2">八尾市明美町に</span><span class="nb2">店舗（月・火・水）を</span><span class="nb2">オープンし、</span><span class="nb2">指導をスタート。</span></p></div></div>
     </div>
     <figure>
       <img src="student-days.jpg" alt="八尾高校陸上部で走る高校時代の代表" width="706" height="1044" loading="lazy">
-      <figcaption>八尾高校 陸上部時代。3年の5月末の引退まで部活に打ち込みました。</figcaption>
+      <figcaption><span class="nb2">八尾高校 陸上部時代。</span><br><span class="nb2">3年の</span><span class="nb2">5月末の</span><span class="nb2">引退まで</span><span class="nb2">部活に</span><span class="nb2">打ち込みました。</span></figcaption>
     </figure>
     </div>
     <div class="why-box">
-      <h3>信稀塾を立ち上げた理由</h3>
-      <p>受験を通して痛感したのは、合格に必要なのは学力だけではない、ということでした。わからない単元は、今はYouTubeの解説動画でも十分に学べます。実際、浪人中は予備校の授業を受けずに学力を補いました。</p>
+      <h3><span class="nb2">信稀塾を</span><span class="nb2">立ち上げた理由</span></h3>
+      <p><span class="nb2">受験を</span><span class="nb2">通して</span><span class="nb2">痛感したのは、</span><span class="nb2">合格に</span><span class="nb2">必要なのは</span><span class="nb2">学力だけではない、</span><span class="nb2">ということでした。</span><br><span class="nb2">わからない単元は、</span><span class="nb2">今はYouTubeの</span><span class="nb2">解説動画でも</span><span class="nb2">十分に</span><span class="nb2">学べます。</span><br><span class="nb2">実際、</span><span class="nb2">浪人中は</span><span class="nb2">予備校の</span><span class="nb2">授業を</span><span class="nb2">受けずに</span><span class="nb2">学力を</span><span class="nb2">補いました。</span></p>
       <div class="three-w">
-        <div><b>習慣</b><small>毎日机に向かい、続ける力</small></div>
-        <div><b>メンタル</b><small>途中であきらめない気持ち</small></div>
-        <div><b>計画</b><small>何を、いつまでに、どれだけ</small></div>
+        <div><b><span class="nb2">習慣</span></b><small><span class="nb2">毎日机に向かい、</span><span class="nb2">続ける力</span></small></div>
+        <div><b><span class="nb2">メンタル</span></b><small><span class="nb2">途中であきらめない</span><span class="nb2">気持ち</span></small></div>
+        <div><b><span class="nb2">計画</span></b><small><span class="nb2">何を、</span><span class="nb2">いつまでに、</span><span class="nb2">どれだけ</span></small></div>
       </div>
-      <p>でも、この3つは一人ではなかなか作れません。現役のときは、立てた目標をカバンの底にしまったまま。年末年始は勉強する場所もなく、マクドナルドを転々としていました。それでも続けられたのは、一緒に勉強する友達や、支えてくれる人たちがいたからです。</p>
-      <figure style="margin:14px 0"><img src="ronin-planner.jpg" alt="浪人時代の手帳。週ごとのやることを書いた付箋と月の計画表" width="1400" height="997" loading="lazy" style="border-radius:12px;width:100%;height:auto"><figcaption style="font-size:.85rem;color:var(--muted);margin-top:6px">浪人のころの手帳。月の計画と、週ごとのやることを書いた付箋。</figcaption></figure>
-      <p>浪人してからは、1年の計画を月、週へと落とし込み、毎朝9時に図書館へ行く流れを作りました。<span class="em">正しい計画と、それをやり切る習慣があれば、結果は変えられる</span>。そう実感しています。</p>
-      <p>自分が周りに助けられてできたことを、今度は自分が用意したい。そう思って、受験の土台になる習慣とメンタルを育てる塾として、信稀塾を立ち上げました。</p>
+      <p><span class="nb2">でも、</span><span class="nb2">この3つは</span><span class="nb2">一人ではなかなか</span><span class="nb2">作れません。</span><br><span class="nb2">現役のときは、</span><span class="nb2">立てた</span><span class="nb2">目標を</span><span class="nb2">カバンの</span><span class="nb2">底にしまったまま。</span><br><span class="nb2">年末年始は</span><span class="nb2">勉強する</span><span class="nb2">場所もなく、</span><span class="nb2">マクドナルドを</span><span class="nb2">転々としていました。</span><br><span class="nb2">それでも</span><span class="nb2">続けられたのは、</span><span class="nb2">一緒に</span><span class="nb2">勉強する</span><span class="nb2">友達や、</span><span class="nb2">支えてくれる</span><span class="nb2">人たちがいたからです。</span></p>
+      <figure style="margin:14px 0"><img src="ronin-planner.jpg" alt="浪人時代の手帳。週ごとのやることを書いた付箋と月の計画表" width="1400" height="997" loading="lazy" style="border-radius:12px;width:100%;height:auto"><figcaption style="font-size:.85rem;color:var(--muted);margin-top:6px"><span class="nb2">浪人のころの手帳。</span><br><span class="nb2">月の計画と、</span><span class="nb2">週ごとのやることを</span><span class="nb2">書いた</span><span class="nb2">付箋。</span></figcaption></figure>
+      <p><span class="nb2">浪人してからは、</span><span class="nb2">1年の計画を月、</span><span class="nb2">週へと落とし込み、</span><span class="nb2">毎朝9時に</span><span class="nb2">図書館へ</span><span class="nb2">行く流れを</span><span class="nb2">作りました。</span><span class="em"><span class="nb2">正しい計画と、</span><span class="nb2">それをやり</span><span class="nb2">切る習慣があれば、</span><span class="nb2">結果は変えられる</span></span>。<br><span class="nb2">そう実感しています。</span></p>
+      <p><span class="nb2">自分が</span><span class="nb2">周りに</span><span class="nb2">助けられてできたことを、</span><span class="nb2">今度は</span><span class="nb2">自分が</span><span class="nb2">用意したい。</span><br><span class="nb2">そう思って、</span><span class="nb2">受験の</span><span class="nb2">土台になる</span><span class="nb2">習慣と</span><span class="nb2">メンタルを</span><span class="nb2">育てる</span><span class="nb2">塾として、</span><span class="nb2">信稀塾を</span><span class="nb2">立ち上げました。</span></p>
     </div>
-    <p class="statement">生徒とともに「よっしゃー！」という声を、塾に響かせたい。</p>
-    <p class="small">※信稀塾は2026年開校のため、合格実績は2027年春以降に掲載予定です。</p>
+    <p class="statement"><span class="nb2">生徒とともに</span><span class="nb2">「よっしゃー！</span><span class="nb2">」という声を、</span><span class="nb2">塾に響かせたい。</span></p>
+    <p class="small"><span class="nb2">※信稀塾は</span><span class="nb2">2026年開校のため、</span><span class="nb2">合格実績は</span><span class="nb2">2027年春以降に</span><span class="nb2">掲載予定です。</span></p>
   </div>
 </section>
 <div class="next-tab no-js-hide"><a href="#price" data-tab="price">次へ：料金・教室を見る →</a></div>
@@ -1205,51 +1206,51 @@
 <section class="bg-pale">
   <div class="wrap">
     <span class="eyebrow">PRICE</span>
-    <h2 class="sec">料金案内</h2>
-    <p class="lead">基本料金は入塾金30,000円、月謝25,000円ですが、開校初期にあたりますので、下記の特別料金でご案内しています。</p>
+    <h2 class="sec"><span class="nb2">料金案内</span></h2>
+    <p class="lead"><span class="nb2">基本料金は</span><span class="nb2">入塾金30,000円、</span><span class="nb2">月謝25,000円ですが、</span><span class="nb2">開校初期にあたりますので、</span><span class="nb2">下記の</span><span class="nb2">特別料金でご</span><span class="nb2">案内しています。</span></p>
 
     <div class="price-box">
-      <p class="price-head">開校初期の特別料金</p>
-      <div class="price-row"><div class="l">入塾金</div><div class="v"><s>30,000円</s><span class="ar">→</span><strong>0円</strong><small>限定10名</small></div></div>
-      <div class="price-row"><div class="l">月謝（税込）</div><div class="v"><s>25,000円</s><span class="ar">→</span><strong>20,000円</strong><small>／月</small></div></div>
+      <p class="price-head"><span class="nb2">開校初期の特別料金</span></p>
+      <div class="price-row"><div class="l"><span class="nb2">入塾金</span></div><div class="v"><s><span class="nb2">30,000円</span></s><span class="ar">→</span><strong><span class="nb2">0円</span></strong><small><span class="nb2">限定10名</span></small></div></div>
+      <div class="price-row"><div class="l"><span class="nb2">月謝（税込）</span></div><div class="v"><s><span class="nb2">25,000円</span></s><span class="ar">→</span><strong><span class="nb2">20,000円</span></strong><small><span class="nb2">／月</span></small></div></div>
     </div>
 
     <div class="incl">
-      <h3>月謝に含まれるもの</h3>
+      <h3><span class="nb2">月謝に含まれるもの</span></h3>
       <ul>
-        <li>月初面談（60分）</li>
-        <li>週次面談・ToDo作成</li>
-        <li>週末の確認テスト（英数 または 英国）</li>
-        <li>店舗での自習・質問対応</li>
-        <li>AIによる質問対応</li>
-        <li>保護者さまへの週次レポート</li>
+        <li><span class="nb2">月初面談（60分）</span></li>
+        <li><span class="nb2">週次面談・ToDo作成</span></li>
+        <li><span class="nb2">週末の</span><span class="nb2">確認テスト（英数 または 英国）</span></li>
+        <li><span class="nb2">店舗での</span><span class="nb2">自習・質問対応</span></li>
+        <li><span class="nb2">AIによる質問対応</span></li>
+        <li><span class="nb2">保護者さまへの</span><span class="nb2">週次レポート</span></li>
       </ul>
-      <p class="opt">オプション：確認テストの教科追加 ＋3,000円／1教科（月額）　※夏期・冬期講習などの追加費用なし</p>
+      <p class="opt"><span class="nb2">オプション：確認テストの</span><span class="nb2">教科追加 ＋3,000円／</span><span class="nb2">1教科（月額）　</span><span class="nb2">※夏期・冬期講習などの</span><span class="nb2">追加費用なし</span></p>
     </div>
 
-    <p class="small">※入塾金0円は限定10名の特別料金です。11人目以降の方は、入塾金30,000円をいただきます。<br>※料金は2026年10月時点のものです。</p>
+    <p class="small"><span class="nb2">※入塾金0円は</span><span class="nb2">限定10名の</span><span class="nb2">特別料金です。</span><br><span class="nb2">11人目以降の</span><span class="nb2">方は、</span><span class="nb2">入塾金30,000円をいただきます。</span><br><span class="nb2">※料金は</span><span class="nb2">2026年10月時点のものです。</span></p>
   </div>
 </section>
 
 <section id="classroom">
   <div class="wrap">
     <span class="eyebrow">CLASSROOM</span>
-    <h2 class="sec">教室のご案内</h2>
+    <h2 class="sec"><span class="nb2">教室のご案内</span></h2>
     <div class="where" style="border:2px solid var(--accent)">
-      <p class="t" style="color:var(--accent)">店舗｜2026年12月オープン</p>
-      <h3>鶏みそ焼き とりいち八尾店（間借り）</h3>
-      <p>〒581-0087 大阪府八尾市明美町2丁目1−24<br>月・火・水 16:00〜22:00<br>八尾高校から自転車で約3分</p>
+      <p class="t" style="color:var(--accent)"><span class="nb2">店舗｜2026年12月オープン</span></p>
+      <h3><span class="nb2">鶏みそ</span><span class="nb2">焼き とりいち</span><span class="nb2">八尾店（間借り）</span></h3>
+      <p><span class="nb2">〒581-0087 </span><span class="nb2">大阪府八尾市</span><span class="nb2">明美町2丁目1−24</span><br><span class="nb2">月・火・水 16:00〜22:00</span><br><span class="nb2">八尾高校から</span><span class="nb2">自転車で</span><span class="nb2">約3分</span></p>
       <figure class="access-map"><img src="access-map.jpg" alt="信稀塾（とりいち）周辺の案内図。JR八尾駅、大阪府立八尾高校、八尾郵便局、八尾市立安中小学校との位置関係" width="1065" height="843" loading="lazy"></figure>
     </div>
 
-    <h3 style="font-size:1.25rem;font-weight:800;color:var(--navy);margin-bottom:6px">店舗でできること</h3>
-    <p class="small" style="margin:0 0 14px">店舗は月・火・水の16:00〜22:00に利用できます。</p>
+    <h3 style="font-size:1.25rem;font-weight:800;color:var(--navy);margin-bottom:6px"><span class="nb2">店舗でできること</span></h3>
+    <p class="small" style="margin:0 0 14px"><span class="nb2">店舗は</span><span class="nb2">月・火・水の</span><span class="nb2">16:00〜22:00に</span><span class="nb2">利用できます。</span></p>
     <div class="feat">
-      <div><h3>部活帰りに寄れる距離</h3><p>八尾高校から自転車圏内。移動の時間を勉強の時間に変えられます。</p></div>
-      <div><h3>その場で質問・面談</h3><p>分からない問題をその場で解決。落ち着いた面談スペースで相談できます。</p></div>
-      <div><h3>集中できる環境</h3><p>家では誘惑が多い生徒も、勉強に集中するための空間で取り組めます。</p></div>
-      <div><h3>仲間と頑張れる</h3><p>同じ目標を持つ高校生と同じ空間で勉強し、刺激をもらえます。</p></div>
-      <div><h3>保護者さまも安心</h3><p>教室をご見学いただけます。入退室の記録は週次レポートでお知らせします。</p></div>
+      <div><h3><span class="nb2">部活帰りに</span><span class="nb2">寄れる距離</span></h3><p><span class="nb2">八尾高校から</span><span class="nb2">自転車圏内。</span><br><span class="nb2">移動の</span><span class="nb2">時間を</span><span class="nb2">勉強の</span><span class="nb2">時間に</span><span class="nb2">変えられます。</span></p></div>
+      <div><h3><span class="nb2">その場で質問・面談</span></h3><p><span class="nb2">分からない</span><span class="nb2">問題をその場で</span><span class="nb2">解決。</span><br><span class="nb2">落ち着いた</span><span class="nb2">面談スペースで</span><span class="nb2">相談できます。</span></p></div>
+      <div><h3><span class="nb2">集中できる環境</span></h3><p><span class="nb2">家では</span><span class="nb2">誘惑が</span><span class="nb2">多い生徒も、</span><span class="nb2">勉強に</span><span class="nb2">集中するための</span><span class="nb2">空間で</span><span class="nb2">取り組めます。</span></p></div>
+      <div><h3><span class="nb2">仲間と頑張れる</span></h3><p><span class="nb2">同じ目標を</span><span class="nb2">持つ高校生と</span><span class="nb2">同じ空間で</span><span class="nb2">勉強し、</span><span class="nb2">刺激をもらえます。</span></p></div>
+      <div><h3><span class="nb2">保護者さまも安心</span></h3><p><span class="nb2">教室をご</span><span class="nb2">見学いただけます。</span><br><span class="nb2">入退室の</span><span class="nb2">記録は</span><span class="nb2">週次レポートでお</span><span class="nb2">知らせします。</span></p></div>
     </div>
   </div>
 </section>
@@ -1263,34 +1264,34 @@
 <section class="bg-pale">
   <div class="wrap">
     <span class="eyebrow">FLOW</span>
-    <h2 class="sec">ご入塾までの流れ</h2>
+    <h2 class="sec"><span class="nb2">ご入塾までの流れ</span></h2>
     <div class="steps">
-      <div class="step"><span class="lb">STEP 1</span><h3>公式LINEを友だち追加</h3></div>
-      <div class="step"><span class="lb">STEP 2</span><h3>無料相談<br>（オンライン可）</h3></div>
-      <div class="step"><span class="lb">STEP 3</span><h3>2週間の無料体験</h3></div>
-      <div class="step last"><span class="lb">STEP 4</span><h3>ご入塾</h3></div>
+      <div class="step"><span class="lb">STEP 1</span><h3><span class="nb2">公式LINEを</span><span class="nb2">友だち追加</span></h3></div>
+      <div class="step"><span class="lb">STEP 2</span><h3><span class="nb2">無料相談</span><br><span class="nb2">（オンライン可）</span></h3></div>
+      <div class="step"><span class="lb">STEP 3</span><h3><span class="nb2">2週間の無料体験</span></h3></div>
+      <div class="step last"><span class="lb">STEP 4</span><h3><span class="nb2">ご入塾</span></h3></div>
     </div>
-    <p style="margin-top:22px">無料体験では、初回面談で自己分析を行い、英語・数学それぞれ1単元を一緒にマスターするまでのToDo管理を体験していただきます。合う・合わないは、体験してからご判断ください。</p>
-    <p class="gift">ご友人と一緒に体験に参加いただくと、<b>お二人ともにAmazonギフト券をプレゼント</b>します。</p>
+    <p style="margin-top:22px"><span class="nb2">無料体験では、</span><span class="nb2">初回面談で</span><span class="nb2">自己分析を</span><span class="nb2">行い、</span><span class="nb2">英語・数学それぞれ</span><span class="nb2">1単元を</span><span class="nb2">一緒に</span><span class="nb2">マスターするまでの</span><span class="nb2">ToDo管理を</span><span class="nb2">体験していただきます。</span><br><span class="nb2">合う・合わないは、</span><span class="nb2">体験してからご</span><span class="nb2">判断ください。</span></p>
+    <p class="gift"><span class="nb2">ご友人と</span><span class="nb2">一緒に</span><span class="nb2">体験に</span><span class="nb2">参加いただくと、</span><b><span class="nb2">お二人ともに</span><span class="nb2">Amazonギフト券を</span><span class="nb2">プレゼント</span></b><span class="nb2">します。</span></p>
 
     <div class="consult">
-      <h3>無料相談は、塾に入るか決めていなくても大丈夫</h3>
-      <p style="margin-bottom:10px">今の勉強方法や志望校について、大学受験を経験した八尾高校OBに無料で相談できます。相談だけで終わっても構いません。</p>
+      <h3><span class="nb2">無料相談は、</span><span class="nb2">塾に入るか</span><span class="nb2">決めていなくても</span><span class="nb2">大丈夫</span></h3>
+      <p style="margin-bottom:10px"><span class="nb2">今の勉強方法や</span><span class="nb2">志望校について、</span><span class="nb2">大学受験を</span><span class="nb2">経験した</span><span class="nb2">八尾高校OBに</span><span class="nb2">無料で</span><span class="nb2">相談できます。</span><br><span class="nb2">相談だけで</span><span class="nb2">終わっても</span><span class="nb2">構いません。</span></p>
       <ul class="qlist">
-        <li>志望校に向けた、勉強の進め方</li>
-        <li>部活と受験勉強の両立</li>
-        <li>学習計画の立て方</li>
-        <li>今の勉強方法への不安</li>
-        <li>受験に向けて、今から始めること</li>
-        <li>（保護者の方）家での声のかけ方</li>
+        <li><span class="nb2">志望校に向けた、</span><span class="nb2">勉強の進め方</span></li>
+        <li><span class="nb2">部活と</span><span class="nb2">受験勉強の両立</span></li>
+        <li><span class="nb2">学習計画の立て方</span></li>
+        <li><span class="nb2">今の勉強方法への不安</span></li>
+        <li><span class="nb2">受験に向けて、</span><span class="nb2">今から始めること</span></li>
+        <li><span class="nb2">（保護者の</span><span class="nb2">方）家での</span><span class="nb2">声のかけ方</span></li>
       </ul>
     </div>
 
-    <h2 class="sec" style="font-size:1.5rem">よくあるご質問</h2>
-    <details class="faq"><summary>部活が忙しくても通えますか？</summary><div class="ans">はい。部活の予定に合わせて、部活がある日・ない日それぞれのToDoを決めます。部活と両立したい生徒のための塾です。</div></details>
-    <details class="faq"><summary>授業がなくて、成績は上がりますか？</summary><div class="ans">理解した内容を「自分で解ける」ようにする時間を増やし、毎週の確認テストで定着を確かめます。分からない問題はAIと講師に質問できるだけでなく、「どの傾向で詰まりやすく、どんな勉強法で解決できるか」までお伝えして次の勉強に繋げます。なお、成績の向上や合否をお約束するものではありません。</div></details>
-    <details class="faq"><summary>講師はどんな人ですか？</summary><div class="ans">代表の丸田（八尾高校OB・大阪公立大学）を中心に、関関同立以上の現役大学生が伴走します。</div></details>
-    <details class="faq"><summary>志望校の大学生とは、どうやってつながれますか？</summary><div class="ans">面談で興味のある大学・学部をうかがい、塾側がネットワークの中から合う先輩を探してセッティングします。面談・オンラインなど、話を聞ける形式はその都度ご案内します。</div></details>
+    <h2 class="sec" style="font-size:1.5rem"><span class="nb2">よくあるご質問</span></h2>
+    <details class="faq"><summary><span class="nb2">部活が</span><span class="nb2">忙しくても</span><span class="nb2">通えますか？</span></summary><div class="ans"><span class="nb2">はい。</span><br><span class="nb2">部活の</span><span class="nb2">予定に</span><span class="nb2">合わせて、</span><span class="nb2">部活がある</span><span class="nb2">日・ない</span><span class="nb2">日それぞれの</span><span class="nb2">ToDoを</span><span class="nb2">決めます。</span><br><span class="nb2">部活と</span><span class="nb2">両立したい</span><span class="nb2">生徒のための</span><span class="nb2">塾です。</span></div></details>
+    <details class="faq"><summary><span class="nb2">授業がなくて、</span><span class="nb2">成績は</span><span class="nb2">上がりますか？</span></summary><div class="ans"><span class="nb2">理解した</span><span class="nb2">内容を</span><span class="nb2">「自分で解ける」ようにする</span><span class="nb2">時間を</span><span class="nb2">増やし、</span><span class="nb2">毎週の</span><span class="nb2">確認テストで</span><span class="nb2">定着を</span><span class="nb2">確かめます。</span><br><span class="nb2">分からない</span><span class="nb2">問題は</span><span class="nb2">AIと</span><span class="nb2">講師に</span><span class="nb2">質問できるだけでなく、</span><span class="nb2">「どの</span><span class="nb2">傾向で</span><span class="nb2">詰まりやすく、</span><span class="nb2">どんな</span><span class="nb2">勉強法で</span><span class="nb2">解決できるか」までお</span><span class="nb2">伝えして次の</span><span class="nb2">勉強に</span><span class="nb2">繋げます。</span><br><span class="nb2">なお、</span><span class="nb2">成績の</span><span class="nb2">向上や</span><span class="nb2">合否をお</span><span class="nb2">約束するものではありません。</span></div></details>
+    <details class="faq"><summary><span class="nb2">講師はどんな</span><span class="nb2">人ですか？</span></summary><div class="ans"><span class="nb2">代表の</span><span class="nb2">丸田</span><span class="nb2">（八尾高校OB・</span><span class="nb2">大阪公立大学）を</span><span class="nb2">中心に、</span><span class="nb2">関関同立以上の</span><span class="nb2">現役大学生が</span><span class="nb2">伴走します。</span></div></details>
+    <details class="faq"><summary><span class="nb2">志望校の</span><span class="nb2">大学生とは、</span><span class="nb2">どうやってつながれますか？</span></summary><div class="ans"><span class="nb2">面談で</span><span class="nb2">興味のある</span><span class="nb2">大学・学部をうかがい、</span><span class="nb2">塾側が</span><span class="nb2">ネットワークの</span><span class="nb2">中から</span><span class="nb2">合う先輩を</span><span class="nb2">探して</span><span class="nb2">セッティングします。</span><br><span class="nb2">面談・オンラインなど、</span><span class="nb2">話を聞ける</span><span class="nb2">形式はその</span><span class="nb2">都度ご案内します。</span></div></details>
   </div>
 </section>
 </div>
@@ -1298,20 +1299,20 @@
 <!-- ===== 最終CTA（全タブ共通） ===== -->
 <section class="bg-navy final">
   <div class="wrap">
-    <h2 class="sec" style="display:inline-block;text-align:left;margin-bottom:6px">冬期講習・無料相談のお申し込み</h2>
+    <h2 class="sec" style="display:inline-block;text-align:left;margin-bottom:6px"><span class="nb2">冬期講習・無料相談のお</span><span class="nb2">申し込み</span></h2>
     <div id="final-cta">
       <div class="box">
-        <p>お申し込みのあとにできること</p>
+        <p><span class="nb2">お申し込みのあとにできること</span></p>
         <ul>
-          <li>大学受験の進め方・勉強方法・学習計画を無料で相談できる</li>
-          <li>冬期講習（12/29〜1/3）に申し込める</li>
-          <li>2週間の無料体験の内容や、日程調整について確認できる</li>
-          <li>信稀塾のサービスや料金について質問できる</li>
+          <li><span class="nb2">大学受験の</span><span class="nb2">進め方・勉強方法・学習計画を</span><span class="nb2">無料で</span><span class="nb2">相談できる</span></li>
+          <li><span class="nb2">冬期講習（12/29〜1/3）に</span><span class="nb2">申し込める</span></li>
+          <li><span class="nb2">2週間の</span><span class="nb2">無料体験の</span><span class="nb2">内容や、</span><span class="nb2">日程調整について</span><span class="nb2">確認できる</span></li>
+          <li><span class="nb2">信稀塾の</span><span class="nb2">サービスや</span><span class="nb2">料金について</span><span class="nb2">質問できる</span></li>
         </ul>
       </div>
-      <p class="lead">申し込みはスマホで1分。いちばん早くお返事できます。</p>
+      <p class="lead"><span class="nb2">申し込みは</span><span class="nb2">スマホで</span><span class="nb2">1分。</span><br><span class="nb2">いちばん</span><span class="nb2">早くお</span><span class="nb2">返事できます。</span></p>
       <p style="margin-top:24px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-main" href="apply.html?type=winter">冬期講習を申し込む</a><a class="btn btn-sub" href="apply.html?type=consult">無料相談を申し込む</a></p>
-      <p class="contact">お電話・メールでのお問い合わせ<br>電話：<a href="tel:08067157354">080-6715-7354</a>　メール：<a href="mailto:wantianxiyue@gmail.com">wantianxiyue@gmail.com</a></p>
+      <p class="contact"><span class="nb2">お電話・メールでのお</span><span class="nb2">問い合わせ</span><br><span class="nb2">電話：</span><a href="tel:08067157354">080-6715-7354</a>　<span class="nb2">メール：</span><a href="mailto:wantianxiyue@gmail.com">wantianxiyue@gmail.com</a></p>
     </div>
   </div>
 </section>

@@ -304,6 +304,35 @@
   .open-banner .ob-text b{display:block;font-size:1.05rem;color:var(--navy);line-height:1.5}
   .open-banner .ob-text small{display:block;font-size:.9rem;color:var(--muted);line-height:1.5}
   .open-banner:hover{background:#fff3d6}
+  .btn-main{background:var(--accent);color:#fff;border-color:var(--accent);box-shadow:0 4px 0 #b23d2b}
+  .btn-main:hover{background:#c9452f;border-color:#c9452f;color:#fff}
+  .btn-sub{background:#fff;color:var(--navy);border-color:var(--navy)}
+  .btn-sub:hover{background:var(--pale)}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:10px}
+  .topbar a{color:#fff;text-decoration:none}
+  .winter-banner{display:flex;align-items:center;gap:14px;background:var(--navy);color:#fff;border-radius:16px;padding:14px 16px;margin-bottom:14px;max-width:520px;text-decoration:none;box-shadow:0 4px 0 #162a40}
+  .winter-banner .wb-badge{background:var(--yellow);color:var(--navy);font-weight:800;font-size:1rem;border-radius:999px;padding:4px 14px;white-space:nowrap}
+  .winter-banner .wb-text b{display:block;font-size:1.05rem;line-height:1.5;color:#fff}
+  .winter-banner .wb-text small{display:block;font-size:.88rem;color:#d3deea;line-height:1.5}
+  .winter-banner:hover{background:#2d4f73;color:#fff}
+  .news-winter{background:var(--navy);color:#fff;border-radius:18px;padding:26px 22px;margin:0 0 34px}
+  .news-winter .nw-tag{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:700;font-size:.85rem;border-radius:6px;padding:2px 10px}
+  .news-winter h3{font-size:1.5rem;margin:10px 0 6px;color:#fff}
+  .news-winter p{color:#dfe7f1}
+  .news-winter ul{list-style:none;margin:14px 0 4px;display:grid;gap:6px}
+  .news-winter li{background:rgba(255,255,255,.1);border-radius:10px;padding:8px 12px}
+  .news-winter li b{color:var(--yellow);margin-right:8px}
+  .news-winter .row-btn{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .news-winter .btn-sub{background:transparent;color:#fff;border-color:#fff}
+  .why-box{margin-top:28px;background:#fff;border:2px solid var(--pale2);border-radius:16px;padding:24px 22px}
+  .why-box h3{color:var(--navy);font-size:1.3rem;margin-bottom:10px}
+  .why-box p{margin-bottom:10px}
+  .why-box .em{color:var(--accent);font-weight:700}
+  .why-box .three-w{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+  .why-box .three-w div{background:var(--pale);border-radius:12px;padding:12px;text-align:center}
+  .why-box .three-w b{display:block;font-family:"Shippori Mincho B1",serif;font-size:1.25rem;color:var(--navy)}
+  .why-box .three-w small{font-size:.82rem;color:var(--muted);line-height:1.5;display:block}
+  @media (max-width:760px){.winter-banner{flex-wrap:wrap}.news-winter .btn{width:100%}.why-box .three-w{grid-template-columns:1fr}}
 
   /* ---- QA ---- */
   .qa{display:grid;gap:22px}
@@ -537,11 +566,11 @@
     .qa-q h3{font-size:1rem}
     .mode .m{font-size:.95rem}
     .hero-ctas .btn{width:100%}
-    .final .btn-line{min-width:0;width:100%}
+    .final .btn-line,.final .btn-main,.final .btn-sub{min-width:0;width:100%}
     body{padding-bottom:76px}
     .stickybar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);transition:transform .25s}
     .stickybar.hide{transform:translateY(110%)}
-    .stickybar a{display:flex;align-items:center;justify-content:center;min-height:48px;background:var(--line-green);color:#fff;font-weight:700;font-size:1rem;border-radius:999px}
+    .stickybar a{display:flex;align-items:center;justify-content:center;min-height:48px;background:var(--accent);color:#fff;font-weight:700;font-size:1rem;border-radius:999px}
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -582,12 +611,12 @@
 </script>
 </head><body>
 
-<div class="topbar">新規開校キャンペーン！<br class="sp3">今なら<b>限定10名</b>入塾金<b>無料！</b></div>
+<div class="topbar"><a href="winter.html">冬期講習 受付中！<br class="sp3">自習室6日間＋面談で<b>2,000円</b>　くわしく見る →</a></div>
 
 <header class="site">
   <div class="wrap bar">
     <a class="logo" href="#home" data-tab="home"><img src="logo.jpg" alt="信稀塾"></a>
-    <a class="btn btn-line btn-sm" href="https://lin.ee/URgXpEQ" target="_blank" rel="noopener">LINEで無料相談</a>
+    <a class="btn btn-main btn-sm" href="apply.html?type=consult">無料相談を申し込む</a>
   </div>
   <nav class="tabs" aria-label="ページ内タブ">
     <ul role="tablist">
@@ -613,6 +642,10 @@
   <div class="wrap">
     <div>
       <span class="tag"><i>NEW</i>店舗オープン｜大阪府八尾市</span>
+      <a class="winter-banner" href="winter.html">
+        <span class="wb-badge">冬期講習</span>
+        <span class="wb-text"><b>12/29〜1/3、年末年始も自習室を開けます</b><small>朝7時〜夜10時・面談つきで2,000円・定員10名　くわしく見る →</small></span>
+      </a>
       <a class="open-banner" href="#news" data-tab="news">
         <span class="ob-badge">店舗オープン</span>
         <span class="ob-text"><b>2026年12月、八尾市明美町に教室ができました</b><small>月・火・水 16:00〜22:00｜八尾高校から自転車で約3分　くわしく見る →</small></span>
@@ -621,9 +654,10 @@
       <p class="sub">「やらされる勉強」から、<br class="sp">「自分で回せる勉強」へ。<br>仕組みと熱量で、合格させる塾。</p>
       <p class="area">八尾高校・山本高校生を中心とした、大学受験のための個別指導・学習習慣サポート塾</p>
       <div class="hero-ctas">
-        <a class="btn btn-line" href="https://lin.ee/URgXpEQ" target="_blank" rel="noopener">公式LINEで無料相談・体験申込</a>
+        <a class="btn btn-main" href="apply.html?type=winter">冬期講習を申し込む</a>
+        <a class="btn btn-sub" href="apply.html?type=consult">無料相談を申し込む</a>
       </div>
-      <p class="note">友だち追加のあと、トークで「相談希望」または「体験希望」と送るだけ。LINE登録だけで入塾を決める必要はありません。</p>
+      <p class="note">申し込みはスマホで1分。申し込んだだけで入塾を決める必要はありません。</p>
     </div>
     <div class="hero-photo">
       <img src="study.jpg" alt="自習室で勉強する生徒" width="436" height="554">
@@ -844,6 +878,21 @@
 <div class="panel" id="news" role="tabpanel">
 <section class="news-hero">
   <div class="wrap">
+    <div class="news-winter">
+      <span class="nw-tag">冬期講習のお知らせ</span>
+      <h3>みんなが休む年末年始、あなたはどうする？</h3>
+      <p>年末年始も、朝7時から夜10時まで自習室を開けます。はじめに面談で冬休みの計画を一緒に作り、最後に振り返りまでやり切ります。</p>
+      <ul>
+        <li><b>12/24〜28</b>計画づくりの面談（オンライン・30分）</li>
+        <li><b>12/29〜1/3</b>自習室（7:00〜22:00・出入り自由）</li>
+        <li><b>1/5・1/6</b>振り返り</li>
+      </ul>
+      <p>参加費2,000円・定員10名。塾生でなくても参加できます。</p>
+      <div class="row-btn">
+        <a class="btn btn-main" href="apply.html?type=winter">冬期講習を申し込む</a>
+        <a class="btn btn-sub" href="winter.html">くわしい案内を見る</a>
+      </div>
+    </div>
     <span class="eyebrow">NEWS</span><br>
     <span class="news-date">2026年12月</span>
     <h2 class="news-title">信稀塾、<br class="sp"><em>店舗オープン！</em></h2>
@@ -858,8 +907,8 @@
     </div>
     <figure class="news-map"><img src="access-map.jpg" alt="信稀塾（とりいち）周辺の案内図。JR八尾駅、大阪府立八尾高校、八尾郵便局、八尾市立安中小学校との位置関係" width="1065" height="843" loading="lazy"></figure>
     <div class="news-cta">
-      <a class="btn btn-line" href="https://lin.ee/URgXpEQ" target="_blank" rel="noopener">公式LINEで無料相談・体験申込</a>
-      <p class="note">友だち追加のあと、トークで「相談希望」または「体験希望」と送ってください。</p>
+      <a class="btn btn-main" href="apply.html?type=consult">無料相談を申し込む</a>
+      <p class="note">申し込みのあと、相談の日時を決めます。体験を希望する場合も、こちらからどうぞ。</p>
     </div>
   </div>
 </section>
@@ -1105,13 +1154,13 @@
     <div class="msg bg-pale">
       <h3>はじめに ― 保護者の皆さまへ</h3>
       <p>お子さまは、部活動に打ち込みながらも、勉強のことをずっと気にかけているのではないでしょうか。そのもどかしさは、私自身が高校時代に味わったものです。</p>
-      <p>私自身、八尾高校に通い陸上部で3年の6月まで必死に頑張ってきましたが、部活が忙しくて疲れた自分を管理できず、勉強から逃げてしまっていました。その結果、現役の大学受験では<b>あと1.75点</b>で第一志望に届きませんでした。翌年、自宅浪人を経て大阪公立大学に合格しましたが、その1年で痛感したのは、正しい計画と、それをやり切る習慣があれば結果は変えられるということです。</p>
+      <p>私自身、八尾高校に通い陸上部で3年の5月末の引退まで必死に頑張ってきましたが、部活が忙しくて疲れた自分を管理できず、勉強から逃げてしまっていました。その結果、現役の大学受験では<b>あと1.75点</b>で第一志望に届きませんでした。翌年、自宅浪人を経て大阪公立大学に合格しましたが、その1年で痛感したのは、正しい計画と、それをやり切る習慣があれば結果は変えられるということです。</p>
       <p>信稀塾は、授業を聞いて終わりにせず、毎日「できた」を積み重ねて、後悔のない受験にするための塾です。そして保護者の皆さまには、お子さまの頑張りが「見える」安心をお届けします。</p>
     </div>
 
     <div class="story">
     <div class="timeline">
-      <div class="tl"><div class="y">2021</div><div><h4>大阪府立八尾高校に入学</h4><p>経済的な制約が多い環境の中、偏差値63の八尾高校へ進学。陸上部で3年の6月まで部活に打ち込む。</p></div></div>
+      <div class="tl"><div class="y">2021</div><div><h4>大阪府立八尾高校に入学</h4><p>経済的な制約が多い環境の中、偏差値63の八尾高校へ進学。陸上部で3年の5月末の引退まで部活に打ち込む。</p></div></div>
       <div class="tl"><div class="y">2024</div><div><h4>あと1.75点で、第一志望に届かず</h4><p>現役の大学受験で不合格。「正しいやり方で、もっと早く習慣にできていれば」という悔しさが、信稀塾の原点です。</p></div></div>
       <div class="tl"><div class="y">2025</div><div><h4>自宅浪人を経て、大阪公立大学に合格</h4><p>予備校に通わず、支えてくれる人たちに助けられながら、計画と習慣の力で1年間をやり切る。</p></div></div>
       <div class="tl"><div class="y">2025〜</div><div><h4>塾講師として中高校生を幅広く指導</h4><p>担当した生徒の80%以上が、定期テストで20点以上アップ。</p></div></div>
@@ -1120,8 +1169,21 @@
     </div>
     <figure>
       <img src="student-days.jpg" alt="八尾高校陸上部で走る高校時代の代表" width="706" height="1044" loading="lazy">
-      <figcaption>八尾高校 陸上部時代。3年の6月まで部活に打ち込みました。</figcaption>
+      <figcaption>八尾高校 陸上部時代。3年の5月末の引退まで部活に打ち込みました。</figcaption>
     </figure>
+    </div>
+    <div class="why-box">
+      <h3>信稀塾を立ち上げた理由</h3>
+      <p>受験を通して痛感したのは、合格に必要なのは学力だけではない、ということでした。わからない単元は、今はYouTubeの解説動画でも十分に学べます。実際、浪人中は予備校の授業を受けずに学力を補いました。</p>
+      <div class="three-w">
+        <div><b>習慣</b><small>毎日机に向かい、続ける力</small></div>
+        <div><b>メンタル</b><small>途中であきらめない気持ち</small></div>
+        <div><b>計画</b><small>何を、いつまでに、どれだけ</small></div>
+      </div>
+      <p>でも、この3つは一人ではなかなか作れません。現役のときは、立てた目標をカバンの底にしまったまま。年末年始は勉強する場所もなく、マクドナルドを転々としていました。それでも続けられたのは、一緒に勉強する友達や、支えてくれる人たちがいたからです。</p>
+      <figure style="margin:14px 0"><img src="ronin-planner.jpg" alt="浪人時代の手帳。週ごとのやることを書いた付箋と月の計画表" width="1400" height="997" loading="lazy" style="border-radius:12px;width:100%;height:auto"><figcaption style="font-size:.85rem;color:var(--muted);margin-top:6px">浪人のころの手帳。月の計画と、週ごとのやることを書いた付箋。</figcaption></figure>
+      <p>浪人してからは、1年の計画を月、週へと落とし込み、毎朝9時に図書館へ行く流れを作りました。<span class="em">正しい計画と、それをやり切る習慣があれば、結果は変えられる</span>。そう実感しています。</p>
+      <p>自分が周りに助けられてできたことを、今度は自分が用意したい。そう思って、受験の土台になる習慣とメンタルを育てる塾として、信稀塾を立ち上げました。</p>
     </div>
     <p class="statement">生徒とともに「よっしゃー！」という声を、塾に響かせたい。</p>
     <p class="small">※信稀塾は2026年開校のため、合格実績は2027年春以降に掲載予定です。</p>
@@ -1230,18 +1292,19 @@
 <!-- ===== 最終CTA（全タブ共通） ===== -->
 <section class="bg-navy final">
   <div class="wrap">
-    <h2 class="sec" style="display:inline-block;text-align:left;margin-bottom:6px">まずは公式LINEで、無料相談から。</h2>
+    <h2 class="sec" style="display:inline-block;text-align:left;margin-bottom:6px">冬期講習・無料相談のお申し込み</h2>
     <div id="final-cta">
       <div class="box">
-        <p>公式LINEでできること</p>
+        <p>お申し込みのあとにできること</p>
         <ul>
           <li>大学受験の進め方・勉強方法・学習計画を無料で相談できる</li>
+          <li>冬期講習（12/29〜1/3）に申し込める</li>
           <li>2週間の無料体験の内容や、日程調整について確認できる</li>
           <li>信稀塾のサービスや料金について質問できる</li>
         </ul>
       </div>
-      <p class="lead">ご相談・体験のお申し込みは、公式LINEがいちばん早くお返事できます。トークで「相談希望」または「体験希望」と送ってください。</p>
-      <p style="margin-top:24px"><a class="btn btn-line" href="https://lin.ee/URgXpEQ" target="_blank" rel="noopener">公式LINEで無料相談する</a></p>
+      <p class="lead">申し込みはスマホで1分。いちばん早くお返事できます。</p>
+      <p style="margin-top:24px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-main" href="apply.html?type=winter">冬期講習を申し込む</a><a class="btn btn-sub" href="apply.html?type=consult">無料相談を申し込む</a></p>
       <p class="contact">お電話・メールでのお問い合わせ<br>電話：<a href="tel:08067157354">080-6715-7354</a>　メール：<a href="mailto:wantianxiyue@gmail.com">wantianxiyue@gmail.com</a></p>
     </div>
   </div>
@@ -1266,7 +1329,7 @@
 </footer>
 
 <div class="stickybar hide" id="stickybar">
-  <a href="https://lin.ee/URgXpEQ" target="_blank" rel="noopener">公式LINEで無料相談する</a>
+  <a href="apply.html?type=winter">冬期講習・無料相談を申し込む</a>
 </div>
 <script>
 (function(){

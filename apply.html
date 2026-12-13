@@ -55,6 +55,7 @@
   .tel{margin-top:14px;text-align:center;font-size:.82rem;color:var(--muted)}
   .tel a{color:var(--muted)}
   .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,40px);opacity:0;background:var(--navy);color:#fff;border-radius:999px;padding:8px 18px;font-size:.88rem;transition:.25s}
+  .nb2{display:inline-block}
   .toast.on{transform:translate(-50%,0);opacity:1}
 </style>
 </head>
@@ -65,21 +66,21 @@
   <div class="card">
     <span class="tag" id="tag">冬期講習（12/29〜1/3）</span>
     <h1 id="ttl">冬期講習のお申し込み</h1>
-    <p class="sub" id="sub">信稀塾の受付窓口が開きます。届いた案内にそって進めると、1分ほどで申し込みが終わります。</p>
+    <p class="sub" id="sub"><span class="nb2">信稀塾の</span><span class="nb2">公式LINEが開きます。</span><br><span class="nb2">下の手順で、</span><span class="nb2">1分ほどで</span><span class="nb2">申し込めます。</span></p>
 
     <div class="moving" id="moving">
-      <p><span class="spin"></span><span id="movingText">受付窓口に移動しています…</span></p>
+      <p><span class="spin"></span><span id="movingText">公式LINEに移動しています…</span></p>
       <div class="bar"><i id="barFill"></i></div>
     </div>
 
     <ol class="steps" id="steps"></ol>
 
-    <a class="go-btn" id="go" href="https://lin.ee/URgXpEQ" rel="noopener">受付に進む<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
+    <a class="go-btn" id="go" href="https://lin.ee/URgXpEQ" rel="noopener">LINEで申し込む<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
     <button class="copy" id="copyBtn" type="button">送る言葉をコピーする</button>
 
     <ul class="safe">
       <li>受付は信稀塾のLINEで行っています。追加しても、入塾を決める必要はありません。</li>
-      <li>案内が不要になったら、いつでもブロック・削除できます。</li>
+      <li>連絡が不要になったら、いつでもブロック・削除できます。</li>
     </ul>
 
     <p class="other" id="other"></p>
@@ -98,11 +99,11 @@
     winter:{
       tag:'冬期講習（12/29〜1/3）',
       ttl:'冬期講習のお申し込み',
-      word:'冬期講習希望',
+      word:'冬期講習',
       steps:[
-        ['次の画面で「追加」を押す','信稀塾の受付窓口です。'],
-        ['冬期講習の案内がすぐに届く','届かないときは、<span class="send">冬期講習希望</span> と送ってください。'],
-        ['面談の日時を選ぶ','予約ページの30分枠から、都合のいい時間を選んで完了です。']
+        ['次の画面で「追加」を押す','信稀塾の公式LINEです。'],
+        ['<span class="send">冬期講習</span> と送る','<span class="nb2">下の「「冬期講習」を</span><span class="nb2">コピーする」を押すと、</span><span class="nb2">そのまま</span><span class="nb2">貼りつけられます。</span>'],
+        ['信稀塾から返信が届く','<span class="nb2">面談（オンライン・30分）の</span><span class="nb2">日時を、</span><span class="nb2">メッセージで</span><span class="nb2">やりとりして決めます。</span>']
       ],
       other:'<a href="apply.html?type=consult">まずは無料相談だけしたい方はこちら</a>',
       back:'winter.html'
@@ -112,7 +113,7 @@
       ttl:'無料相談のお申し込み',
       word:'相談希望',
       steps:[
-        ['次の画面で「追加」を押す','信稀塾の受付窓口です。'],
+        ['次の画面で「追加」を押す','信稀塾の公式LINEです。'],
         ['<span class="send">相談希望</span> と送る','下の「送る言葉をコピーする」を押すと、そのまま貼りつけられます。'],
         ['相談の日時を決める','勉強の進め方や計画のこと、なんでも聞いてください。']
       ],

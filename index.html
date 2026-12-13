@@ -111,7 +111,7 @@
   .news-photos figure{margin:0}
   .news-photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:#fff}
   .news-photos figcaption{font-size:.92rem;font-weight:700;color:var(--navy);margin-top:8px}
-  .news-map{max-width:760px;margin:0 auto 36px}
+  .news-map{max-width:520px;margin:0 auto 36px}
   .news-map img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px;background:#fff}
   .news-cta{text-align:center}
   .news-cta .note{color:var(--muted);font-size:.92rem;margin-top:12px}
@@ -304,6 +304,12 @@
   .open-banner .ob-text b{display:block;font-size:1.05rem;color:var(--navy);line-height:1.5}
   .open-banner .ob-text small{display:block;font-size:.9rem;color:var(--muted);line-height:1.5}
   .open-banner:hover{background:#fff3d6}
+  .nb{display:inline-block}
+  body{word-break:auto-phrase}
+  .more-link{display:inline-block;margin-top:4px;font-size:.88rem;font-weight:700;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+  .winter-banner .more-link{color:var(--yellow)}
+  .open-banner .more-link{color:var(--accent)}
+  .topbar .tb-more{text-decoration:underline;text-underline-offset:3px}
   .btn-main{background:var(--accent);color:#fff;border-color:var(--accent);box-shadow:0 4px 0 #b23d2b}
   .btn-main:hover{background:#c9452f;border-color:#c9452f;color:#fff}
   .btn-sub{background:#fff;color:var(--navy);border-color:var(--navy)}
@@ -370,7 +376,7 @@
   .reason p{font-size:.86rem;color:var(--muted);line-height:1.6;text-align:left}
   .reason.room{background:var(--cream)}
   .access-map{margin:14px 0 0}
-  .access-map img{display:block;width:100%;max-width:640px;height:auto;border:1px solid var(--line);border-radius:12px}
+  .access-map img{display:block;width:100%;max-width:520px;height:auto;border:1px solid var(--line);border-radius:12px}
 
   /* ---- parents ---- */
   .promise{display:grid;grid-template-columns:90px 1fr;border-radius:18px;background:#fff;margin-bottom:16px;box-shadow:0 2px 10px rgba(36,64,93,.07);overflow:hidden}
@@ -611,7 +617,7 @@
 </script>
 </head><body>
 
-<div class="topbar"><a href="winter.html">冬期講習 受付中！<br class="sp3">自習室6日間＋面談で<b>2,000円</b>　くわしく見る →</a></div>
+<div class="topbar"><a href="winter.html">冬期講習 受付中！<br class="sp3"><span class="nb">年末年始も</span><span class="nb">自習室を開けます</span>　<span class="nb tb-more">くわしく見る →</span></a></div>
 
 <header class="site">
   <div class="wrap bar">
@@ -644,11 +650,11 @@
       <span class="tag"><i>NEW</i>店舗オープン｜大阪府八尾市</span>
       <a class="winter-banner" href="winter.html">
         <span class="wb-badge">冬期講習</span>
-        <span class="wb-text"><b>12/29〜1/3、年末年始も自習室を開けます</b><small>朝7時〜夜10時・面談つきで2,000円・定員10名　くわしく見る →</small></span>
+        <span class="wb-text"><b><span class="nb">12/29〜1/3、</span><span class="nb">年末年始も</span><span class="nb">自習室を開けます</span></b><small><span class="nb">朝7時〜夜10時・</span><span class="nb">定員10名</span></small><span class="more-link">くわしく見る →</span></span>
       </a>
       <a class="open-banner" href="#news" data-tab="news">
         <span class="ob-badge">店舗オープン</span>
-        <span class="ob-text"><b>2026年12月、八尾市明美町に教室ができました</b><small>月・火・水 16:00〜22:00｜八尾高校から自転車で約3分　くわしく見る →</small></span>
+        <span class="ob-text"><b><span class="nb">2026年12月、</span><span class="nb">八尾市明美町に</span><span class="nb">教室ができました</span></b><small><span class="nb">月・火・水 16:00〜22:00｜</span><span class="nb">八尾高校から自転車で約3分</span></small><span class="more-link">くわしく見る →</span></span>
       </a>
       <h1>部活も、勉強も。<br><span class="mark">あきらめない高校生活を。</span></h1>
       <p class="sub">「やらされる勉強」から、<br class="sp">「自分で回せる勉強」へ。<br>仕組みと熱量で、合格させる塾。</p>
@@ -887,7 +893,7 @@
         <li><b>12/29〜1/3</b>自習室（7:00〜22:00・出入り自由）</li>
         <li><b>1/5・1/6</b>振り返り</li>
       </ul>
-      <p>参加費2,000円・定員10名。塾生でなくても参加できます。</p>
+      <p>定員10名。塾生でなくても参加できます。</p>
       <div class="row-btn">
         <a class="btn btn-main" href="apply.html?type=winter">冬期講習を申し込む</a>
         <a class="btn btn-sub" href="winter.html">くわしい案内を見る</a>

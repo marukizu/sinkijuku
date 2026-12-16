@@ -177,7 +177,7 @@
   .info td small{display:block;color:var(--muted);font-size:.88rem;line-height:1.7;margin-top:2px}
   .info tr:last-child th,.info tr:last-child td{border-bottom:none}
   .price{font-family:"Shippori Mincho B1",serif;font-size:1.6rem;font-weight:800;color:var(--accent)}
-  .photos{display:grid;grid-template-columns:1fr 1fr 0.75fr;gap:12px;margin-top:22px}
+  .photos{display:grid;grid-template-columns:minmax(0,240px);gap:12px;margin-top:22px}
   .photos figure img{border-radius:12px;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
   .photos figure.tall img{aspect-ratio:auto;height:100%;max-height:100%;object-fit:cover}
   .photos figcaption{font-size:.82rem;color:var(--muted);margin-top:4px}
@@ -346,8 +346,7 @@
     .step.main:not(:last-child)::after{border-left-color:transparent;border-top-color:var(--accent)}
     .info th{width:6em;padding:14px 12px}
     .info td{padding:14px 12px}
-    .photos{grid-template-columns:1fr 1fr}
-    .photos figure.tall{display:none}
+    .photos{grid-template-columns:minmax(0,200px)}
     .founder{grid-template-columns:1fr}
     .founder img{max-width:220px}
     .final h2{font-size:1.4rem}
@@ -624,8 +623,6 @@
     </table>
 
     <div class="photos">
-      <figure><img src="store-2.jpg" alt="教室として使う店内の様子。座敷とテーブル席" width="1400" height="1050"><figcaption><span class="nb2">店内を自習室として</span><span class="nb2">使います</span></figcaption></figure>
-      <figure><img src="store-3.jpg" alt="教室として使う店内のテーブル席" width="1400" height="1050"><figcaption><span class="nb2">テーブル席</span></figcaption></figure>
       <figure class="tall"><img src="store-1.jpg" alt="教室の入口。とりいち八尾店のガラス戸" width="1050" height="1400"><figcaption><span class="nb2">この入口です</span></figcaption></figure>
     </div>
     <figure class="map"><img src="access-map.jpg" alt="教室周辺の案内図。JR八尾駅、八尾高校、八尾郵便局、安中小学校との位置関係" width="1065" height="843"></figure>

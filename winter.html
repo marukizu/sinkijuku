@@ -300,6 +300,28 @@
   .wx-end p{margin-bottom:10px}
   .wx-free{background:var(--yellow);color:var(--navy);font-weight:700;padding:0 .3em;border-radius:3px}
   .wx-end .wx-fee{font-size:.88rem;color:var(--muted)}
+  /* 料金（冒頭）・開閉式・途中の申込ボタン */
+  .hero-price{margin-top:14px;font-size:.95rem;color:#dfe7f1;line-height:1.7}
+  .hero-price b{color:var(--yellow);font-size:1.12rem}
+  .fold{margin-top:22px}
+  .fold>summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;max-width:440px;margin:0 auto;padding:10px 22px;border:2px solid var(--navy);border-radius:999px;background:#fff;color:var(--navy);font-weight:700;cursor:pointer;text-align:center;line-height:1.5}
+  .fold>summary::-webkit-details-marker{display:none}
+  .fold>summary::after{content:"＋";font-size:1.1rem;line-height:1}
+  .fold[open]>summary::after{content:"−"}
+  .fold>summary:hover{background:var(--pale2)}
+  .fold>summary:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+  .fold .f-open,.fold[open] .f-closed{display:none}
+  .fold[open] .f-open{display:inline}
+  .fold-body{margin-top:24px}
+  .fold-left>summary{margin:0}
+  h3.fold-h{font-size:1.3rem;color:var(--navy);margin-bottom:16px}
+  .wx-bridge{font-size:.92rem;color:var(--muted)}
+  .wx-bridge a{font-weight:700}
+  .wx-close{margin-top:22px;color:var(--ink)}
+  .mid-cta{margin-top:34px;background:#fff;border:2px solid var(--navy);border-radius:16px;padding:22px 20px}
+  .mid-cta p{margin-bottom:8px}
+  .mid-cta .wx-fee{font-size:.88rem;color:var(--muted)}
+  .mid-cta .ctas{margin-top:14px}
   @media (max-width:760px){.wx-choices{grid-template-columns:1fr}.wx-card{padding:16px 14px 14px}.wx-tl li{grid-template-columns:1fr;gap:0;padding:4px 0 8px 14px}.wx-tl li::before{top:11px}}
   @media (max-width:760px){
     body{font-size:16px}
@@ -362,6 +384,7 @@
         <div><small><span class="nb2">開いている</span><span class="nb2">時間</span></small><strong>7:00〜22:00</strong></div>
         <div><small><span class="nb2">定員</span></small><strong><span class="nb2">10名</span></strong></div>
       </div>
+      <p class="hero-price"><span class="nb2"><b>参加費 2,000円</b></span><span class="nb2">（面談・自習室・振り返りまで込み）</span><br><span class="nb2">面談だけなら</span><span class="nb2"><b>無料</b>です</span></p>
       <p class="deadline"><b><span class="nb2">申込締切 12/25（金）</span></b><span class="nb2">定員になりしだい、</span><span class="nb2">締め切ります</span></p>
       <div class="ctas">
         <a class="btn btn-main" href="apply.html?type=winter" data-cta="hero-winter">冬期講習を申し込む<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
@@ -428,6 +451,7 @@
   </div>
 </section>
 
+
 <!-- 冬期講習のスケジュール例 -->
 <section class="bg-pale wx" id="winter-examples">
   <div class="wrap">
@@ -436,7 +460,7 @@
     <h2 class="sec wx-title"><span class="nb2">冬期講習の</span><span class="nb2">スケジュール例</span></h2>
 
     <div class="wx-step">
-      <span class="wx-step-n">ステップ1</span>
+      <span class="wx-step-n">日程の例</span>
       <h3 class="wx-q">冬休みの予定は？</h3>
       <div class="wx-choices" data-wx-group="plan">
         <button type="button" class="wx-btn" aria-pressed="true" aria-controls="wx-plan-a" data-wx-show="wx-plan-a"><span><span class="nb2">旅行・帰省が</span><span class="nb2">ある方はこちら</span></span></button>
@@ -495,242 +519,12 @@
         <div class="wx-word"><span class="wx-label">ひとこと</span><span class="nb2">時間がある冬休みこそ、</span><span class="nb2">使い方で</span><span class="nb2">差がつきます。</span><br><span class="nb2">周りが休んでいる間に、</span><span class="nb2">一歩先へ。</span></div>
       </article>
     </div>
-
-    <div class="wx-step">
-      <span class="wx-step-n">ステップ2</span>
-      <h3 class="wx-q"><span class="nb2">この冬に</span><span class="nb2">やりたいことは？</span></h3>
-      <p class="wx-note"><span class="nb2">来られない日の分は、</span><span class="nb2">面談で一緒に</span><span class="nb2">組み直します。</span></p>
-      <div class="wx-grades" data-wx-group="grade">
-        <button type="button" class="wx-grade" aria-pressed="true" aria-controls="wx-g1" data-wx-show="wx-g1">高1</button>
-        <button type="button" class="wx-grade" aria-pressed="false" aria-controls="wx-g2" data-wx-show="wx-g2">高2</button>
-      </div>
-
-      <div class="wx-pane on" id="wx-g1" data-wx-group="grade">
-        <div class="wx-choices" data-wx-group="g1">
-          <button type="button" class="wx-btn" aria-pressed="true" aria-controls="wx-g1-a" data-wx-show="wx-g1-a"><span><span class="nb2">数学の苦手を</span><span class="nb2">なくしたい方はこちら</span></span></button>
-          <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-g1-b" data-wx-show="wx-g1-b"><span><span class="nb2">模試に</span><span class="nb2">備えたい方はこちら</span></span></button>
-          <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-g1-c" data-wx-show="wx-g1-c"><span><span class="nb2">1学期・2学期の復習を</span><span class="nb2">終わらせたい方はこちら</span></span></button>
-        </div>
-
-        <article class="wx-card wx-pane on" id="wx-g1-a" data-wx-group="g1">
-          <span class="wx-label">高1・計画の例</span><div class="wx-who"><span class="nb2">数学の苦手を</span><span class="nb2">なくしたい方</span></div>
-          <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">数Ⅰの二次関数・三角比を、</span><span class="nb2">冬のうちに</span><span class="nb2">「解ける」状態にする</span></div>
-          <span class="wx-label">6日間の割り振り</span>
-          <ol class="wx-tl">
-            <li><span class="wx-d">1〜2日目</span><span class="wx-t"><span class="nb2">二次関数</span><span class="nb2">（グラフ・最大最小）</span></span></li>
-            <li><span class="wx-d">3〜4日目</span><span class="wx-t"><span class="nb2">三角比</span><span class="nb2">（基本の値・</span><span class="nb2">正弦定理・</span><span class="nb2">余弦定理）</span></span></li>
-            <li><span class="wx-d">5日目</span><span class="wx-t"><span class="nb2">データの分析</span></span></li>
-            <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">確認テストで、</span><span class="nb2">できなかった問題だけ</span><span class="nb2">解き直す</span></span></li>
-          </ol>
-          <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">確認テストで</span><span class="nb2">間違えた問題が、</span><span class="nb2">何も見ずに解けるか</span></div>
-        </article>
-
-        <article class="wx-card wx-pane" id="wx-g1-b" data-wx-group="g1">
-          <span class="wx-label">高1・計画の例</span><div class="wx-who"><span class="nb2">模試に</span><span class="nb2">備えたい方</span></div>
-          <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">1/20の</span><span class="nb2">ベネッセ総合学力テストで、</span><span class="nb2">自分の実力を</span><span class="nb2">出し切る</span></div>
-          <span class="wx-label">6日間の割り振り</span>
-          <ol class="wx-tl">
-            <li><span class="wx-d">1日目</span><span class="wx-t"><span class="nb2">前回の模試を</span><span class="nb2">解き直して、</span><span class="nb2">点を落とした単元を</span><span class="nb2">洗い出す</span></span></li>
-            <li><span class="wx-d">2〜5日目</span><span class="wx-t"><span class="nb2">洗い出した単元を、</span><span class="nb2">英・数・国で</span><span class="nb2">1日ずつ復習</span></span></li>
-            <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">時間を計って</span><span class="nb2">過去問に挑戦</span></span></li>
-          </ol>
-          <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">前回落とした単元を、</span><span class="nb2">今回は</span><span class="nb2">取れるようになっているか</span></div>
-        </article>
-
-        <article class="wx-card wx-pane" id="wx-g1-c" data-wx-group="g1">
-          <span class="wx-label">高1・計画の例</span><div class="wx-who"><span class="nb2">1学期・2学期の復習を</span><span class="nb2">終わらせたい方</span></div>
-          <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">2学期の定期テストで</span><span class="nb2">間違えた問題を、</span><span class="nb2">全部解けるようにする</span></div>
-          <span class="wx-label">6日間の割り振り</span>
-          <ol class="wx-tl">
-            <li><span class="wx-d">1日目</span><span class="wx-t"><span class="nb2">テストの</span><span class="nb2">間違えた問題を集めて、</span><span class="nb2">科目ごとに整理する</span></span></li>
-            <li><span class="wx-d">2〜5日目</span><span class="wx-t"><span class="nb2">毎日1〜2科目ずつ</span><span class="nb2">解き直し。</span><br><span class="nb2">あわせて毎朝</span><span class="nb2">ターゲット1900を</span><span class="nb2">1〜400番まで</span><span class="nb2">小テスト</span></span></li>
-            <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">もう一度全部解いて、</span><span class="nb2">残った問題を</span><span class="nb2">リスト化</span></span></li>
-          </ol>
-          <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">残った問題のリストが、</span><span class="nb2">2月の学年末考査までに</span><span class="nb2">ゼロになる計画に</span><span class="nb2">なっているか</span></div>
-        </article>
-      </div>
-
-      <div class="wx-pane" id="wx-g2" data-wx-group="grade">
-        <p class="wx-note"><span class="nb2">※高2の計画例は、</span><span class="nb2">すべて1/23の</span><span class="nb2">共通テスト形式の</span><span class="nb2">校内テストに</span><span class="nb2">合わせています。</span></p>
-        <div class="wx-choices" data-wx-group="g2">
-          <button type="button" class="wx-btn" aria-pressed="true" aria-controls="wx-g2-a" data-wx-show="wx-g2-a"><span><span class="nb2">数学の苦手を</span><span class="nb2">なくしたい方はこちら</span></span></button>
-          <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-g2-b" data-wx-show="wx-g2-b"><span><span class="nb2">模試に</span><span class="nb2">備えたい方はこちら</span></span></button>
-          <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-g2-c" data-wx-show="wx-g2-c"><span><span class="nb2">1年の復習を</span><span class="nb2">終わらせたい方はこちら</span></span></button>
-        </div>
-
-        <article class="wx-card wx-pane on" id="wx-g2-a" data-wx-group="g2">
-          <span class="wx-label">高2・計画の例</span><div class="wx-who"><span class="nb2">数学の苦手を</span><span class="nb2">なくしたい方</span></div>
-          <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">数Bの数列の</span><span class="nb2">苦手をなくし、</span><span class="nb2">1/23の</span><span class="nb2">共通テスト形式のテストで</span><span class="nb2">数列の問題を</span><span class="nb2">解き切る</span></div>
-          <span class="wx-label">6日間の割り振り</span>
-          <ol class="wx-tl">
-            <li><span class="wx-d">1日目</span><span class="wx-t"><span class="nb2">等差数列・</span><span class="nb2">等比数列</span></span></li>
-            <li><span class="wx-d">2日目</span><span class="wx-t"><span class="nb2">Σの計算</span></span></li>
-            <li><span class="wx-d">3〜5日目</span><span class="wx-t"><span class="nb2">漸化式を</span><span class="nb2">型ごとに</span></span></li>
-            <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">共通テスト形式の</span><span class="nb2">数列の問題に</span><span class="nb2">挑戦</span></span></li>
-          </ol>
-          <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">漸化式の型を見て、</span><span class="nb2">解き方が</span><span class="nb2">すぐに浮かぶか</span></div>
-        </article>
-
-        <article class="wx-card wx-pane" id="wx-g2-b" data-wx-group="g2">
-          <span class="wx-label">高2・計画の例</span><div class="wx-who"><span class="nb2">模試に</span><span class="nb2">備えたい方</span></div>
-          <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">1/23の</span><span class="nb2">共通テスト形式の</span><span class="nb2">テストに向けて、</span><span class="nb2">時間配分と</span><span class="nb2">解く順番を決める</span></div>
-          <span class="wx-label">6日間の割り振り</span>
-          <ol class="wx-tl">
-            <li><span class="wx-d">1日目</span><span class="wx-t"><span class="nb2">共通テストの過去問を</span><span class="nb2">時間を計って</span><span class="nb2">1科目解き、</span><span class="nb2">どこで時間が</span><span class="nb2">足りなくなるかを知る</span></span></li>
-            <li><span class="wx-d">2〜5日目</span><span class="wx-t"><span class="nb2">英語・数学・国語を</span><span class="nb2">中心に、</span><span class="nb2">時間を計って</span><span class="nb2">1日1〜2科目</span></span></li>
-            <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">本番と同じ流れで</span><span class="nb2">通して解き、</span><span class="nb2">解く順番を決める</span></span></li>
-          </ol>
-          <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">本番で使う</span><span class="nb2">「解く順番」と</span><span class="nb2">「時間配分」を、</span><span class="nb2">自分の言葉で</span><span class="nb2">説明できるか</span></div>
-        </article>
-
-        <article class="wx-card wx-pane" id="wx-g2-c" data-wx-group="g2">
-          <span class="wx-label">高2・計画の例</span><div class="wx-who"><span class="nb2">1年の復習を</span><span class="nb2">終わらせたい方</span></div>
-          <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">数Ⅰ・Aと</span><span class="nb2">古文の文法を、</span><span class="nb2">1/23までに</span><span class="nb2">総復習する</span></div>
-          <span class="wx-label">6日間の割り振り</span>
-          <ol class="wx-tl">
-            <li><span class="wx-d">1〜3日目</span><span class="wx-t"><span class="nb2">数Ⅰ・A</span><span class="nb2">（二次関数・</span><span class="nb2">三角比・</span><span class="nb2">場合の数と確率）</span></span></li>
-            <li><span class="wx-d">4〜5日目</span><span class="wx-t"><span class="nb2">古文の助動詞と</span><span class="nb2">古文単語</span></span></li>
-            <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">共通テスト形式の</span><span class="nb2">問題で、</span><span class="nb2">1年の範囲を確認</span></span></li>
-          </ol>
-          <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">1年の範囲で、</span><span class="nb2">まだ不安な単元が</span><span class="nb2">残っていないか</span></div>
-        </article>
-      </div>
-    </div>
-    <div class="wx-end">
-      <p><span class="nb2">どの例にも</span><span class="nb2">当てはまらなくても</span><span class="nb2">大丈夫です。</span><br><span class="nb2">面談で、</span><span class="nb2">あなたの予定と目標に</span><span class="nb2">合わせた計画を</span><span class="nb2">一緒に立てます。</span></p>
-      <p><span class="nb2">面談だけの参加も</span><span class="nb2"><span class="wx-free">無料</span>です。</span><br><span class="nb2">冬期講習に</span><span class="nb2">申し込むか</span><span class="nb2">迷っている人も、</span><span class="nb2">まずは気軽に</span><span class="nb2">話を聞きに来てください。</span></p>
-      <p class="wx-fee"><span class="nb2">※参加費2,000円は、</span><span class="nb2">自習室と振り返りに</span><span class="nb2">参加する場合に</span><span class="nb2">かかります。</span></p>
-      <div class="ctas">
-        <a class="btn btn-main" href="apply.html?type=winter" data-cta="examples-winter">冬期講習を申し込む<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
-        <a class="btn btn-sub" href="apply.html?type=consult" data-cta="examples-consult">無料相談を申し込む</a>
-      </div>
-    </div>
-  </div>
-  <script>
-  (function(){
-    var root=document.getElementById('winter-examples');
-    if(!root) return;
-    root.classList.add('wx-on');
-    root.addEventListener('click',function(e){
-      var b=e.target.closest?e.target.closest('[data-wx-show]'):null;
-      if(!b||!root.contains(b)) return;
-      var g=b.parentNode.getAttribute('data-wx-group');
-      [].forEach.call(b.parentNode.querySelectorAll('[data-wx-show]'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
-      [].forEach.call(root.querySelectorAll('.wx-pane[data-wx-group="'+g+'"]'),function(p){p.classList.toggle('on',p.id===b.getAttribute('data-wx-show'));});
-    });
-  })();
-  </script>
-</section>
-
-
-<!-- 塾長の話 -->
-<section id="story">
-  <div class="wrap">
-    <span class="label"><span class="nb2">塾長の受験のころ</span></span>
-    <h2 class="sec"><span class="nb2">塾長も、</span><span class="nb2">年末年始に</span><br class="sp"><span class="nb2">勉強する場所が</span><span class="nb2">ありませんでした</span></h2>
-    <p class="story-intro"><span class="nb2">信稀塾の塾長・丸田も、</span><span class="nb2">八尾高校の受験生でした。</span><br><span class="nb2">正直に書くと、</span><span class="nb2">うまくいった話ではありません。</span></p>
-
-    <div class="tl">
-      <div class="tl-item">
-        <span class="when"><span class="nb2">高2の冬休み</span></span>
-        <h3><span class="nb2">自習室に通っても、</span><span class="nb2">何をやるか決めていなかった</span></h3>
-        <p><span class="nb2">塾の自習室を借りて</span><span class="nb2">勉強していました。</span><br><span class="nb2">でも、</span><span class="nb2">毎日何をやるかを</span><span class="nb2">決めていなかったので、</span><span class="nb2">ほとんど進みませんでした。</span></p>
-      </div>
-      <div class="tl-item">
-        <span class="when"><span class="nb2">高3の6月</span></span>
-        <h3><span class="nb2">立てた計画は、</span><span class="nb2">カバンの底へ</span></h3>
-        <p><span class="nb2">5月末に部活を引退。</span><br><span class="nb2">学校で配られた</span><span class="nb2">目標を立てる</span><span class="nb2">ワークシートは、</span><span class="nb2">書くだけ書いて、</span><span class="nb2">カバンの底にしまったままでした。</span></p>
-      </div>
-      <div class="tl-item bad">
-        <span class="when"><span class="nb2">高3の夏</span></span>
-        <h3><span class="nb2">模試の判定はE</span></h3>
-        <p><span class="nb2">結果が返ってきて、</span><span class="nb2">やっと焦りはじめました。</span><br><span class="nb2">英語と数学は急いで進めましたが、</span><span class="nb2">理科と社会は</span><span class="nb2">「いつまでに終わらせるか」を</span><span class="nb2">決めないままでした。</span></p>
-      </div>
-      <div class="tl-item">
-        <span class="when"><span class="nb2">高3の冬休み</span></span>
-        <h3><span class="nb2">三が日も、</span><span class="nb2">マクドナルドを転々と</span></h3>
-        <p><span class="nb2">家では家族が集まっていて集中できず、</span><span class="nb2">年末年始はずっと</span><span class="nb2">マクドナルドで</span><span class="nb2">勉強していました。</span><br><span class="nb2">長くいられないので、</span><span class="nb2">お店を移りながら。</span><br><span class="nb2">それでも続けられたのは、</span><span class="nb2">一緒に勉強する友達がいたからです。</span></p>
-      </div>
-      <div class="tl-item bad">
-        <span class="when"><span class="nb2">本番</span></span>
-        <h3><span class="nb2">あと1.75点で、</span><span class="nb2">第一志望に届かず</span></h3>
-        <p><span class="nb2">「もっと早く、</span><span class="nb2">正しいやり方で続けられていれば」。</span><br><span class="nb2">この悔しさが、</span><span class="nb2">信稀塾の原点です。</span></p>
-      </div>
-    </div>
-
-    <div class="story-photo">
-      <figure>
-        <img src="student-days.jpg" alt="八尾高校陸上部で走る高校時代の塾長" width="706" height="1044">
-        <figcaption><span class="nb2">八尾高校 陸上部のころ。</span><br><span class="nb2">5月末の引退まで</span><span class="nb2">部活に打ち込みました。</span></figcaption>
-      </figure>
-      <div class="mac">
-        <h4 class="mac-ttl"><span class="nb2">塾長の高3の年末年始</span></h4>
-        <ul class="mac-list"><li><span class="nb2">家は家族が集まっていて</span><span class="nb2">集中できない</span></li><li><span class="nb2">マクドナルドを転々。</span><br><span class="nb2">閉店時間を気にしながら</span></li><li><span class="nb2">その日の気分で教科を決めていた</span></li></ul>
-        <p class="mac-end"><span class="nb2">家でもお店でもなく、</span><span class="nb2">腰をすえて勉強できる場所。</span><br><span class="nb2">あのとき一番ほしかったのは、</span><span class="nb2">これでした。</span></p>
-      </div>
-    </div>
-
-    <div class="turn">
-      <h3><span class="nb2">浪人して、</span><span><span class="nb2">やっと身についたこと</span></span></h3>
-      <p><span class="nb2">浪人の1年で、</span><span class="nb2">1年の計画を月ごとに、</span><span class="nb2">月の計画を週ごとに</span><span class="nb2">落とし込むやり方を</span><span class="nb2">身につけました。</span><br><span class="nb2">毎朝9時に図書館へ行き、</span><span class="nb2">やる順番まで決めておく。</span><br><span class="nb2">「やる気」に頼らず、</span><span class="nb2">決まった流れがあると、</span><span class="nb2">迷わず机に</span><span class="nb2">向かえるようになりました。</span></p>
-      <div class="routine">
-        <!-- 浪人時代の1日の流れ -->
-        <svg viewBox="0 0 640 150" role="img" aria-label="浪人時代の1日の流れ。9時に図書館、着いたらまず英単語、次に数学、昼ごはんのあとに問題集を1問、寝る前に単語帳">
-          <g font-family="Zen Maru Gothic,sans-serif">
-            <line x1="40" y1="62" x2="600" y2="62" stroke="#dfe7f1" stroke-width="6" stroke-linecap="round"/>
-            <g>
-              <circle cx="60" cy="62" r="26" fill="#24405d"/>
-              <text x="60" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">9:00</text>
-              <text x="60" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#24405d">図書館へ</text>
-            </g>
-            <g>
-              <circle cx="190" cy="62" r="26" fill="#5b86b8"/>
-              <text x="190" y="69" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">英</text>
-              <text x="190" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#24405d">まず英単語</text>
-            </g>
-            <g>
-              <circle cx="320" cy="62" r="26" fill="#5b86b8"/>
-              <text x="320" y="69" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">数</text>
-              <text x="320" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#24405d">次に数学</text>
-            </g>
-            <g>
-              <circle cx="450" cy="62" r="26" fill="#f5872e"/>
-              <text x="450" y="68" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">昼食後</text>
-              <text x="450" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#24405d">問題集を1問</text>
-              <text x="450" y="134" text-anchor="middle" font-size="12" fill="#565c63">数学・理科・社会</text>
-            </g>
-            <g>
-              <circle cx="580" cy="62" r="26" fill="#24405d"/>
-              <text x="580" y="68" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">寝る前</text>
-              <text x="580" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#24405d">単語帳</text>
-            </g>
-          </g>
-        </svg>
-        <ol class="r-list">
-          <li><span>9:00</span>図書館へ</li>
-          <li><span>着いたら</span>まず英単語</li>
-          <li><span>次に</span>数学</li>
-          <li><span>昼食後</span><b>問題集を1問<small>（数学・理科・社会）</small></b></li>
-          <li><span>寝る前</span>単語帳</li>
-        </ol>
-      </div>
-      <div class="real">
-        <p class="real-ttl"><span class="nb2">浪人のころ、</span><span class="nb2">実際に使っていたもの</span></p>
-        <figure class="r-main"><img src="ronin-planner.jpg" alt="浪人時代の手帳。左に週ごとのやることを書いた付箋、右に月の計画表" width="1400" height="997"><figcaption><span class="nb2">月の計画（右）と、</span><span class="nb2">週ごとのやること（左の付箋）。</span><br><span class="nb2">付箋には</span><span class="nb2">「共テまであと○日」を</span><span class="nb2">毎週書いていました。</span></figcaption></figure>
-        <div class="r-sub">
-          <figure><img src="ronin-score.jpg" alt="浪人時代の共通テスト演習の点数表" width="1200" height="890"><figcaption><span class="nb2">演習の点数表。</span><br><span class="nb2">教科ごとに</span><span class="nb2">目標点を決めて、</span><span class="nb2">毎回の結果を</span><span class="nb2">書きこんで</span><span class="nb2">いました。</span></figcaption></figure>
-          <figure><img src="ronin-kakomon.jpg" alt="浪人時代の過去問リスト" width="937" height="1200"><figcaption><span class="nb2">過去問リスト。</span><br><span class="nb2">解いた問題を、</span><span class="nb2">できた度合いで</span><span class="nb2">4つに分けて</span><span class="nb2">解き直して</span><span class="nb2">いました。</span></figcaption></figure>
-        </div>
-      </div>
-      <p class="then"><span class="nb2">週末は、</span><span class="nb2">土曜と日曜の午前までに</span><span class="nb2">その週の分を</span><span class="nb2">終わらせて、</span><span class="nb2">日曜の午後は</span><span class="nb2">友達と遊んで</span><span class="nb2">気分を切り替えていました。</span></p>
-    </div>
-
-    <p class="lack"><span class="nb2">あのとき足りなかったのは、</span><span class="nb2">才能でもやる気でもなく、</span><br><span class="w"><span class="nb2">場所</span></span>と<span class="w"><span class="nb2">仲間</span></span>と<span class="w"><span class="nb2">計画</span></span><span class="nb2">でした。</span></p>
+    <p class="wx-bridge"><span class="nb2">やりたいこと別の</span><span class="nb2">「計画の例」は、</span><a href="#winter-plans"><span class="nb2">このページの下の方</span></a><span class="nb2">で見られます。</span></p>
   </div>
 </section>
 
 <!-- 用意するもの -->
-<section class="bg-pale" id="three">
+<section id="three">
   <div class="wrap">
     <span class="label"><span class="nb2">冬期講習で用意するもの</span></span>
     <h2 class="sec"><span class="nb2">場所・仲間・計画を、</span><br class="sp"><span class="nb2">信稀塾が用意します</span></h2>
@@ -754,75 +548,55 @@
         <p><span class="nb2">はじめに30分の面談で、</span><span class="nb2">「何を、</span><span class="nb2">いつまでに、</span><span class="nb2">どれだけ」やるかまで決めます。</span><br><span class="nb2">最後の振り返りで、</span><span class="nb2">どこまで進んだかを</span><span class="nb2">一緒に確かめます。</span></p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ほかの塾の冬期講習との違い -->
-<section id="compare">
-  <div class="wrap">
-    <span class="label"><span class="nb2">ほかの塾の冬期講習との違い</span></span>
-    <h2 class="sec"><span class="nb2">授業を「受ける」</span><span class="nb2">冬ではなく、</span><br class="sp"><span class="nb2">自分で「進める」冬に</span></h2>
-    <p class="lead"><span class="nb2">よくある塾の冬期講習と、</span><span class="nb2">信稀塾の冬期講習のちがいです。</span></p>
-    <div class="vs">
-      <div class="vs-head"><span></span><span class="h-old"><span class="nb2">よくある</span><span class="nb2">冬期講習</span></span><span class="h-new"><span class="nb2">信稀塾の</span><span class="nb2">冬期講習</span></span></div>
-      <div class="vs-row"><span class="k"><span class="nb2">中身</span></span><span class="o"><span class="nb2">授業がぎっしり。</span><br><span class="nb2">受けて満足して</span><span class="nb2">終わりがち</span></span><span class="n"><span class="nb2">面談で決めた</span><span class="nb2">計画を、</span><span class="nb2">自分の</span><span class="nb2">手で進める</span></span></div>
-      <div class="vs-row"><span class="k"><span class="nb2">年末年始</span></span><span class="o"><span class="nb2">大みそか・</span><span class="nb2">三が日は</span><span class="nb2">お休み</span></span><span class="n"><span class="nb2">大みそかも</span><span class="nb2">三が日も</span><span class="nb2">開いている</span></span></div>
-      <div class="vs-row"><span class="k"><span class="nb2">時間</span></span><span class="o"><span class="nb2">決まった</span><span class="nb2">時間割に</span><span class="nb2">合わせて通う</span></span><span class="n"><span class="nb2">朝7時〜夜10時。</span><br><span class="nb2">家族の予定に</span><span class="nb2">合わせて、</span><span class="nb2">来られる時間に</span></span></div>
-      <div class="vs-row"><span class="k"><span class="nb2">帰省</span></span><span class="o"><span class="nb2">行けない日は、</span><span class="nb2">そのまま</span><span class="nb2">抜けてしまう</span></span><span class="n"><span class="nb2">帰省中も、</span><span class="nb2">LINEで</span><span class="nb2">進み具合を確認</span></span></div>
-      <div class="vs-row"><span class="k"><span class="nb2">費用</span></span><span class="o"><span class="nb2">講座を取るほど</span><span class="nb2">高額に</span></span><span class="n"><span class="nb2">参加しやすい</span><span class="nb2">金額に</span><span class="nb2">（下でご案内）</span></span></div>
-    </div>
-    <p class="vs-end"><span class="nb2">年末年始に必要なのは、</span><span class="nb2">授業を増やすことではなく、</span><br class="pc"><span class="nb2">決めたことを毎日やり切れる環境です。</span></p>
-  </div>
-</section>
-
-<!-- 日程 -->
-<section id="schedule">
-  <div class="wrap">
-    <span class="label"><span class="nb2">日程</span></span>
-    <h2 class="sec"><span class="nb2">冬期講習の流れ</span></h2>
-    <div class="flow">
-      <div class="step">
-        <div class="day">12/24〜28</div>
-        <h3><span class="nb2">計画づくりの面談</span></h3>
-        <span class="tagline"><span class="nb2">オンライン・30分</span></span>
-        <p><span class="nb2">冬休みに</span><span class="nb2">何をどこまでやるかを、</span><span class="nb2">塾長と一緒に決めます。</span><br><span class="nb2">日時は、</span><span class="nb2">LINEのメッセージで</span><span class="nb2">相談して決めます。</span></p>
+    <details class="fold">
+      <summary><span class="f-closed">冬期講習の流れ（日程）を見る</span><span class="f-open">日程を閉じる</span></summary>
+      <div class="fold-body">
+      <h3 class="fold-h"><span class="nb2">冬期講習の流れ</span></h3>
+      <div class="flow">
+        <div class="step">
+          <div class="day">12/24〜28</div>
+          <h3><span class="nb2">計画づくりの面談</span></h3>
+          <span class="tagline"><span class="nb2">オンライン・30分</span></span>
+          <p><span class="nb2">冬休みに</span><span class="nb2">何をどこまでやるかを、</span><span class="nb2">塾長と一緒に決めます。</span><br><span class="nb2">日時は、</span><span class="nb2">LINEのメッセージで</span><span class="nb2">相談して決めます。</span></p>
+        </div>
+        <div class="step main">
+          <div class="day">12/29〜1/3</div>
+          <h3><span class="nb2">自習室（6日間）</span></h3>
+          <span class="tagline"><span class="nb2">教室・7:00〜22:00</span></span>
+          <p><span class="nb2">面談で決めた</span><span class="nb2">計画を、</span><span class="nb2">毎日こなしていきます。</span><br><span class="nb2">出入り自由です。</span></p>
+        </div>
+        <div class="step">
+          <div class="day"><span class="nb2">1/5・1/6</span></div>
+          <h3><span class="nb2">振り返り</span></h3>
+          <span class="tagline"><span class="nb2">教室</span></span>
+          <p><span class="nb2">計画がどこまで進んだかを確かめて、</span><span class="nb2">1月からの勉強につなげます。</span><br><span class="nb2">ここまでやり切りましょう。</span></p>
+        </div>
       </div>
-      <div class="step main">
-        <div class="day">12/29〜1/3</div>
-        <h3><span class="nb2">自習室（6日間）</span></h3>
-        <span class="tagline"><span class="nb2">教室・7:00〜22:00</span></span>
-        <p><span class="nb2">面談で決めた</span><span class="nb2">計画を、</span><span class="nb2">毎日こなしていきます。</span><br><span class="nb2">出入り自由です。</span></p>
-      </div>
-      <div class="step">
-        <div class="day"><span class="nb2">1/5・1/6</span></div>
-        <h3><span class="nb2">振り返り</span></h3>
-        <span class="tagline"><span class="nb2">教室</span></span>
-        <p><span class="nb2">計画がどこまで進んだかを確かめて、</span><span class="nb2">1月からの勉強につなげます。</span><br><span class="nb2">ここまでやり切りましょう。</span></p>
-      </div>
-    </div>
 
-    <div class="cal">
-      <!-- 12/24〜1/6 のカレンダー -->
-      <svg viewBox="0 0 860 150" role="img" aria-label="12月24日から1月6日までの日程表。24日から28日が面談、29日から1月3日が自習室、1月5日と6日が振り返り">
-        <g font-family="Zen Maru Gothic,sans-serif" text-anchor="middle">
-          <g font-size="13" fill="#565c63">
-            <text x="30" y="22">12/24</text><text x="90" y="22">25</text><text x="150" y="22">26</text><text x="210" y="22">27</text><text x="270" y="22">28</text>
-            <text x="330" y="22">29</text><text x="390" y="22">30</text><text x="450" y="22">31</text><text x="510" y="22">1/1</text><text x="570" y="22">2</text><text x="630" y="22">3</text>
-            <text x="690" y="22">4</text><text x="750" y="22">5</text><text x="810" y="22">6</text>
+      <div class="cal">
+        <!-- 12/24〜1/6 のカレンダー -->
+        <svg viewBox="0 0 860 150" role="img" aria-label="12月24日から1月6日までの日程表。24日から28日が面談、29日から1月3日が自習室、1月5日と6日が振り返り">
+          <g font-family="Zen Maru Gothic,sans-serif" text-anchor="middle">
+            <g font-size="13" fill="#565c63">
+              <text x="30" y="22">12/24</text><text x="90" y="22">25</text><text x="150" y="22">26</text><text x="210" y="22">27</text><text x="270" y="22">28</text>
+              <text x="330" y="22">29</text><text x="390" y="22">30</text><text x="450" y="22">31</text><text x="510" y="22">1/1</text><text x="570" y="22">2</text><text x="630" y="22">3</text>
+              <text x="690" y="22">4</text><text x="750" y="22">5</text><text x="810" y="22">6</text>
+            </g>
+            <rect x="4" y="34" width="292" height="44" rx="10" fill="#dfe7f1"/>
+            <text x="150" y="62" font-size="15" font-weight="700" fill="#24405d">面談（オンライン・どこか1回）</text>
+            <rect x="304" y="34" width="352" height="44" rx="10" fill="#e0533d"/>
+            <text x="480" y="62" font-size="15" font-weight="700" fill="#fff">自習室 7:00〜22:00（出入り自由）</text>
+            <rect x="664" y="34" width="52" height="44" rx="10" fill="#f3f4f6"/>
+            <text x="690" y="62" font-size="13" fill="#9aa1aa">休み</text>
+            <rect x="724" y="34" width="112" height="44" rx="10" fill="#24405d"/>
+            <text x="780" y="62" font-size="15" font-weight="700" fill="#fff">振り返り</text>
+            <text x="480" y="108" font-size="13" fill="#565c63">大みそか・元日も開けています</text>
+            <text x="480" y="130" font-size="13" fill="#565c63">帰省で来られない日は、LINEで進捗を報告すればOK</text>
           </g>
-          <rect x="4" y="34" width="292" height="44" rx="10" fill="#dfe7f1"/>
-          <text x="150" y="62" font-size="15" font-weight="700" fill="#24405d">面談（オンライン・どこか1回）</text>
-          <rect x="304" y="34" width="352" height="44" rx="10" fill="#e0533d"/>
-          <text x="480" y="62" font-size="15" font-weight="700" fill="#fff">自習室 7:00〜22:00（出入り自由）</text>
-          <rect x="664" y="34" width="52" height="44" rx="10" fill="#f3f4f6"/>
-          <text x="690" y="62" font-size="13" fill="#9aa1aa">休み</text>
-          <rect x="724" y="34" width="112" height="44" rx="10" fill="#24405d"/>
-          <text x="780" y="62" font-size="15" font-weight="700" fill="#fff">振り返り</text>
-          <text x="480" y="108" font-size="13" fill="#565c63">大みそか・元日も開けています</text>
-          <text x="480" y="130" font-size="13" fill="#565c63">帰省で来られない日は、LINEで進捗を報告すればOK</text>
-        </g>
-      </svg>
-    </div>
+        </svg>
+      </div>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -860,6 +634,256 @@
       <h3><span class="nb2">帰省する人へ</span></h3>
       <p><span class="nb2">来られない日は、</span><span class="nb2">LINEで進捗を報告して</span><span class="nb2">もらえればOKです。</span><br><span class="nb2">1/5・1/6の振り返りには</span><span class="nb2">来てください。</span></p>
     </div>
+    <div class="mid-cta">
+      <p><span class="nb2">面談だけの参加も</span><span class="nb2"><span class="wx-free">無料</span>です。</span><br><span class="nb2">冬期講習に</span><span class="nb2">申し込むか</span><span class="nb2">迷っている人も、</span><span class="nb2">まずは気軽に</span><span class="nb2">話を聞きに来てください。</span></p>
+      <p class="wx-fee"><span class="nb2">※参加費2,000円は、</span><span class="nb2">自習室と振り返りに</span><span class="nb2">参加する場合に</span><span class="nb2">かかります。</span></p>
+      <div class="ctas">
+        <a class="btn btn-main" href="apply.html?type=winter" data-cta="mid-winter">冬期講習を申し込む<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
+        <a class="btn btn-sub" href="apply.html?type=consult" data-cta="mid-consult">無料相談を申し込む</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 塾長の話 -->
+<section class="bg-cream" id="story">
+  <div class="wrap">
+    <span class="label"><span class="nb2">塾長の受験のころ</span></span>
+    <h2 class="sec"><span class="nb2">塾長も、</span><span class="nb2">年末年始に</span><br class="sp"><span class="nb2">勉強する場所が</span><span class="nb2">ありませんでした</span></h2>
+    <p class="story-intro"><span class="nb2">信稀塾の塾長・丸田も、</span><span class="nb2">八尾高校の受験生でした。</span><br><span class="nb2">正直に書くと、</span><span class="nb2">うまくいった話ではありません。</span></p>
+
+    <details class="fold">
+      <summary><span class="f-closed">塾長の受験のころを読む</span><span class="f-open">閉じる</span></summary>
+      <div class="fold-body">
+      <div class="tl">
+        <div class="tl-item">
+          <span class="when"><span class="nb2">高2の冬休み</span></span>
+          <h3><span class="nb2">自習室に通っても、</span><span class="nb2">何をやるか決めていなかった</span></h3>
+          <p><span class="nb2">塾の自習室を借りて</span><span class="nb2">勉強していました。</span><br><span class="nb2">でも、</span><span class="nb2">毎日何をやるかを</span><span class="nb2">決めていなかったので、</span><span class="nb2">ほとんど進みませんでした。</span></p>
+        </div>
+        <div class="tl-item">
+          <span class="when"><span class="nb2">高3の6月</span></span>
+          <h3><span class="nb2">立てた計画は、</span><span class="nb2">カバンの底へ</span></h3>
+          <p><span class="nb2">5月末に部活を引退。</span><br><span class="nb2">学校で配られた</span><span class="nb2">目標を立てる</span><span class="nb2">ワークシートは、</span><span class="nb2">書くだけ書いて、</span><span class="nb2">カバンの底にしまったままでした。</span></p>
+        </div>
+        <div class="tl-item bad">
+          <span class="when"><span class="nb2">高3の夏</span></span>
+          <h3><span class="nb2">模試の判定はE</span></h3>
+          <p><span class="nb2">結果が返ってきて、</span><span class="nb2">やっと焦りはじめました。</span><br><span class="nb2">英語と数学は急いで進めましたが、</span><span class="nb2">理科と社会は</span><span class="nb2">「いつまでに終わらせるか」を</span><span class="nb2">決めないままでした。</span></p>
+        </div>
+        <div class="tl-item">
+          <span class="when"><span class="nb2">高3の冬休み</span></span>
+          <h3><span class="nb2">三が日も、</span><span class="nb2">マクドナルドを転々と</span></h3>
+          <p><span class="nb2">家では家族が集まっていて集中できず、</span><span class="nb2">年末年始はずっと</span><span class="nb2">マクドナルドで</span><span class="nb2">勉強していました。</span><br><span class="nb2">長くいられないので、</span><span class="nb2">お店を移りながら。</span><br><span class="nb2">それでも続けられたのは、</span><span class="nb2">一緒に勉強する友達がいたからです。</span></p>
+        </div>
+        <div class="tl-item bad">
+          <span class="when"><span class="nb2">本番</span></span>
+          <h3><span class="nb2">あと1.75点で、</span><span class="nb2">第一志望に届かず</span></h3>
+          <p><span class="nb2">「もっと早く、</span><span class="nb2">正しいやり方で続けられていれば」。</span><br><span class="nb2">この悔しさが、</span><span class="nb2">信稀塾の原点です。</span></p>
+        </div>
+      </div>
+
+      <div class="story-photo">
+        <figure>
+          <img src="student-days.jpg" alt="八尾高校陸上部で走る高校時代の塾長" width="706" height="1044">
+          <figcaption><span class="nb2">八尾高校 陸上部のころ。</span><br><span class="nb2">5月末の引退まで</span><span class="nb2">部活に打ち込みました。</span></figcaption>
+        </figure>
+        <div class="mac">
+          <h4 class="mac-ttl"><span class="nb2">塾長の高3の年末年始</span></h4>
+          <ul class="mac-list"><li><span class="nb2">家は家族が集まっていて</span><span class="nb2">集中できない</span></li><li><span class="nb2">マクドナルドを転々。</span><br><span class="nb2">閉店時間を気にしながら</span></li><li><span class="nb2">その日の気分で教科を決めていた</span></li></ul>
+          <p class="mac-end"><span class="nb2">家でもお店でもなく、</span><span class="nb2">腰をすえて勉強できる場所。</span><br><span class="nb2">あのとき一番ほしかったのは、</span><span class="nb2">これでした。</span></p>
+        </div>
+      </div>
+
+      <div class="turn">
+        <h3><span class="nb2">浪人して、</span><span><span class="nb2">やっと身についたこと</span></span></h3>
+        <p><span class="nb2">浪人の1年で、</span><span class="nb2">1年の計画を月ごとに、</span><span class="nb2">月の計画を週ごとに</span><span class="nb2">落とし込むやり方を</span><span class="nb2">身につけました。</span><br><span class="nb2">毎朝9時に図書館へ行き、</span><span class="nb2">やる順番まで決めておく。</span><br><span class="nb2">「やる気」に頼らず、</span><span class="nb2">決まった流れがあると、</span><span class="nb2">迷わず机に</span><span class="nb2">向かえるようになりました。</span></p>
+        <div class="routine">
+          <!-- 浪人時代の1日の流れ -->
+          <svg viewBox="0 0 640 150" role="img" aria-label="浪人時代の1日の流れ。9時に図書館、着いたらまず英単語、次に数学、昼ごはんのあとに問題集を1問、寝る前に単語帳">
+            <g font-family="Zen Maru Gothic,sans-serif">
+              <line x1="40" y1="62" x2="600" y2="62" stroke="#dfe7f1" stroke-width="6" stroke-linecap="round"/>
+              <g>
+                <circle cx="60" cy="62" r="26" fill="#24405d"/>
+                <text x="60" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">9:00</text>
+                <text x="60" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#24405d">図書館へ</text>
+              </g>
+              <g>
+                <circle cx="190" cy="62" r="26" fill="#5b86b8"/>
+                <text x="190" y="69" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">英</text>
+                <text x="190" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#24405d">まず英単語</text>
+              </g>
+              <g>
+                <circle cx="320" cy="62" r="26" fill="#5b86b8"/>
+                <text x="320" y="69" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">数</text>
+                <text x="320" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#24405d">次に数学</text>
+              </g>
+              <g>
+                <circle cx="450" cy="62" r="26" fill="#f5872e"/>
+                <text x="450" y="68" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">昼食後</text>
+                <text x="450" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#24405d">問題集を1問</text>
+                <text x="450" y="134" text-anchor="middle" font-size="12" fill="#565c63">数学・理科・社会</text>
+              </g>
+              <g>
+                <circle cx="580" cy="62" r="26" fill="#24405d"/>
+                <text x="580" y="68" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">寝る前</text>
+                <text x="580" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#24405d">単語帳</text>
+              </g>
+            </g>
+          </svg>
+          <ol class="r-list">
+            <li><span>9:00</span>図書館へ</li>
+            <li><span>着いたら</span>まず英単語</li>
+            <li><span>次に</span>数学</li>
+            <li><span>昼食後</span><b>問題集を1問<small>（数学・理科・社会）</small></b></li>
+            <li><span>寝る前</span>単語帳</li>
+          </ol>
+        </div>
+        <div class="real">
+          <p class="real-ttl"><span class="nb2">浪人のころ、</span><span class="nb2">実際に使っていたもの</span></p>
+          <figure class="r-main"><img src="ronin-planner.jpg" alt="浪人時代の手帳。左に週ごとのやることを書いた付箋、右に月の計画表" width="1400" height="997"><figcaption><span class="nb2">月の計画（右）と、</span><span class="nb2">週ごとのやること（左の付箋）。</span><br><span class="nb2">付箋には</span><span class="nb2">「共テまであと○日」を</span><span class="nb2">毎週書いていました。</span></figcaption></figure>
+          <div class="r-sub">
+            <figure><img src="ronin-score.jpg" alt="浪人時代の共通テスト演習の点数表" width="1200" height="890"><figcaption><span class="nb2">演習の点数表。</span><br><span class="nb2">教科ごとに</span><span class="nb2">目標点を決めて、</span><span class="nb2">毎回の結果を</span><span class="nb2">書きこんで</span><span class="nb2">いました。</span></figcaption></figure>
+            <figure><img src="ronin-kakomon.jpg" alt="浪人時代の過去問リスト" width="937" height="1200"><figcaption><span class="nb2">過去問リスト。</span><br><span class="nb2">解いた問題を、</span><span class="nb2">できた度合いで</span><span class="nb2">4つに分けて</span><span class="nb2">解き直して</span><span class="nb2">いました。</span></figcaption></figure>
+          </div>
+        </div>
+        <p class="then"><span class="nb2">週末は、</span><span class="nb2">土曜と日曜の午前までに</span><span class="nb2">その週の分を</span><span class="nb2">終わらせて、</span><span class="nb2">日曜の午後は</span><span class="nb2">友達と遊んで</span><span class="nb2">気分を切り替えていました。</span></p>
+      </div>
+      </div>
+    </details>
+
+    <p class="lack"><span class="nb2">あのとき足りなかったのは、</span><span class="nb2">才能でもやる気でもなく、</span><br><span class="w"><span class="nb2">場所</span></span>と<span class="w"><span class="nb2">仲間</span></span>と<span class="w"><span class="nb2">計画</span></span><span class="nb2">でした。</span></p>
+  </div>
+</section>
+
+<!-- ほかの塾の冬期講習との違い -->
+<section id="compare">
+  <div class="wrap">
+    <span class="label"><span class="nb2">ほかの塾の冬期講習との違い</span></span>
+    <h2 class="sec"><span class="nb2">授業を「受ける」</span><span class="nb2">冬ではなく、</span><br class="sp"><span class="nb2">自分で「進める」冬に</span></h2>
+    <p class="lead"><span class="nb2">よくある塾の冬期講習と、</span><span class="nb2">信稀塾の冬期講習のちがいです。</span></p>
+    <div class="vs">
+      <div class="vs-head"><span></span><span class="h-old"><span class="nb2">よくある</span><span class="nb2">冬期講習</span></span><span class="h-new"><span class="nb2">信稀塾の</span><span class="nb2">冬期講習</span></span></div>
+      <div class="vs-row"><span class="k"><span class="nb2">中身</span></span><span class="o"><span class="nb2">授業がぎっしり。</span><br><span class="nb2">受けて満足して</span><span class="nb2">終わりがち</span></span><span class="n"><span class="nb2">面談で決めた</span><span class="nb2">計画を、</span><span class="nb2">自分の</span><span class="nb2">手で進める</span></span></div>
+      <div class="vs-row"><span class="k"><span class="nb2">年末年始</span></span><span class="o"><span class="nb2">大みそか・</span><span class="nb2">三が日は</span><span class="nb2">お休み</span></span><span class="n"><span class="nb2">大みそかも</span><span class="nb2">三が日も</span><span class="nb2">開いている</span></span></div>
+      <div class="vs-row"><span class="k"><span class="nb2">時間</span></span><span class="o"><span class="nb2">決まった</span><span class="nb2">時間割に</span><span class="nb2">合わせて通う</span></span><span class="n"><span class="nb2">朝7時〜夜10時。</span><br><span class="nb2">家族の予定に</span><span class="nb2">合わせて、</span><span class="nb2">来られる時間に</span></span></div>
+      <div class="vs-row"><span class="k"><span class="nb2">帰省</span></span><span class="o"><span class="nb2">行けない日は、</span><span class="nb2">そのまま</span><span class="nb2">抜けてしまう</span></span><span class="n"><span class="nb2">帰省中も、</span><span class="nb2">LINEで</span><span class="nb2">進み具合を確認</span></span></div>
+      <div class="vs-row"><span class="k"><span class="nb2">費用</span></span><span class="o"><span class="nb2">講座を取るほど</span><span class="nb2">高額に</span></span><span class="n"><span class="nb2">参加しやすい</span><span class="nb2">金額に</span><span class="nb2">（下でご案内）</span></span></div>
+    </div>
+    <p class="vs-end"><span class="nb2">年末年始に必要なのは、</span><span class="nb2">授業を増やすことではなく、</span><br class="pc"><span class="nb2">決めたことを毎日やり切れる環境です。</span></p>
+  </div>
+</section>
+
+<!-- やりたいこと別の計画の例 -->
+<section class="bg-pale wx" id="winter-plans">
+  <div class="wrap">
+    <span class="label"><span class="nb2">計画の例</span></span>
+    <h2 class="sec"><span class="nb2">この冬に</span><span class="nb2">やりたいことは？</span></h2>
+    <p class="lead"><span class="nb2">高1・高2の</span><span class="nb2">やりたいこと別に、</span><span class="nb2">6日間の計画の例を</span><span class="nb2">載せています。</span></p>
+    <details class="fold">
+      <summary><span class="f-closed">計画の例を見る（高1・高2）</span><span class="f-open">計画の例を閉じる</span></summary>
+      <div class="fold-body">
+      <div class="wx-step">
+              <p class="wx-note"><span class="nb2">来られない日の分は、</span><span class="nb2">面談で一緒に</span><span class="nb2">組み直します。</span></p>
+        <div class="wx-grades" data-wx-group="grade">
+          <button type="button" class="wx-grade" aria-pressed="true" aria-controls="wx-g1" data-wx-show="wx-g1">高1</button>
+          <button type="button" class="wx-grade" aria-pressed="false" aria-controls="wx-g2" data-wx-show="wx-g2">高2</button>
+        </div>
+
+        <div class="wx-pane on" id="wx-g1" data-wx-group="grade">
+          <div class="wx-choices" data-wx-group="g1">
+            <button type="button" class="wx-btn" aria-pressed="true" aria-controls="wx-g1-a" data-wx-show="wx-g1-a"><span><span class="nb2">数学の苦手を</span><span class="nb2">なくしたい方はこちら</span></span></button>
+            <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-g1-b" data-wx-show="wx-g1-b"><span><span class="nb2">模試に</span><span class="nb2">備えたい方はこちら</span></span></button>
+            <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-g1-c" data-wx-show="wx-g1-c"><span><span class="nb2">1学期・2学期の復習を</span><span class="nb2">終わらせたい方はこちら</span></span></button>
+          </div>
+
+          <article class="wx-card wx-pane on" id="wx-g1-a" data-wx-group="g1">
+            <span class="wx-label">高1・計画の例</span><div class="wx-who"><span class="nb2">数学の苦手を</span><span class="nb2">なくしたい方</span></div>
+            <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">数Ⅰの二次関数・三角比を、</span><span class="nb2">冬のうちに</span><span class="nb2">「解ける」状態にする</span></div>
+            <span class="wx-label">6日間の割り振り</span>
+            <ol class="wx-tl">
+              <li><span class="wx-d">1〜2日目</span><span class="wx-t"><span class="nb2">二次関数</span><span class="nb2">（グラフ・最大最小）</span></span></li>
+              <li><span class="wx-d">3〜4日目</span><span class="wx-t"><span class="nb2">三角比</span><span class="nb2">（基本の値・</span><span class="nb2">正弦定理・</span><span class="nb2">余弦定理）</span></span></li>
+              <li><span class="wx-d">5日目</span><span class="wx-t"><span class="nb2">データの分析</span></span></li>
+              <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">確認テストで、</span><span class="nb2">できなかった問題だけ</span><span class="nb2">解き直す</span></span></li>
+            </ol>
+            <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">確認テストで</span><span class="nb2">間違えた問題が、</span><span class="nb2">何も見ずに解けるか</span></div>
+          </article>
+
+          <article class="wx-card wx-pane" id="wx-g1-b" data-wx-group="g1">
+            <span class="wx-label">高1・計画の例</span><div class="wx-who"><span class="nb2">模試に</span><span class="nb2">備えたい方</span></div>
+            <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">1/20の</span><span class="nb2">ベネッセ総合学力テストで、</span><span class="nb2">自分の実力を</span><span class="nb2">出し切る</span></div>
+            <span class="wx-label">6日間の割り振り</span>
+            <ol class="wx-tl">
+              <li><span class="wx-d">1日目</span><span class="wx-t"><span class="nb2">前回の模試を</span><span class="nb2">解き直して、</span><span class="nb2">点を落とした単元を</span><span class="nb2">洗い出す</span></span></li>
+              <li><span class="wx-d">2〜5日目</span><span class="wx-t"><span class="nb2">洗い出した単元を、</span><span class="nb2">英・数・国で</span><span class="nb2">1日ずつ復習</span></span></li>
+              <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">時間を計って</span><span class="nb2">過去問に挑戦</span></span></li>
+            </ol>
+            <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">前回落とした単元を、</span><span class="nb2">今回は</span><span class="nb2">取れるようになっているか</span></div>
+          </article>
+
+          <article class="wx-card wx-pane" id="wx-g1-c" data-wx-group="g1">
+            <span class="wx-label">高1・計画の例</span><div class="wx-who"><span class="nb2">1学期・2学期の復習を</span><span class="nb2">終わらせたい方</span></div>
+            <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">2学期の定期テストで</span><span class="nb2">間違えた問題を、</span><span class="nb2">全部解けるようにする</span></div>
+            <span class="wx-label">6日間の割り振り</span>
+            <ol class="wx-tl">
+              <li><span class="wx-d">1日目</span><span class="wx-t"><span class="nb2">テストの</span><span class="nb2">間違えた問題を集めて、</span><span class="nb2">科目ごとに整理する</span></span></li>
+              <li><span class="wx-d">2〜5日目</span><span class="wx-t"><span class="nb2">毎日1〜2科目ずつ</span><span class="nb2">解き直し。</span><br><span class="nb2">あわせて毎朝</span><span class="nb2">ターゲット1900を</span><span class="nb2">1〜400番まで</span><span class="nb2">小テスト</span></span></li>
+              <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">もう一度全部解いて、</span><span class="nb2">残った問題を</span><span class="nb2">リスト化</span></span></li>
+            </ol>
+            <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">残った問題のリストが、</span><span class="nb2">2月の学年末考査までに</span><span class="nb2">ゼロになる計画に</span><span class="nb2">なっているか</span></div>
+          </article>
+        </div>
+
+        <div class="wx-pane" id="wx-g2" data-wx-group="grade">
+          <p class="wx-note"><span class="nb2">※高2の計画例は、</span><span class="nb2">すべて1/23の</span><span class="nb2">共通テスト形式の</span><span class="nb2">校内テストに</span><span class="nb2">合わせています。</span></p>
+          <div class="wx-choices" data-wx-group="g2">
+            <button type="button" class="wx-btn" aria-pressed="true" aria-controls="wx-g2-a" data-wx-show="wx-g2-a"><span><span class="nb2">数学の苦手を</span><span class="nb2">なくしたい方はこちら</span></span></button>
+            <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-g2-b" data-wx-show="wx-g2-b"><span><span class="nb2">模試に</span><span class="nb2">備えたい方はこちら</span></span></button>
+            <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-g2-c" data-wx-show="wx-g2-c"><span><span class="nb2">1年の復習を</span><span class="nb2">終わらせたい方はこちら</span></span></button>
+          </div>
+
+          <article class="wx-card wx-pane on" id="wx-g2-a" data-wx-group="g2">
+            <span class="wx-label">高2・計画の例</span><div class="wx-who"><span class="nb2">数学の苦手を</span><span class="nb2">なくしたい方</span></div>
+            <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">数Bの数列の</span><span class="nb2">苦手をなくし、</span><span class="nb2">1/23の</span><span class="nb2">共通テスト形式のテストで</span><span class="nb2">数列の問題を</span><span class="nb2">解き切る</span></div>
+            <span class="wx-label">6日間の割り振り</span>
+            <ol class="wx-tl">
+              <li><span class="wx-d">1日目</span><span class="wx-t"><span class="nb2">等差数列・</span><span class="nb2">等比数列</span></span></li>
+              <li><span class="wx-d">2日目</span><span class="wx-t"><span class="nb2">Σの計算</span></span></li>
+              <li><span class="wx-d">3〜5日目</span><span class="wx-t"><span class="nb2">漸化式を</span><span class="nb2">型ごとに</span></span></li>
+              <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">共通テスト形式の</span><span class="nb2">数列の問題に</span><span class="nb2">挑戦</span></span></li>
+            </ol>
+            <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">漸化式の型を見て、</span><span class="nb2">解き方が</span><span class="nb2">すぐに浮かぶか</span></div>
+          </article>
+
+          <article class="wx-card wx-pane" id="wx-g2-b" data-wx-group="g2">
+            <span class="wx-label">高2・計画の例</span><div class="wx-who"><span class="nb2">模試に</span><span class="nb2">備えたい方</span></div>
+            <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">1/23の</span><span class="nb2">共通テスト形式の</span><span class="nb2">テストに向けて、</span><span class="nb2">時間配分と</span><span class="nb2">解く順番を決める</span></div>
+            <span class="wx-label">6日間の割り振り</span>
+            <ol class="wx-tl">
+              <li><span class="wx-d">1日目</span><span class="wx-t"><span class="nb2">共通テストの過去問を</span><span class="nb2">時間を計って</span><span class="nb2">1科目解き、</span><span class="nb2">どこで時間が</span><span class="nb2">足りなくなるかを知る</span></span></li>
+              <li><span class="wx-d">2〜5日目</span><span class="wx-t"><span class="nb2">英語・数学・国語を</span><span class="nb2">中心に、</span><span class="nb2">時間を計って</span><span class="nb2">1日1〜2科目</span></span></li>
+              <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">本番と同じ流れで</span><span class="nb2">通して解き、</span><span class="nb2">解く順番を決める</span></span></li>
+            </ol>
+            <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">本番で使う</span><span class="nb2">「解く順番」と</span><span class="nb2">「時間配分」を、</span><span class="nb2">自分の言葉で</span><span class="nb2">説明できるか</span></div>
+          </article>
+
+          <article class="wx-card wx-pane" id="wx-g2-c" data-wx-group="g2">
+            <span class="wx-label">高2・計画の例</span><div class="wx-who"><span class="nb2">1年の復習を</span><span class="nb2">終わらせたい方</span></div>
+            <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">数Ⅰ・Aと</span><span class="nb2">古文の文法を、</span><span class="nb2">1/23までに</span><span class="nb2">総復習する</span></div>
+            <span class="wx-label">6日間の割り振り</span>
+            <ol class="wx-tl">
+              <li><span class="wx-d">1〜3日目</span><span class="wx-t"><span class="nb2">数Ⅰ・A</span><span class="nb2">（二次関数・</span><span class="nb2">三角比・</span><span class="nb2">場合の数と確率）</span></span></li>
+              <li><span class="wx-d">4〜5日目</span><span class="wx-t"><span class="nb2">古文の助動詞と</span><span class="nb2">古文単語</span></span></li>
+              <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">共通テスト形式の</span><span class="nb2">問題で、</span><span class="nb2">1年の範囲を確認</span></span></li>
+            </ol>
+            <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">1年の範囲で、</span><span class="nb2">まだ不安な単元が</span><span class="nb2">残っていないか</span></div>
+          </article>
+        </div>
+      </div>
+      </div>
+    </details>
+    <p class="wx-close"><span class="nb2">どの例にも</span><span class="nb2">当てはまらなくても</span><span class="nb2">大丈夫です。</span><br><span class="nb2">面談で、</span><span class="nb2">あなたの予定と目標に</span><span class="nb2">合わせた計画を</span><span class="nb2">一緒に立てます。</span></p>
   </div>
 </section>
 
@@ -892,18 +916,23 @@
         <p class="role"><span class="nb2">信稀塾 代表</span></p>
         <h3 class="name"><span class="nb2">丸田 稀月</span></h3>
         <p class="kana"><span class="nb2">まるた きづき</span></p>
-        <ul class="bio">
-          <li><b>2021</b><span class="nb2">大阪府立八尾高校に入学。</span><br><span class="nb2">陸上部で5月末の引退まで部活に打ち込む</span></li>
-          <li><b>2024</b><span class="nb2">現役の大学受験は、</span><span class="nb2">あと1.75点で第一志望に届かず</span></li>
-          <li><b>2025</b><span class="nb2">予備校に通わない浪人を経て、</span><span class="nb2">大阪公立大学に合格</span></li>
-          <li><b>2025〜</b><span class="nb2">塾講師として中高生を指導</span></li>
-          <li><b>2026.12</b><span class="nb2">信稀塾を開講</span></li>
-        </ul>
-        <h3 class="why"><span class="nb2">信稀塾を立ち上げた理由</span></h3>
-        <p><span class="nb2">受験を通して痛感したのは、</span><span class="nb2">合格に必要なのは学力だけではない、</span><span class="nb2">ということでした。</span><br><span class="nb2">わからない単元は、</span><span class="nb2">今はYouTubeの解説動画でも</span><span class="nb2">十分に学べます。</span><br><span class="nb2">実際、</span><span class="nb2">浪人中は予備校の授業を受けずに</span><span class="nb2">学力を補いました。</span></p>
-        <p><span class="nb2">でも、</span><span class="nb2">毎日机に向かう</span><span class="em"><span class="nb2">習慣</span></span><span class="nb2">と、</span><span class="nb2">途中であきらめない</span><span class="em"><span class="nb2">メンタル</span></span>、<span class="nb2">そして</span><span class="em"><span class="nb2">計画</span></span><span class="nb2">は、</span><span class="nb2">一人ではなかなか作れません。</span><br><span class="nb2">自分は、</span><span class="nb2">周りの人に助けられて</span><span class="nb2">乗り越えることができました。</span></p>
-        <p><span class="nb2">だから今度は、</span><span class="nb2">その環境を自分が用意したい。</span><br><span class="nb2">そう思って、</span><span class="nb2">習慣とメンタルを</span><span class="nb2">土台から育てる塾として、</span><span class="nb2">信稀塾を立ち上げました。</span></p>
-        <a class="more" href="index.html#founder"><span class="nb2">代表のくわしい紹介を見る →</span></a>
+        <details class="fold fold-left">
+          <summary><span class="f-closed"><span class="nb2">経歴と、</span><span class="nb2">塾を立ち上げた理由を読む</span></span><span class="f-open">閉じる</span></summary>
+          <div class="fold-body">
+          <ul class="bio">
+            <li><b>2021</b><span class="nb2">大阪府立八尾高校に入学。</span><br><span class="nb2">陸上部で5月末の引退まで部活に打ち込む</span></li>
+            <li><b>2024</b><span class="nb2">現役の大学受験は、</span><span class="nb2">あと1.75点で第一志望に届かず</span></li>
+            <li><b>2025</b><span class="nb2">予備校に通わない浪人を経て、</span><span class="nb2">大阪公立大学に合格</span></li>
+            <li><b>2025〜</b><span class="nb2">塾講師として中高生を指導</span></li>
+            <li><b>2026.12</b><span class="nb2">信稀塾を開講</span></li>
+          </ul>
+          <h3 class="why"><span class="nb2">信稀塾を立ち上げた理由</span></h3>
+          <p><span class="nb2">受験を通して痛感したのは、</span><span class="nb2">合格に必要なのは学力だけではない、</span><span class="nb2">ということでした。</span><br><span class="nb2">わからない単元は、</span><span class="nb2">今はYouTubeの解説動画でも</span><span class="nb2">十分に学べます。</span><br><span class="nb2">実際、</span><span class="nb2">浪人中は予備校の授業を受けずに</span><span class="nb2">学力を補いました。</span></p>
+          <p><span class="nb2">でも、</span><span class="nb2">毎日机に向かう</span><span class="em"><span class="nb2">習慣</span></span><span class="nb2">と、</span><span class="nb2">途中であきらめない</span><span class="em"><span class="nb2">メンタル</span></span>、<span class="nb2">そして</span><span class="em"><span class="nb2">計画</span></span><span class="nb2">は、</span><span class="nb2">一人ではなかなか作れません。</span><br><span class="nb2">自分は、</span><span class="nb2">周りの人に助けられて</span><span class="nb2">乗り越えることができました。</span></p>
+          <p><span class="nb2">だから今度は、</span><span class="nb2">その環境を自分が用意したい。</span><br><span class="nb2">そう思って、</span><span class="nb2">習慣とメンタルを</span><span class="nb2">土台から育てる塾として、</span><span class="nb2">信稀塾を立ち上げました。</span></p>
+          <a class="more" href="index.html#founder"><span class="nb2">代表のくわしい紹介を見る →</span></a>
+          </div>
+        </details>
       </div>
     </div>
   </div>
@@ -939,12 +968,27 @@
 </div>
 
 <script>
+/* 冬期講習の日程・計画の例：ボタンで表示を切り替える（.wx の中だけで動く） */
+(function(){
+  [].forEach.call(document.querySelectorAll('.wx'),function(root){
+    root.classList.add('wx-on');
+    root.addEventListener('click',function(e){
+      var b=e.target.closest?e.target.closest('[data-wx-show]'):null;
+      if(!b||!root.contains(b)) return;
+      var g=b.parentNode.getAttribute('data-wx-group');
+      [].forEach.call(b.parentNode.querySelectorAll('[data-wx-show]'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      [].forEach.call(root.querySelectorAll('.wx-pane[data-wx-group="'+g+'"]'),function(p){p.classList.toggle('on',p.id===b.getAttribute('data-wx-show'));});
+    });
+  });
+})();
+</script>
+<script>
 (function(){
   try{
     var bar=document.getElementById('stickybar');
-    var hero=document.querySelector('.hero .ctas'), fin=document.querySelector('.final .ctas');
+    var hero=document.querySelector('.hero .ctas'), fin=document.querySelector('.final .ctas'), mid=document.querySelector('.mid-cta .ctas');
     function seen(el){ if(!el) return false; var r=el.getBoundingClientRect(), vh=window.innerHeight||800; return r.bottom>0 && r.top<vh; }
-    function update(){ bar.classList.toggle('hide', seen(hero)||seen(fin)); }
+    function update(){ bar.classList.toggle('hide', seen(hero)||seen(fin)||seen(mid)); }
     window.addEventListener('scroll',update,{passive:true}); window.addEventListener('resize',update); update();
   }catch(e){}
   document.addEventListener('click',function(e){

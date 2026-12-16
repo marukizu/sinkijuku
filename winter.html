@@ -263,6 +263,44 @@
   .nb2{display:inline-block}
   body{word-break:auto-phrase}
   .sp{display:none}
+  /* 冬期講習のスケジュール例 */
+  .wx-hook{font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(1.4rem,4.6vw,1.85rem);font-weight:800;line-height:1.6;color:var(--navy);margin-bottom:8px}
+  .wx-hook-sub{color:var(--muted);margin-bottom:30px}
+  h2.wx-title{margin-bottom:18px}
+  .wx-step{margin-bottom:36px}
+  .wx-step-n{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:.8rem;border-radius:999px;padding:0 12px;line-height:1.9}
+  h3.wx-q{font-size:1.3rem;color:var(--navy);margin:8px 0 14px}
+  .wx-choices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+  .wx-btn{display:flex;align-items:center;gap:10px;width:100%;min-height:58px;padding:10px 14px;border:2px solid var(--navy);border-radius:12px;background:#fff;color:var(--navy);font:inherit;font-weight:700;font-size:.95rem;line-height:1.5;text-align:left;cursor:pointer}
+  .wx-btn::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:2px solid currentColor;box-sizing:border-box}
+  .wx-btn:hover{background:var(--pale2)}
+  .wx-btn[aria-pressed="true"],.wx-btn[aria-pressed="true"]:hover{background:var(--navy);color:#fff}
+  .wx-btn[aria-pressed="true"]::before{border-color:var(--yellow);background:var(--yellow);box-shadow:inset 0 0 0 3px var(--navy)}
+  .wx-btn:focus-visible,.wx-grade:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+  .wx-grades{display:inline-flex;gap:4px;background:#fff;border:2px solid var(--navy);border-radius:999px;padding:3px;margin-bottom:12px}
+  .wx-grade{min-width:96px;min-height:42px;border:0;border-radius:999px;background:transparent;color:var(--navy);font:inherit;font-weight:700;font-size:1rem;cursor:pointer}
+  .wx-grade[aria-pressed="true"]{background:var(--navy);color:#fff}
+  .wx-note{font-size:.88rem;color:var(--muted);margin:0 0 12px}
+  .wx.wx-on .wx-pane:not(.on){display:none}
+  .wx:not(.wx-on) .wx-choices,.wx:not(.wx-on) .wx-grades{display:none}
+  .wx:not(.wx-on) .wx-pane{margin-bottom:14px}
+  .wx-card{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:20px 20px 16px;font-size:.95rem;line-height:1.75;box-shadow:0 2px 0 var(--pale2)}
+  .wx-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+  .wx-head img{width:64px;height:64px;object-fit:contain;flex:none}
+  .wx-label{display:block;font-size:.78rem;font-weight:700;color:var(--muted);line-height:1.4}
+  .wx-who{font-size:1.08rem;font-weight:700;color:var(--navy);line-height:1.5}
+  .wx-box{background:var(--pale);border-radius:10px;padding:10px 12px;margin-bottom:14px}
+  .wx-tl{list-style:none;margin:6px 0 14px;padding:0;border-left:2px solid var(--pale2)}
+  .wx-tl li{display:grid;grid-template-columns:6.6em 1fr;gap:8px;position:relative;padding:6px 0 6px 14px;line-height:1.6}
+  .wx-tl li::before{content:"";position:absolute;left:-6px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--orange)}
+  .wx-tl li.off::before{background:#b7c0cb}
+  .wx-tl li.off .wx-t{color:var(--muted)}
+  .wx-d{font-weight:700;color:var(--navy);font-size:.9rem}
+  .wx-word{border-top:1px dashed var(--line);padding-top:10px}
+  .wx-end p{margin-bottom:10px}
+  .wx-free{background:var(--yellow);color:var(--navy);font-weight:700;padding:0 .3em;border-radius:3px}
+  .wx-end .wx-fee{font-size:.88rem;color:var(--muted)}
+  @media (max-width:760px){.wx-choices{grid-template-columns:1fr}.wx-card{padding:16px 14px 14px}.wx-tl li{grid-template-columns:1fr;gap:0;padding:4px 0 8px 14px}.wx-tl li::before{top:11px}}
   @media (max-width:760px){
     body{font-size:16px}
     section{padding:56px 0}
@@ -389,6 +427,201 @@
     <p class="after-checks"><span class="nb2">一つでも当てはまるなら、</span><span class="nb2">この年末年始は一緒にやりましょう。</span></p>
   </div>
 </section>
+
+<!-- 冬期講習のスケジュール例 -->
+<section class="bg-pale wx" id="winter-examples">
+  <div class="wrap">
+    <p class="wx-hook"><span class="nb2">この冬から、</span><span class="nb2">習慣を少し</span><span class="nb2">変えてみませんか？</span></p>
+    <p class="wx-hook-sub"><span class="nb2">いきなり毎日じゃなくて</span><span class="nb2">大丈夫。</span><br><span class="nb2">まずは30分の面談で、</span><span class="nb2">あなたに合ったペースを</span><span class="nb2">一緒に考えます。</span></p>
+    <h2 class="sec wx-title"><span class="nb2">冬期講習の</span><span class="nb2">スケジュール例</span></h2>
+
+    <div class="wx-step">
+      <span class="wx-step-n">ステップ1</span>
+      <h3 class="wx-q">冬休みの予定は？</h3>
+      <div class="wx-choices" data-wx-group="plan">
+        <button type="button" class="wx-btn" aria-pressed="true" aria-controls="wx-plan-a" data-wx-show="wx-plan-a"><span><span class="nb2">旅行・帰省が</span><span class="nb2">ある方はこちら</span></span></button>
+        <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-plan-b" data-wx-show="wx-plan-b"><span><span class="nb2">部活や他の塾で</span><span class="nb2">忙しい方はこちら</span></span></button>
+        <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-plan-c" data-wx-show="wx-plan-c"><span><span class="nb2">冬休みに時間が</span><span class="nb2">ある方はこちら</span></span></button>
+      </div>
+
+      <article class="wx-card wx-pane on" id="wx-plan-a" data-wx-group="plan">
+        <div class="wx-head">
+          <img src="winter-ex-travel.png" alt="旅行に向けてスーツケースに荷物を詰める生徒のイラスト" width="361" height="400" loading="lazy">
+          <div><span class="wx-label">冬休みの予定</span><div class="wx-who"><span class="nb2">旅行・帰省が</span><span class="nb2">ある方</span></div></div>
+        </div>
+        <div class="wx-box"><span class="wx-label">こんな気持ち</span><span class="nb2">「家族で旅行の</span><span class="nb2">予定があるし、</span><span class="nb2">年末年始は</span><span class="nb2">勉強できないかも。</span><span class="nb2">でも冬休みに</span><span class="nb2">何もしないのは不安」</span></div>
+        <span class="wx-label">日程の例</span>
+        <ol class="wx-tl">
+          <li><span class="wx-d">12/24〜28</span><span class="wx-t"><span class="nb2">オンライン面談で、</span><span class="nb2">旅行の日も含めた</span><span class="nb2">計画を立てる</span></span></li>
+          <li><span class="wx-d">12/29〜31</span><span class="wx-t"><span class="nb2">自習室で</span><span class="nb2">10時〜17時。</span><br><span class="nb2">冬休みの宿題を</span><span class="nb2">先に片付ける</span></span></li>
+          <li class="off"><span class="wx-d">1/1</span><span class="wx-t"><span class="nb2">完全オフ。</span><br><span class="nb2">旅行を楽しむ</span></span></li>
+          <li><span class="wx-d">1/2</span><span class="wx-t"><span class="nb2">旅行先で</span><span class="nb2">単語を30分だけ。</span><br><span class="nb2">LINEで進捗報告</span></span></li>
+          <li><span class="wx-d">1/3</span><span class="wx-t"><span class="nb2">帰ってきたら、</span><span class="nb2">夕方18時〜21時に</span><span class="nb2">自習室</span></span></li>
+          <li><span class="wx-d">1/5・1/6</span><span class="wx-t"><span class="nb2">振り返り</span></span></li>
+        </ol>
+        <div class="wx-word"><span class="wx-label">ひとこと</span><span class="nb2">休む日は</span><span class="nb2">しっかり休んでOK。</span><br><span class="nb2">旅行前に</span><span class="nb2">宿題を終わらせておけば、</span><span class="nb2">気持ちよく遊べます。</span></div>
+      </article>
+
+      <article class="wx-card wx-pane" id="wx-plan-b" data-wx-group="plan">
+        <div class="wx-head">
+          <img src="winter-ex-club.png" alt="サッカーボールを持った運動部の生徒のイラスト" width="319" height="400" loading="lazy">
+          <div><span class="wx-label">冬休みの予定</span><div class="wx-who"><span class="nb2">部活や他の塾で</span><span class="nb2">忙しい方</span></div></div>
+        </div>
+        <div class="wx-box"><span class="wx-label">こんな気持ち</span><span class="nb2">「部活もあるし、</span><span class="nb2">他の塾の講習も</span><span class="nb2">申し込んだし、</span><span class="nb2">これ以上は無理…。</span><span class="nb2">でも授業を</span><span class="nb2">聞くだけで、</span><span class="nb2">本当に身についてるのかは</span><span class="nb2">不安」</span></div>
+        <span class="wx-label">日程の例</span>
+        <ol class="wx-tl">
+          <li><span class="wx-d">12/24〜28</span><span class="wx-t"><span class="nb2">オンライン面談で、</span><span class="nb2">部活と他の塾の</span><span class="nb2">講習日程を書き出して、</span><span class="nb2">空いている時間を</span><span class="nb2">一緒に見つける</span></span></li>
+          <li><span class="wx-d">12/29〜1/3</span><span class="wx-t"><span class="nb2">他の塾の授業が</span><span class="nb2">ない時間に</span><span class="nb2">自習室へ。</span><br><span class="nb2">授業の当日か翌日に、</span><span class="nb2">習ったところを</span><span class="nb2">解き直す</span></span></li>
+          <li><span class="wx-d">授業が多い日</span><span class="wx-t"><span class="nb2">夜に1時間だけ来て、</span><span class="nb2">その日の復習だけやる</span></span></li>
+          <li class="off"><span class="wx-d">1/1</span><span class="wx-t"><span class="nb2">休み</span></span></li>
+          <li><span class="wx-d">1/5・1/6</span><span class="wx-t"><span class="nb2">振り返り。</span><br><span class="nb2">「授業で分かったつもり」の</span><span class="nb2">ところが</span><span class="nb2">本当に解けるかを</span><span class="nb2">確認する</span></span></li>
+        </ol>
+        <div class="wx-word"><span class="wx-label">ひとこと</span><span class="nb2">授業を受ける塾と、</span><span class="nb2">計画を立てて</span><span class="nb2">定着させる塾は</span><span class="nb2">一緒に使えます。</span><br><span class="nb2">講習を</span><span class="nb2">受けっぱなしに</span><span class="nb2">しないための場所として</span><span class="nb2">使ってください。</span></div>
+      </article>
+
+      <article class="wx-card wx-pane" id="wx-plan-c" data-wx-group="plan">
+        <div class="wx-head">
+          <img src="winter-ex-study.png" alt="机に向かって勉強する生徒のイラスト" width="400" height="400" loading="lazy">
+          <div><span class="wx-label">冬休みの予定</span><div class="wx-who"><span class="nb2">冬休みに</span><span class="nb2">時間がある方</span></div></div>
+        </div>
+        <div class="wx-box"><span class="wx-label">こんな気持ち</span><span class="nb2">「時間はあるけど、</span><span class="nb2">家だとつい</span><span class="nb2">スマホを触って</span><span class="nb2">ダラダラしてしまう。</span><span class="nb2">せっかくの冬休みを</span><span class="nb2">無駄にしたくない」</span></div>
+        <span class="wx-label">日程の例</span>
+        <ol class="wx-tl">
+          <li><span class="wx-d">12/24〜28</span><span class="wx-t"><span class="nb2">オンライン面談で、</span><span class="nb2">6日間の目標を</span><span class="nb2">決める</span></span></li>
+          <li><span class="wx-d">12/29〜1/3</span><span class="wx-t"><span class="nb2">毎日9時〜21時に</span><span class="nb2">自習室。</span><br><span class="nb2">午前は苦手科目、</span><span class="nb2">午後は宿題、</span><span class="nb2">夜はその日の復習</span></span></li>
+          <li class="off"><span class="wx-d">1/1</span><span class="wx-t"><span class="nb2">午前だけ自習。</span><br><span class="nb2">午後は休み</span></span></li>
+          <li><span class="wx-d">1/5・1/6</span><span class="wx-t"><span class="nb2">振り返り。</span><br><span class="nb2">次の</span><span class="nb2">定期テストまでの</span><span class="nb2">計画も立てる</span></span></li>
+        </ol>
+        <div class="wx-word"><span class="wx-label">ひとこと</span><span class="nb2">時間がある冬休みこそ、</span><span class="nb2">使い方で</span><span class="nb2">差がつきます。</span><br><span class="nb2">周りが休んでいる間に、</span><span class="nb2">一歩先へ。</span></div>
+      </article>
+    </div>
+
+    <div class="wx-step">
+      <span class="wx-step-n">ステップ2</span>
+      <h3 class="wx-q"><span class="nb2">この冬に</span><span class="nb2">やりたいことは？</span></h3>
+      <p class="wx-note"><span class="nb2">来られない日の分は、</span><span class="nb2">面談で一緒に</span><span class="nb2">組み直します。</span></p>
+      <div class="wx-grades" data-wx-group="grade">
+        <button type="button" class="wx-grade" aria-pressed="true" aria-controls="wx-g1" data-wx-show="wx-g1">高1</button>
+        <button type="button" class="wx-grade" aria-pressed="false" aria-controls="wx-g2" data-wx-show="wx-g2">高2</button>
+      </div>
+
+      <div class="wx-pane on" id="wx-g1" data-wx-group="grade">
+        <div class="wx-choices" data-wx-group="g1">
+          <button type="button" class="wx-btn" aria-pressed="true" aria-controls="wx-g1-a" data-wx-show="wx-g1-a"><span><span class="nb2">数学の苦手を</span><span class="nb2">なくしたい方はこちら</span></span></button>
+          <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-g1-b" data-wx-show="wx-g1-b"><span><span class="nb2">模試に</span><span class="nb2">備えたい方はこちら</span></span></button>
+          <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-g1-c" data-wx-show="wx-g1-c"><span><span class="nb2">1学期・2学期の復習を</span><span class="nb2">終わらせたい方はこちら</span></span></button>
+        </div>
+
+        <article class="wx-card wx-pane on" id="wx-g1-a" data-wx-group="g1">
+          <span class="wx-label">高1・計画の例</span><div class="wx-who"><span class="nb2">数学の苦手を</span><span class="nb2">なくしたい方</span></div>
+          <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">数Ⅰの二次関数・三角比を、</span><span class="nb2">冬のうちに</span><span class="nb2">「解ける」状態にする</span></div>
+          <span class="wx-label">6日間の割り振り</span>
+          <ol class="wx-tl">
+            <li><span class="wx-d">1〜2日目</span><span class="wx-t"><span class="nb2">二次関数</span><span class="nb2">（グラフ・最大最小）</span></span></li>
+            <li><span class="wx-d">3〜4日目</span><span class="wx-t"><span class="nb2">三角比</span><span class="nb2">（基本の値・</span><span class="nb2">正弦定理・</span><span class="nb2">余弦定理）</span></span></li>
+            <li><span class="wx-d">5日目</span><span class="wx-t"><span class="nb2">データの分析</span></span></li>
+            <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">確認テストで、</span><span class="nb2">できなかった問題だけ</span><span class="nb2">解き直す</span></span></li>
+          </ol>
+          <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">確認テストで</span><span class="nb2">間違えた問題が、</span><span class="nb2">何も見ずに解けるか</span></div>
+        </article>
+
+        <article class="wx-card wx-pane" id="wx-g1-b" data-wx-group="g1">
+          <span class="wx-label">高1・計画の例</span><div class="wx-who"><span class="nb2">模試に</span><span class="nb2">備えたい方</span></div>
+          <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">1/20の</span><span class="nb2">ベネッセ総合学力テストで、</span><span class="nb2">自分の実力を</span><span class="nb2">出し切る</span></div>
+          <span class="wx-label">6日間の割り振り</span>
+          <ol class="wx-tl">
+            <li><span class="wx-d">1日目</span><span class="wx-t"><span class="nb2">前回の模試を</span><span class="nb2">解き直して、</span><span class="nb2">点を落とした単元を</span><span class="nb2">洗い出す</span></span></li>
+            <li><span class="wx-d">2〜5日目</span><span class="wx-t"><span class="nb2">洗い出した単元を、</span><span class="nb2">英・数・国で</span><span class="nb2">1日ずつ復習</span></span></li>
+            <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">時間を計って</span><span class="nb2">過去問に挑戦</span></span></li>
+          </ol>
+          <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">前回落とした単元を、</span><span class="nb2">今回は</span><span class="nb2">取れるようになっているか</span></div>
+        </article>
+
+        <article class="wx-card wx-pane" id="wx-g1-c" data-wx-group="g1">
+          <span class="wx-label">高1・計画の例</span><div class="wx-who"><span class="nb2">1学期・2学期の復習を</span><span class="nb2">終わらせたい方</span></div>
+          <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">2学期の定期テストで</span><span class="nb2">間違えた問題を、</span><span class="nb2">全部解けるようにする</span></div>
+          <span class="wx-label">6日間の割り振り</span>
+          <ol class="wx-tl">
+            <li><span class="wx-d">1日目</span><span class="wx-t"><span class="nb2">テストの</span><span class="nb2">間違えた問題を集めて、</span><span class="nb2">科目ごとに整理する</span></span></li>
+            <li><span class="wx-d">2〜5日目</span><span class="wx-t"><span class="nb2">毎日1〜2科目ずつ</span><span class="nb2">解き直し。</span><br><span class="nb2">あわせて毎朝</span><span class="nb2">ターゲット1900を</span><span class="nb2">1〜400番まで</span><span class="nb2">小テスト</span></span></li>
+            <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">もう一度全部解いて、</span><span class="nb2">残った問題を</span><span class="nb2">リスト化</span></span></li>
+          </ol>
+          <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">残った問題のリストが、</span><span class="nb2">2月の学年末考査までに</span><span class="nb2">ゼロになる計画に</span><span class="nb2">なっているか</span></div>
+        </article>
+      </div>
+
+      <div class="wx-pane" id="wx-g2" data-wx-group="grade">
+        <p class="wx-note"><span class="nb2">※高2の計画例は、</span><span class="nb2">すべて1/23の</span><span class="nb2">共通テスト形式の</span><span class="nb2">校内テストに</span><span class="nb2">合わせています。</span></p>
+        <div class="wx-choices" data-wx-group="g2">
+          <button type="button" class="wx-btn" aria-pressed="true" aria-controls="wx-g2-a" data-wx-show="wx-g2-a"><span><span class="nb2">数学の苦手を</span><span class="nb2">なくしたい方はこちら</span></span></button>
+          <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-g2-b" data-wx-show="wx-g2-b"><span><span class="nb2">模試に</span><span class="nb2">備えたい方はこちら</span></span></button>
+          <button type="button" class="wx-btn" aria-pressed="false" aria-controls="wx-g2-c" data-wx-show="wx-g2-c"><span><span class="nb2">1年の復習を</span><span class="nb2">終わらせたい方はこちら</span></span></button>
+        </div>
+
+        <article class="wx-card wx-pane on" id="wx-g2-a" data-wx-group="g2">
+          <span class="wx-label">高2・計画の例</span><div class="wx-who"><span class="nb2">数学の苦手を</span><span class="nb2">なくしたい方</span></div>
+          <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">数Bの数列の</span><span class="nb2">苦手をなくし、</span><span class="nb2">1/23の</span><span class="nb2">共通テスト形式のテストで</span><span class="nb2">数列の問題を</span><span class="nb2">解き切る</span></div>
+          <span class="wx-label">6日間の割り振り</span>
+          <ol class="wx-tl">
+            <li><span class="wx-d">1日目</span><span class="wx-t"><span class="nb2">等差数列・</span><span class="nb2">等比数列</span></span></li>
+            <li><span class="wx-d">2日目</span><span class="wx-t"><span class="nb2">Σの計算</span></span></li>
+            <li><span class="wx-d">3〜5日目</span><span class="wx-t"><span class="nb2">漸化式を</span><span class="nb2">型ごとに</span></span></li>
+            <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">共通テスト形式の</span><span class="nb2">数列の問題に</span><span class="nb2">挑戦</span></span></li>
+          </ol>
+          <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">漸化式の型を見て、</span><span class="nb2">解き方が</span><span class="nb2">すぐに浮かぶか</span></div>
+        </article>
+
+        <article class="wx-card wx-pane" id="wx-g2-b" data-wx-group="g2">
+          <span class="wx-label">高2・計画の例</span><div class="wx-who"><span class="nb2">模試に</span><span class="nb2">備えたい方</span></div>
+          <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">1/23の</span><span class="nb2">共通テスト形式の</span><span class="nb2">テストに向けて、</span><span class="nb2">時間配分と</span><span class="nb2">解く順番を決める</span></div>
+          <span class="wx-label">6日間の割り振り</span>
+          <ol class="wx-tl">
+            <li><span class="wx-d">1日目</span><span class="wx-t"><span class="nb2">共通テストの過去問を</span><span class="nb2">時間を計って</span><span class="nb2">1科目解き、</span><span class="nb2">どこで時間が</span><span class="nb2">足りなくなるかを知る</span></span></li>
+            <li><span class="wx-d">2〜5日目</span><span class="wx-t"><span class="nb2">英語・数学・国語を</span><span class="nb2">中心に、</span><span class="nb2">時間を計って</span><span class="nb2">1日1〜2科目</span></span></li>
+            <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">本番と同じ流れで</span><span class="nb2">通して解き、</span><span class="nb2">解く順番を決める</span></span></li>
+          </ol>
+          <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">本番で使う</span><span class="nb2">「解く順番」と</span><span class="nb2">「時間配分」を、</span><span class="nb2">自分の言葉で</span><span class="nb2">説明できるか</span></div>
+        </article>
+
+        <article class="wx-card wx-pane" id="wx-g2-c" data-wx-group="g2">
+          <span class="wx-label">高2・計画の例</span><div class="wx-who"><span class="nb2">1年の復習を</span><span class="nb2">終わらせたい方</span></div>
+          <div class="wx-box" style="margin-top:10px"><span class="wx-label">目標</span><span class="nb2">数Ⅰ・Aと</span><span class="nb2">古文の文法を、</span><span class="nb2">1/23までに</span><span class="nb2">総復習する</span></div>
+          <span class="wx-label">6日間の割り振り</span>
+          <ol class="wx-tl">
+            <li><span class="wx-d">1〜3日目</span><span class="wx-t"><span class="nb2">数Ⅰ・A</span><span class="nb2">（二次関数・</span><span class="nb2">三角比・</span><span class="nb2">場合の数と確率）</span></span></li>
+            <li><span class="wx-d">4〜5日目</span><span class="wx-t"><span class="nb2">古文の助動詞と</span><span class="nb2">古文単語</span></span></li>
+            <li><span class="wx-d">6日目</span><span class="wx-t"><span class="nb2">共通テスト形式の</span><span class="nb2">問題で、</span><span class="nb2">1年の範囲を確認</span></span></li>
+          </ol>
+          <div class="wx-word"><span class="wx-label">振り返りで確かめること</span><span class="nb2">1年の範囲で、</span><span class="nb2">まだ不安な単元が</span><span class="nb2">残っていないか</span></div>
+        </article>
+      </div>
+    </div>
+    <div class="wx-end">
+      <p><span class="nb2">どの例にも</span><span class="nb2">当てはまらなくても</span><span class="nb2">大丈夫です。</span><br><span class="nb2">面談で、</span><span class="nb2">あなたの予定と目標に</span><span class="nb2">合わせた計画を</span><span class="nb2">一緒に立てます。</span></p>
+      <p><span class="nb2">面談だけの参加も</span><span class="nb2"><span class="wx-free">無料</span>です。</span><br><span class="nb2">冬期講習に</span><span class="nb2">申し込むか</span><span class="nb2">迷っている人も、</span><span class="nb2">まずは気軽に</span><span class="nb2">話を聞きに来てください。</span></p>
+      <p class="wx-fee"><span class="nb2">※参加費2,000円は、</span><span class="nb2">自習室と振り返りに</span><span class="nb2">参加する場合に</span><span class="nb2">かかります。</span></p>
+      <div class="ctas">
+        <a class="btn btn-main" href="apply.html?type=winter" data-cta="examples-winter">冬期講習を申し込む<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
+        <a class="btn btn-sub" href="apply.html?type=consult" data-cta="examples-consult">無料相談を申し込む</a>
+      </div>
+    </div>
+  </div>
+  <script>
+  (function(){
+    var root=document.getElementById('winter-examples');
+    if(!root) return;
+    root.classList.add('wx-on');
+    root.addEventListener('click',function(e){
+      var b=e.target.closest?e.target.closest('[data-wx-show]'):null;
+      if(!b||!root.contains(b)) return;
+      var g=b.parentNode.getAttribute('data-wx-group');
+      [].forEach.call(b.parentNode.querySelectorAll('[data-wx-show]'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      [].forEach.call(root.querySelectorAll('.wx-pane[data-wx-group="'+g+'"]'),function(p){p.classList.toggle('on',p.id===b.getAttribute('data-wx-show'));});
+    });
+  })();
+  </script>
+</section>
+
 
 <!-- 塾長の話 -->
 <section id="story">

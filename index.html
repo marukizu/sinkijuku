@@ -108,6 +108,12 @@
   .news-info .v{display:block;font-size:1.15rem;font-weight:800;color:var(--navy);line-height:1.5}
   .news-info small{display:block;color:var(--muted);font-size:.9rem;margin-top:4px}
   .news-photos{max-width:420px;margin:0 auto 36px}
+  .news-photos.three{max-width:900px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .sign-photos{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:520px;margin:14px 0 0}
+  .sign-photos figure{margin:0}
+  .sign-photos img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--line);border-radius:12px}
+  .sign-photos figcaption{font-size:.85rem;font-weight:700;color:var(--navy);margin-top:6px}
+  @media(max-width:640px){.news-photos.three{grid-template-columns:1fr 1fr}.news-photos.three figure:first-child{grid-column:1/-1;max-width:320px;margin:0 auto}}
   .news-photos figure{margin:0}
   .news-photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:#fff}
   .news-photos figcaption{font-size:.92rem;font-weight:700;color:var(--navy);margin-top:8px}
@@ -1140,8 +1146,10 @@
       <div><span class="k"><span class="nb2">指導日</span></span><span class="v"><span class="nb2">月・火・水</span><br>16:00〜22:00</span></div>
       <div><span class="k"><span class="nb2">アクセス</span></span><span class="v"><span class="nb2">八尾高校から</span><br><span class="nb2">自転車で約3分</span></span></div>
     </div>
-    <div class="news-photos">
+    <div class="news-photos three">
       <figure><img src="store-1.jpg" alt="店舗の外観。鶏みそ焼き とりいち八尾店の入口" width="1050" height="1400" loading="lazy" style="aspect-ratio:3/4"><figcaption><span class="nb2">外観（入口）</span></figcaption></figure>
+      <figure><img src="sign-1.jpg" alt="入口前に置いた信稀塾の看板。開校中、二週間の無料体験実施中" width="1050" height="1400" loading="lazy" style="aspect-ratio:3/4"><figcaption><span class="nb2">入口の看板</span></figcaption></figure>
+      <figure><img src="sign-2.jpg" alt="店舗の外壁に貼った「月火水 塾やってます！」の案内とチラシ" width="1050" height="1400" loading="lazy" style="aspect-ratio:3/4"><figcaption><span class="nb2">外壁の案内</span></figcaption></figure>
     </div>
     <figure class="news-map"><img src="access-map.jpg" alt="信稀塾（とりいち）周辺の案内図。JR八尾駅、大阪府立八尾高校、八尾郵便局、八尾市立安中小学校との位置関係" width="1065" height="843" loading="lazy"></figure>
     <div class="news-cta">
@@ -1472,6 +1480,10 @@
       <h3><span class="nb2">鶏みそ</span><span class="nb2">焼き とりいち</span><span class="nb2">八尾店（間借り）</span></h3>
       <p><span class="nb2">〒581-0087 </span><span class="nb2">大阪府八尾市</span><span class="nb2">明美町2丁目1−24</span><br><span class="nb2">月・火・水 16:00〜22:00</span><br><span class="nb2">八尾高校から</span><span class="nb2">自転車で</span><span class="nb2">約3分</span></p>
       <figure class="access-map"><img src="access-map.jpg" alt="信稀塾（とりいち）周辺の案内図。JR八尾駅、大阪府立八尾高校、八尾郵便局、八尾市立安中小学校との位置関係" width="1065" height="843" loading="lazy"></figure>
+      <div class="sign-photos">
+        <figure><img src="sign-1.jpg" alt="入口前に置いた信稀塾の看板" width="1050" height="1400" loading="lazy"><figcaption><span class="nb2">この看板が目印です</span></figcaption></figure>
+        <figure><img src="sign-2.jpg" alt="店舗の外壁に貼った「月火水 塾やってます！」の案内" width="1050" height="1400" loading="lazy"><figcaption><span class="nb2">外壁の案内</span></figcaption></figure>
+      </div>
     </div>
 
     <h3 style="font-size:1.25rem;font-weight:800;color:var(--navy);margin-bottom:6px"><span class="nb2">店舗でできること</span></h3>

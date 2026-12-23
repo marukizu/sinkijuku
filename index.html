@@ -154,9 +154,8 @@
   .hero-photo{position:relative}
   .hero-photo img{width:100%;height:clamp(260px,38vw,420px);object-fit:cover;border-radius:10px 10px 10px 10px}
   .hero-badges{position:absolute;left:-14px;bottom:-18px;display:flex;gap:10px}
-  .hero-photo::before{content:"";position:absolute;inset:0 0 auto 0;height:62%;border-radius:10px 10px 0 0;background:linear-gradient(180deg,rgba(20,38,66,.82) 0%,rgba(20,38,66,.55) 60%,rgba(20,38,66,0) 100%);pointer-events:none}
-  .stance-over{position:absolute;left:0;right:0;top:0;margin:0;padding:22px 24px;color:#fff;font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN",serif;font-weight:800;font-size:clamp(1.35rem,2.3vw,1.85rem);line-height:1.5;text-shadow:0 2px 8px rgba(0,0,0,.45)}
-  .stance-over em{font-style:normal;color:#ffd257}
+  .stance-top{margin:0 0 18px;padding:4px 0 4px 18px;border-left:6px solid var(--accent);color:var(--navy);font-family:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN",serif;font-weight:800;font-size:clamp(1.4rem,2.3vw,1.9rem);line-height:1.5}
+  .stance-top em{font-style:normal;color:var(--accent)}
   .hb{width:96px;height:96px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(36,64,93,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.25;font-weight:700;font-size:.78rem;color:var(--navy)}
   .hb b{font-size:1.25rem;color:var(--accent);font-family:"Shippori Mincho B1",serif}
   .hb.y{background:var(--yellow)}
@@ -557,9 +556,8 @@
   @media (max-width:900px){
     .hero .wrap{grid-template-columns:1fr;gap:34px}
     .hero-photo{order:-1}
-    .hero-photo img{height:250px;border-radius:10px 10px 10px 10px}
-    .stance-over{font-size:1.3rem;padding:16px 16px}
-    .hero-photo::before{height:70%}
+    .hero-photo img{height:200px;border-radius:10px 10px 10px 10px}
+    .stance-top{font-size:1.3rem;margin-bottom:14px}
     .hb{width:78px;height:78px;font-size:.68rem}
     .hb b{font-size:1.02rem}
     .hero-badges{left:auto;right:8px;bottom:-26px}
@@ -726,8 +724,8 @@
       <p class="note"><span class="nb2">申し込みは</span><span class="nb2">スマホで</span><span class="nb2">1分。</span><br><span class="nb2">申し込んだだけで</span><span class="nb2">入塾を</span><span class="nb2">決める</span><span class="nb2">必要はありません。</span></p>
     </div>
     <div class="hero-photo">
+      <p class="stance-top"><span class="nb2">部活で忙しい</span><span class="nb2">高校1・2年生が、</span><span class="nb2">大阪公立・関関同立に</span><em><span class="nb2">「順当合格」</span></em><span class="nb2">する塾。</span></p>
       <img src="study.jpg" alt="自習室で勉強する生徒" width="436" height="554">
-      <p class="stance-over"><span class="nb2">部活で忙しい</span><span class="nb2">高校1・2年生が、</span><span class="nb2">大阪公立・関関同立に</span><em><span class="nb2">「順当合格」</span></em><span class="nb2">する塾。</span></p>
       <div class="hero-badges">
         <div class="hb y"><span class="nb2">無料体験</span><b><span class="nb2">2週間</span></b></div>
         <div class="hb"><span class="nb2">入塾金</span><b><span class="nb2">0円</span></b><span class="nb2">限定10名</span></div>
